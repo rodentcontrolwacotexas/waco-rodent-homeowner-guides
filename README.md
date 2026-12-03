@@ -64,6 +64,9 @@ These published guides go deeper on specific signs and checks:
 - [Pantry Mice vs Attic Rats: Two Different Problems in One Waco House](https://telegra.ph/Pantry-Mice-vs-Attic-Rats-Two-Different-Problems-in-One-Waco-House-12-03)
 - [Squirrels or Rats? Reading Attic Noises in a Waco Home](https://telegra.ph/Squirrels-or-Rats-Reading-Attic-Noises-in-a-Waco-Home-12-03)
 - [AC Lines and Utility Penetrations: The Small Gaps Waco Rodents Use](https://rodentcontrolwacotexas.neocities.org/ac-line-penetrations)
+- [Trash, Compost and Recycling: Keeping Waco Rodents Out of Waste Areas](https://telegra.ph/Trash-Compost-and-Recycling-Keeping-Waco-Rodents-Out-of-Waste-Areas-12-03)
+- [Just Moved In? Rodent Checks for Your First Weekend in a Waco Home](https://telegra.ph/Just-Moved-In-Rodent-Checks-for-Your-First-Weekend-in-a-Waco-Home-12-03)
+- [Roof Vents, Turbines and Chimneys: Rodent Entry From Above](https://rodentcontrolwacotexas.neocities.org/roof-vents-chimney-entry)
 
 ## Getting help in the Waco area
 
