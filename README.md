@@ -44,6 +44,8 @@ These published guides go deeper on specific signs and checks:
 - [Dead Rat Smell in the Wall: How Long It Lasts and What Actually Helps](https://telegra.ph/Dead-Rat-Smell-in-the-Wall-How-Long-It-Lasts-and-What-Actually-Helps-12-03)
 - [Rodent-Proofing Your Waco Home for Winter: A Room-by-Room Checklist](https://telegra.ph/Rodent-Proofing-Your-Waco-Home-for-Winter-A-Room-by-Room-Checklist-12-03)
 - [Rodent-Proofing a Rental Property in Waco: A Landlord's Between-Tenant Checklist](https://telegra.ph/Rodent-Proofing-a-Rental-Property-in-Waco-A-Landlords-Between-Tenant-Checklist-12-03)
+- [Found Rat Droppings? Your First 48 Hours in a Waco Home](https://telegra.ph/Found-Rat-Droppings-Your-First-48-Hours-in-a-Waco-Home-12-03)
+- [Mice in the Walls: Signs Waco Homeowners Miss](https://rodentcontrolwacotexas.neocities.org/mice-in-the-walls)
 
 ## Getting help in the Waco area
 
