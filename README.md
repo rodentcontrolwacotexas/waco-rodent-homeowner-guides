@@ -98,6 +98,8 @@ These published guides go deeper on specific signs and checks:
 - [HVAC Ducts and Rodent Damage: Signs in a Waco Home](https://rodentcontrolwacotexas.neocities.org/hvac-ducts-rodent-damage)
 - [How Long Does Rodent Exclusion Take? A Waco Timeline From Inspection to Sealed Home](https://telegra.ph/How-Long-Does-Rodent-Exclusion-Take-A-Waco-Timeline-From-Inspection-to-Sealed-Home-12-03)
 - [Holiday Decorations in Storage: A December Rodent Check for Waco Attics and Garages](https://telegra.ph/Holiday-Decorations-in-Storage-A-December-Rodent-Check-for-Waco-Attics-and-Garages-12-03)
+- [Before Guests Arrive: December Rodent Checks for a Waco Home](https://telegra.ph/Before-Guests-Arrive-December-Rodent-Checks-for-a-Waco-Home-12-03)
+- [Rodents in Waco Restaurants and Food Businesses: Signs Owners Miss](https://rodentcontrolwacotexas.neocities.org/restaurants-food-businesses-rodent-signs)
 
 ## Getting help in the Waco area
 
