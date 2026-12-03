@@ -73,6 +73,13 @@ These published guides go deeper on specific signs and checks:
 - [Rodent-Proofing a Waco Home With Pets and Kids: Safer Sealing and Trapping Choices](https://telegra.ph/Rodent-Proofing-a-Waco-Home-With-Pets-and-Kids-Safer-Sealing-and-Trapping-Choices-12-03)
 - [Exclusion vs Extermination: Why Sealing the House Beats Poison Alone](https://telegra.ph/Exclusion-vs-Extermination-Why-Sealing-the-House-Beats-Poison-Alone-12-03)
 - [Cleaning Up Rodent Droppings Safely: Steps for Waco Homeowners](https://telegra.ph/Cleaning-Up-Rodent-Droppings-Safely-Steps-for-Waco-Homeowners-12-03)
+- [Checking Your Waco Attic Safely: A Homeowner's Flashlight Walk](https://telegra.ph/Checking-Your-Waco-Attic-Safely-A-Homeowners-Flashlight-Walk-12-03)
+- [After the Rodents Are Gone: Monitoring Your Waco Home for the Next Month](https://telegra.ph/After-the-Rodents-Are-Gone-Monitoring-Your-Waco-Home-for-the-Next-Month-12-03)
+- [Before the Cold Snap: December Rodent-Proofing Checks for Waco Homes](https://telegra.ph/Before-the-Cold-Snap-December-Rodent-Proofing-Checks-for-Waco-Homes-12-03)
+- [New or Old? Telling Fresh Rodent Signs From Leftovers in a Waco Home](https://telegra.ph/New-or-Old-Telling-Fresh-Rodent-Signs-From-Leftovers-in-a-Waco-Home-12-03)
+- [What Exclusion Work Typically Includes: A Homeowner's Walkthrough](https://telegra.ph/What-Exclusion-Work-Typically-Includes-A-Homeowners-Walkthrough-12-03)
+- [Garage Storage and Rodent Harborage: Raising, Sealing and Sorting](https://rodentcontrolwacotexas.neocities.org/garage-storage)
+- [Detached Sheds and Outbuildings: Keeping Rodents Out of Yard Storage](https://rodentcontrolwacotexas.neocities.org/detached-sheds-outbuildings)
 
 ## Getting help in the Waco area
 
