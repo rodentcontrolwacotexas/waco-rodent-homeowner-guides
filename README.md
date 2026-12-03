@@ -119,6 +119,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Daycares and Schools: Kitchen and Storage Checks That Protect Kids](https://telegra.ph/Rodents-in-Waco-Daycares-and-Schools-Kitchen-and-Storage-Checks-That-Protect-Kids-12-03)
 - [Rodents in Waco Churches and Community Halls: Kitchen and Storage Checks for Shared Buildings](https://telegra.ph/Rodents-in-Waco-Churches-and-Community-Halls-Kitchen-and-Storage-Checks-for-Shared-Buildings-12-03)
 - [Rodents in Waco Food Pantries: Donation Storage Checks That Protect Every Box](https://telegra.ph/Rodents-in-Waco-Food-Pantries-Donation-Storage-Checks-That-Protect-Every-Box-12-03)
+- [RVs and Campers in Winter Storage: Rodent Checks Before You Park](https://rodentcontrolwacotexas.neocities.org/rvs-campers-rodent-checks.html)
+- [New Construction in Waco: Rodent-Proofing Checks Before Move-In](https://rodentcontrolwacotexas.neocities.org/new-construction-rodent-checks.html)
 
 ## Getting help in the Waco area
 
