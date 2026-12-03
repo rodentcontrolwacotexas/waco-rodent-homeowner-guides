@@ -35,6 +35,7 @@ These published guides go deeper on specific signs and checks:
 - [Pecan Season Roof Rats in Waco: What to Check Before Winter](https://telegra.ph/Pecan-Season-Roof-Rats-in-Waco-What-to-Check-Before-Winter-12-03)
 - [Waco Rodent Control Resources](https://rodentcontrolwacotexas.com/waco-rodent-control-resources/)
 - [Scratching in the Ceiling at Night in Waco](https://rodentcontrolwacotexas.com/scratching-in-ceiling-at-night-waco/)
+- [Kitchen Mice Signs](https://rodentcontrolwacotexas.neocities.org/kitchen-mice-signs)
 
 ## Getting help in the Waco area
 
