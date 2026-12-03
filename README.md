@@ -129,6 +129,8 @@ These published guides go deeper on specific signs and checks:
 - [Lake Waco Second Homes: Vacant-Home Rodent Checks Between Visits](https://rodentcontrolwacotexas.neocities.org/lake-waco-second-homes-rodent-checks.html)
 - [Waco Short-Term Rentals: Between-Guest Rodent Checks for Hosts](https://rodentcontrolwacotexas.neocities.org/waco-short-term-rentals-rodent-checks.html)
 - [Waco Home Buyers: Rodent Signs to Ask About Before Closing](https://rodentcontrolwacotexas.neocities.org/waco-home-buyers-rodent-signs.html)
+- [After Exclusion Work: What a Follow-Up Visit Checks](https://telegra.ph/After-Exclusion-Work-What-a-Follow-Up-Visit-Checks-12-03)
+- [Selling a Waco Home: Rodent Signs to Fix Before Listing](https://telegra.ph/Selling-a-Waco-Home-Rodent-Signs-to-Fix-Before-Listing-12-03)
 
 ## Getting help in the Waco area
 
