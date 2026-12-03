@@ -36,6 +36,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Rodent Control Resources](https://rodentcontrolwacotexas.com/waco-rodent-control-resources/)
 - [Scratching in the Ceiling at Night in Waco](https://rodentcontrolwacotexas.com/scratching-in-ceiling-at-night-waco/)
 - [Kitchen Mice Signs](https://rodentcontrolwacotexas.neocities.org/kitchen-mice-signs)
+- [Garage Mice in Waco: Sealing the Door Gap Before Winter](https://telegra.ph/Garage-Mice-in-Waco-Sealing-the-Door-Gap-Before-Winter-12-03)
+- [Norway Rat Burrows in Waco Yards](https://telegra.ph/Norway-Rat-Burrows-in-Waco-Yards-What-the-Holes-Along-Your-Foundation-Mean-12-03)
 
 ## Getting help in the Waco area
 
