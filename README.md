@@ -48,6 +48,8 @@ These published guides go deeper on specific signs and checks:
 - [Mice in the Walls: Signs Waco Homeowners Miss](https://rodentcontrolwacotexas.neocities.org/mice-in-the-walls)
 - [Roof Rat or Norway Rat? Which One Is in Your Waco Home](https://telegra.ph/Roof-Rat-or-Norway-Rat-Which-One-Is-in-Your-Waco-Home-12-03)
 - [Rat Traps vs Mouse Traps: Choosing the Right Size in Waco](https://rodentcontrolwacotexas.neocities.org/rat-traps-vs-mouse-traps)
+- [Signs of Rats in a Waco Garage: A 10-Minute Check](https://telegra.ph/Signs-of-Rats-in-a-Waco-Garage-A-10-Minute-Check-12-03)
+- [What Attracts Rats to a Waco Yard (and How to Remove the Invitation)](https://telegra.ph/What-Attracts-Rats-to-a-Waco-Yard-and-How-to-Remove-the-Invitation-12-03)
 
 ## Getting help in the Waco area
 
