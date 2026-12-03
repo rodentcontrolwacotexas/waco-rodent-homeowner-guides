@@ -67,6 +67,9 @@ These published guides go deeper on specific signs and checks:
 - [Trash, Compost and Recycling: Keeping Waco Rodents Out of Waste Areas](https://telegra.ph/Trash-Compost-and-Recycling-Keeping-Waco-Rodents-Out-of-Waste-Areas-12-03)
 - [Just Moved In? Rodent Checks for Your First Weekend in a Waco Home](https://telegra.ph/Just-Moved-In-Rodent-Checks-for-Your-First-Weekend-in-a-Waco-Home-12-03)
 - [Roof Vents, Turbines and Chimneys: Rodent Entry From Above](https://rodentcontrolwacotexas.neocities.org/roof-vents-chimney-entry)
+- [Water Draws Rodents Too: Leaks, AC Condensate and Pet Bowls in Waco Homes](https://telegra.ph/Water-Draws-Rodents-Too-Leaks-AC-Condensate-and-Pet-Bowls-in-Waco-Homes-12-03)
+- [One-Way Doors: Letting Rodents Out Without Locking Them In](https://telegra.ph/One-Way-Doors-Letting-Rodents-Out-Without-Locking-Them-In-12-03)
+- [Foundation Cracks and Weep Holes: Ground-Level Rodent Entry in Waco Homes](https://rodentcontrolwacotexas.neocities.org/foundation-gaps)
 
 ## Getting help in the Waco area
 
