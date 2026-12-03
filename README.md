@@ -41,6 +41,7 @@ These published guides go deeper on specific signs and checks:
 - [Rat vs Mouse Droppings: A Waco Homeowner's Quick ID Guide](https://rodentcontrolwacotexas.neocities.org/rat-vs-mouse-droppings)
 - [Rat Rub Marks and Gnaw Marks: Reading the Signs in a Waco Home](https://rodentcontrolwacotexas.neocities.org/rub-marks-gnaw-marks)
 - [How Rats Get Into a Waco Attic: 7 Entry Points to Check](https://rodentcontrolwacotexas.neocities.org/attic-entry-points)
+- [Dead Rat Smell in the Wall: How Long It Lasts and What Actually Helps](https://telegra.ph/Dead-Rat-Smell-in-the-Wall-How-Long-It-Lasts-and-What-Actually-Helps-12-03)
 
 ## Getting help in the Waco area
 
