@@ -38,6 +38,7 @@ These published guides go deeper on specific signs and checks:
 - [Kitchen Mice Signs](https://rodentcontrolwacotexas.neocities.org/kitchen-mice-signs)
 - [Garage Mice in Waco: Sealing the Door Gap Before Winter](https://telegra.ph/Garage-Mice-in-Waco-Sealing-the-Door-Gap-Before-Winter-12-03)
 - [Norway Rat Burrows in Waco Yards](https://telegra.ph/Norway-Rat-Burrows-in-Waco-Yards-What-the-Holes-Along-Your-Foundation-Mean-12-03)
+- [Rat vs Mouse Droppings: A Waco Homeowner's Quick ID Guide](https://rodentcontrolwacotexas.neocities.org/rat-vs-mouse-droppings)
 
 ## Getting help in the Waco area
 
