@@ -96,6 +96,7 @@ These published guides go deeper on specific signs and checks:
 - [How to Store Firewood Without Inviting Rodents](https://telegra.ph/How-to-Store-Firewood-Without-Inviting-Rodents-12-03)
 - [Rodent-Proofing an Older Home: Where Age Shows First](https://telegra.ph/Rodent-Proofing-an-Older-Home-Where-Age-Shows-First-12-03)
 - [HVAC Ducts and Rodent Damage: Signs in a Waco Home](https://rodentcontrolwacotexas.neocities.org/hvac-ducts-rodent-damage)
+
 ## Getting help in the Waco area
 
 Our referral service covers Waco, Woodway, Hewitt, Robinson, Bellmead, and China Spring, along with nearby parts of McLennan County. Before any work begins, ask the professional for a written price and a clear scope: what will be sealed, what trapping is included, and what follow-up is planned. This guide is general information for homeowners and is not a substitute for an inspection of your home.
