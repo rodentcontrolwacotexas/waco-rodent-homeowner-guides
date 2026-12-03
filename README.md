@@ -125,6 +125,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Window and Door Screens: Rodent Checks for Torn Mesh and Frame Gaps](https://telegra.ph/Waco-Window-and-Door-Screens-Rodent-Checks-for-Torn-Mesh-and-Frame-Gaps-12-03)
 - [Waco Warehouses and Loading Docks: Rodent Checks Around Dock Doors and Pallets](https://telegra.ph/Waco-Warehouses-and-Loading-Docks-Rodent-Checks-Around-Dock-Doors-and-Pallets-12-03)
 - [Waco Mobile Homes: Skirting and Under-Home Rodent Checks](https://telegra.ph/Waco-Mobile-Homes-Skirting-and-Under-Home-Rodent-Checks-12-03)
+- [Waco HOAs and Neighborhoods: Shared-Fence, Greenbelt and Dumpster Rodent Checks](https://rodentcontrolwacotexas.neocities.org/waco-hoa-neighborhood-rodent-checks.html)
+- [Lake Waco Second Homes: Vacant-Home Rodent Checks Between Visits](https://rodentcontrolwacotexas.neocities.org/lake-waco-second-homes-rodent-checks.html)
 
 ## Getting help in the Waco area
 
