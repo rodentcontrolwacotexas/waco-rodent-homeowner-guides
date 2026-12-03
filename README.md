@@ -96,6 +96,8 @@ These published guides go deeper on specific signs and checks:
 - [How to Store Firewood Without Inviting Rodents](https://telegra.ph/How-to-Store-Firewood-Without-Inviting-Rodents-12-03)
 - [Rodent-Proofing an Older Home: Where Age Shows First](https://telegra.ph/Rodent-Proofing-an-Older-Home-Where-Age-Shows-First-12-03)
 - [HVAC Ducts and Rodent Damage: Signs in a Waco Home](https://rodentcontrolwacotexas.neocities.org/hvac-ducts-rodent-damage)
+- [How Long Does Rodent Exclusion Take? A Waco Timeline From Inspection to Sealed Home](https://telegra.ph/How-Long-Does-Rodent-Exclusion-Take-A-Waco-Timeline-From-Inspection-to-Sealed-Home-12-03)
+- [Holiday Decorations in Storage: A December Rodent Check for Waco Attics and Garages](https://telegra.ph/Holiday-Decorations-in-Storage-A-December-Rodent-Check-for-Waco-Attics-and-Garages-12-03)
 
 ## Getting help in the Waco area
 
