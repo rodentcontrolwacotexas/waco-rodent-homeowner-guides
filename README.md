@@ -62,6 +62,8 @@ These published guides go deeper on specific signs and checks:
 - [How to Read a Pest-Control Quote: What a Waco Rodent Quote Should Itemize](https://telegra.ph/How-to-Read-a-Pest-Control-Quote-What-a-Waco-Rodent-Quote-Should-Itemize-12-03)
 - [Why Rats Come Back After Trapping: The Exclusion Gaps Waco Homeowners Miss](https://telegra.ph/Why-Rats-Come-Back-After-Trapping-The-Exclusion-Gaps-Waco-Homeowners-Miss-12-03)
 - [Pantry Mice vs Attic Rats: Two Different Problems in One Waco House](https://telegra.ph/Pantry-Mice-vs-Attic-Rats-Two-Different-Problems-in-One-Waco-House-12-03)
+- [Squirrels or Rats? Reading Attic Noises in a Waco Home](https://telegra.ph/Squirrels-or-Rats-Reading-Attic-Noises-in-a-Waco-Home-12-03)
+- [AC Lines and Utility Penetrations: The Small Gaps Waco Rodents Use](https://rodentcontrolwacotexas.neocities.org/ac-line-penetrations)
 
 ## Getting help in the Waco area
 
