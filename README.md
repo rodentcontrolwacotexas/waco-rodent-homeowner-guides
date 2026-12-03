@@ -114,6 +114,11 @@ These published guides go deeper on specific signs and checks:
 - [Waco Backyard Sheds and Workshops: Rodent Checks for Tools, Feed and Stored Gear](https://telegra.ph/Waco-Backyard-Sheds-and-Workshops-Rodent-Checks-for-Tools-Feed-and-Stored-Gear-12-03)
 - [Rodents in Waco Barns and Small Farms: Feed Storage Checks That Cut Losses](https://telegra.ph/Rodents-in-Waco-Barns-and-Small-Farms-Feed-Storage-Checks-That-Cut-Losses-12-03)
 - [Waco Porches and Decks: Under-Deck Rodent Checks Before Winter](https://telegra.ph/Waco-Porches-and-Decks-Under-Deck-Rodent-Checks-Before-Winter-12-03)
+- [Rodents in Waco Rental Homes: Turnover Checks Landlords Should Run Between Tenants](https://telegra.ph/Rodents-in-Waco-Rental-Homes-Turnover-Checks-Landlords-Should-Run-Between-Tenants-12-03)
+- [Waco Gutters and Downspouts: Rodent Checks at the Roof Edge](https://telegra.ph/Waco-Gutters-and-Downspouts-Rodent-Checks-at-the-Roof-Edge-12-03)
+- [Rodents in Waco Daycares and Schools: Kitchen and Storage Checks That Protect Kids](https://telegra.ph/Rodents-in-Waco-Daycares-and-Schools-Kitchen-and-Storage-Checks-That-Protect-Kids-12-03)
+- [Rodents in Waco Churches and Community Halls: Kitchen and Storage Checks for Shared Buildings](https://telegra.ph/Rodents-in-Waco-Churches-and-Community-Halls-Kitchen-and-Storage-Checks-for-Shared-Buildings-12-03)
+- [Rodents in Waco Food Pantries: Donation Storage Checks That Protect Every Box](https://telegra.ph/Rodents-in-Waco-Food-Pantries-Donation-Storage-Checks-That-Protect-Every-Box-12-03)
 
 ## Getting help in the Waco area
 
