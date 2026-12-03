@@ -92,6 +92,9 @@ These published guides go deeper on specific signs and checks:
 - [Keeping Rodents Out of a Home Office or Studio Space](https://telegra.ph/Keeping-Rodents-Out-of-a-Home-Office-or-Studio-Space-12-03)
 - [What to Do in the First 24 Hours After Seeing a Rat Indoors](https://telegra.ph/What-to-Do-in-the-First-24-Hours-After-Seeing-a-Rat-Indoors-12-03)
 - [Play Areas and Sandboxes: Keeping Rodents Away From Where Children Play](https://rodentcontrolwacotexas.neocities.org/play-areas-sandboxes)
+- [Utility Rooms and Water Heaters: The Warm Corners Rodents Love](https://rodentcontrolwacotexas.neocities.org/utility-rooms-water-heaters.html)
+- [How to Store Firewood Without Inviting Rodents](https://telegra.ph/How-to-Store-Firewood-Without-Inviting-Rodents-12-03)
+- [Rodent-Proofing an Older Home: Where Age Shows First](https://telegra.ph/Rodent-Proofing-an-Older-Home-Where-Age-Shows-First-12-03)
 
 ## Getting help in the Waco area
 
