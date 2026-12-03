@@ -59,6 +59,9 @@ These published guides go deeper on specific signs and checks:
 - [Tree Trimming for Roof Rats: Cutting the Bridges to Your Waco Roof](https://telegra.ph/Tree-Trimming-for-Roof-Rats-Cutting-the-Bridges-to-Your-Waco-Roof-12-03)
 - [Sealing Pipe Holes Room by Room: A Waco Homeowner's Guide](https://rodentcontrolwacotexas.neocities.org/sealing-pipe-holes)
 - [Fence Lines and Woodpiles: The Harborage Check Waco Yards Need](https://rodentcontrolwacotexas.neocities.org/fence-line-woodpile-check)
+- [How to Read a Pest-Control Quote: What a Waco Rodent Quote Should Itemize](https://telegra.ph/How-to-Read-a-Pest-Control-Quote-What-a-Waco-Rodent-Quote-Should-Itemize-12-03)
+- [Why Rats Come Back After Trapping: The Exclusion Gaps Waco Homeowners Miss](https://telegra.ph/Why-Rats-Come-Back-After-Trapping-The-Exclusion-Gaps-Waco-Homeowners-Miss-12-03)
+- [Pantry Mice vs Attic Rats: Two Different Problems in One Waco House](https://telegra.ph/Pantry-Mice-vs-Attic-Rats-Two-Different-Problems-in-One-Waco-House-12-03)
 
 ## Getting help in the Waco area
 
