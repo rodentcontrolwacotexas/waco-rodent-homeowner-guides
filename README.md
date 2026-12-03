@@ -54,6 +54,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodent Exclusion Materials That Actually Hold: A Waco Homeowner's Guide](https://telegra.ph/Rodent-Exclusion-Materials-That-Actually-Hold-A-Waco-Homeowners-Guide-12-03)
 - [Waco's Rodent Calendar: What to Check in Each Season](https://telegra.ph/Wacos-Rodent-Calendar-What-to-Check-in-Each-Season-12-03)
 - [Rodent Damage in Attic Insulation: What Waco Homeowners Should Know](https://telegra.ph/Rodent-Damage-in-Attic-Insulation-What-Waco-Homeowners-Should-Know-12-03)
+- [Pet Food and Birdseed: Storing Them So Waco Rodents Can't](https://telegra.ph/Pet-Food-and-Birdseed-Storing-Them-So-Waco-Rodents-Cant-12-03)
+- [Rodent-Proofing Your Waco Kitchen: The Weekend Pass](https://rodentcontrolwacotexas.neocities.org/kitchen-rodent-proofing)
 
 ## Getting help in the Waco area
 
