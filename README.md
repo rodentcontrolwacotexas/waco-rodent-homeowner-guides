@@ -100,6 +100,7 @@ These published guides go deeper on specific signs and checks:
 - [Holiday Decorations in Storage: A December Rodent Check for Waco Attics and Garages](https://telegra.ph/Holiday-Decorations-in-Storage-A-December-Rodent-Check-for-Waco-Attics-and-Garages-12-03)
 - [Before Guests Arrive: December Rodent Checks for a Waco Home](https://telegra.ph/Before-Guests-Arrive-December-Rodent-Checks-for-a-Waco-Home-12-03)
 - [Rodents in Waco Restaurants and Food Businesses: Signs Owners Miss](https://rodentcontrolwacotexas.neocities.org/restaurants-food-businesses-rodent-signs)
+- [Solar Panels and Rodent Roof Gaps: Checks for Waco Homes](https://rodentcontrolwacotexas.neocities.org/solar-panel-roof-gaps)
 
 ## Getting help in the Waco area
 
