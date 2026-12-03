@@ -101,6 +101,8 @@ These published guides go deeper on specific signs and checks:
 - [Before Guests Arrive: December Rodent Checks for a Waco Home](https://telegra.ph/Before-Guests-Arrive-December-Rodent-Checks-for-a-Waco-Home-12-03)
 - [Rodents in Waco Restaurants and Food Businesses: Signs Owners Miss](https://rodentcontrolwacotexas.neocities.org/restaurants-food-businesses-rodent-signs)
 - [Solar Panels and Rodent Roof Gaps: Checks for Waco Homes](https://rodentcontrolwacotexas.neocities.org/solar-panel-roof-gaps)
+- [Rodents and Waco Chicken Coops: Signs Backyard Hen Keepers Miss](https://rodentcontrolwacotexas.neocities.org/chicken-coops-rodent-signs)
+- [Home Gyms and Garage Workouts: Rodent Checks for Waco Homes](https://telegra.ph/Home-Gyms-and-Garage-Workouts-Rodent-Checks-for-Waco-Homes-12-03)
 
 ## Getting help in the Waco area
 
