@@ -88,6 +88,10 @@ These published guides go deeper on specific signs and checks:
 - [Rodent-Proofing a Rental Home: What Tenants Can Do Without Renovating](https://telegra.ph/Rodent-Proofing-a-Rental-Home-What-Tenants-Can-Do-Without-Renovating-12-03)
 - [Roof Rats vs Norway Rats: Telling Them Apart in a Waco Home](https://telegra.ph/Roof-Rats-vs-Norway-Rats-Telling-Them-Apart-in-a-Waco-Home-12-03)
 - [Pools, Patios and Outdoor Kitchens: Keeping Rodents Away From Backyard Living](https://rodentcontrolwacotexas.neocities.org/pools-patios-outdoor-kitchens)
+- [Preparing Your Home Before a Rodent Inspection: A Same-Day Checklist](https://telegra.ph/Preparing-Your-Home-Before-a-Rodent-Inspection-A-Same-Day-Checklist-12-03)
+- [Keeping Rodents Out of a Home Office or Studio Space](https://telegra.ph/Keeping-Rodents-Out-of-a-Home-Office-or-Studio-Space-12-03)
+- [What to Do in the First 24 Hours After Seeing a Rat Indoors](https://telegra.ph/What-to-Do-in-the-First-24-Hours-After-Seeing-a-Rat-Indoors-12-03)
+- [Play Areas and Sandboxes: Keeping Rodents Away From Where Children Play](https://rodentcontrolwacotexas.neocities.org/play-areas-sandboxes)
 
 ## Getting help in the Waco area
 
