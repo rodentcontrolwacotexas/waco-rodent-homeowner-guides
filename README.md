@@ -103,6 +103,7 @@ These published guides go deeper on specific signs and checks:
 - [Solar Panels and Rodent Roof Gaps: Checks for Waco Homes](https://rodentcontrolwacotexas.neocities.org/solar-panel-roof-gaps)
 - [Rodents and Waco Chicken Coops: Signs Backyard Hen Keepers Miss](https://rodentcontrolwacotexas.neocities.org/chicken-coops-rodent-signs)
 - [Home Gyms and Garage Workouts: Rodent Checks for Waco Homes](https://telegra.ph/Home-Gyms-and-Garage-Workouts-Rodent-Checks-for-Waco-Homes-12-03)
+- [Mice in a Waco Laundry Room: Dryer Vents, Lint and Pipe Gaps](https://telegra.ph/Mice-in-a-Waco-Laundry-Room-Dryer-Vents-Lint-and-Pipe-Gaps-12-03)
 
 ## Getting help in the Waco area
 
