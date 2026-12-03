@@ -80,6 +80,9 @@ These published guides go deeper on specific signs and checks:
 - [What Exclusion Work Typically Includes: A Homeowner's Walkthrough](https://telegra.ph/What-Exclusion-Work-Typically-Includes-A-Homeowners-Walkthrough-12-03)
 - [Garage Storage and Rodent Harborage: Raising, Sealing and Sorting](https://rodentcontrolwacotexas.neocities.org/garage-storage)
 - [Detached Sheds and Outbuildings: Keeping Rodents Out of Yard Storage](https://rodentcontrolwacotexas.neocities.org/detached-sheds-outbuildings)
+- [How to Check Whether a Rodent Provider Serves Your Waco Neighborhood](https://telegra.ph/How-to-Check-Whether-a-Rodent-Provider-Serves-Your-Waco-Neighborhood-12-03)
+- [Reading a Rodent Inspection Report: What the Notes Mean](https://telegra.ph/Reading-a-Rodent-Inspection-Report-What-the-Notes-Mean-12-03)
+- [Vegetable Gardens and Fruit Trees: Keeping Rodents Out of the Harvest](https://rodentcontrolwacotexas.neocities.org/gardens-fruit-trees)
 
 ## Getting help in the Waco area
 
