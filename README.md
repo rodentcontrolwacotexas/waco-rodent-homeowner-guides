@@ -42,6 +42,8 @@ These published guides go deeper on specific signs and checks:
 - [Rat Rub Marks and Gnaw Marks: Reading the Signs in a Waco Home](https://rodentcontrolwacotexas.neocities.org/rub-marks-gnaw-marks)
 - [How Rats Get Into a Waco Attic: 7 Entry Points to Check](https://rodentcontrolwacotexas.neocities.org/attic-entry-points)
 - [Dead Rat Smell in the Wall: How Long It Lasts and What Actually Helps](https://telegra.ph/Dead-Rat-Smell-in-the-Wall-How-Long-It-Lasts-and-What-Actually-Helps-12-03)
+- [Rodent-Proofing Your Waco Home for Winter: A Room-by-Room Checklist](https://telegra.ph/Rodent-Proofing-Your-Waco-Home-for-Winter-A-Room-by-Room-Checklist-12-03)
+- [Rodent-Proofing a Rental Property in Waco: A Landlord's Between-Tenant Checklist](https://telegra.ph/Rodent-Proofing-a-Rental-Property-in-Waco-A-Landlords-Between-Tenant-Checklist-12-03)
 
 ## Getting help in the Waco area
 
