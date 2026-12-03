@@ -131,6 +131,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Home Buyers: Rodent Signs to Ask About Before Closing](https://rodentcontrolwacotexas.neocities.org/waco-home-buyers-rodent-signs.html)
 - [After Exclusion Work: What a Follow-Up Visit Checks](https://telegra.ph/After-Exclusion-Work-What-a-Follow-Up-Visit-Checks-12-03)
 - [Selling a Waco Home: Rodent Signs to Fix Before Listing](https://telegra.ph/Selling-a-Waco-Home-Rodent-Signs-to-Fix-Before-Listing-12-03)
+- [Waco Well Houses and Rural Properties: Rodent Checks Around Tanks, Pumps and Pipe Runs](https://rodentcontrolwacotexas.neocities.org/waco-well-houses-rural-properties-rodent-checks.html)
+- [Rodents in Waco Greenhouses and Nurseries: Plant-Storage Checks](https://rodentcontrolwacotexas.neocities.org/waco-greenhouses-nurseries-rodent-checks.html)
 
 ## Getting help in the Waco area
 
