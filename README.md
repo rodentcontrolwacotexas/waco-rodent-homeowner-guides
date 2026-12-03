@@ -70,6 +70,9 @@ These published guides go deeper on specific signs and checks:
 - [Water Draws Rodents Too: Leaks, AC Condensate and Pet Bowls in Waco Homes](https://telegra.ph/Water-Draws-Rodents-Too-Leaks-AC-Condensate-and-Pet-Bowls-in-Waco-Homes-12-03)
 - [One-Way Doors: Letting Rodents Out Without Locking Them In](https://telegra.ph/One-Way-Doors-Letting-Rodents-Out-Without-Locking-Them-In-12-03)
 - [Foundation Cracks and Weep Holes: Ground-Level Rodent Entry in Waco Homes](https://rodentcontrolwacotexas.neocities.org/foundation-gaps)
+- [Rodent-Proofing a Waco Home With Pets and Kids: Safer Sealing and Trapping Choices](https://telegra.ph/Rodent-Proofing-a-Waco-Home-With-Pets-and-Kids-Safer-Sealing-and-Trapping-Choices-12-03)
+- [Exclusion vs Extermination: Why Sealing the House Beats Poison Alone](https://telegra.ph/Exclusion-vs-Extermination-Why-Sealing-the-House-Beats-Poison-Alone-12-03)
+- [Cleaning Up Rodent Droppings Safely: Steps for Waco Homeowners](https://telegra.ph/Cleaning-Up-Rodent-Droppings-Safely-Steps-for-Waco-Homeowners-12-03)
 
 ## Getting help in the Waco area
 
