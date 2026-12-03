@@ -1,2 +1,41 @@
-# waco-rodent-homeowner-guides
-Homeowner guides for identifying and excluding rats and mice in Waco, TX — by Rodent Control Waco Texas (referral service).
+# Waco Rodent Homeowner Guides
+
+Rodent Control Waco Texas is a rodent-only referral service for homeowners in Waco and McLennan County, Texas. We help homeowners understand signs of rats and mice, decide what to check first, and connect with independent local rodent professionals who can inspect a home and quote the work. We do not perform extermination ourselves. To ask for help finding a local professional, call **(855) 591-1339**, Monday through Saturday, 7am to 7pm. Visit [our website](https://rodentcontrolwacotexas.com/) or find us on [Google Maps](https://maps.app.goo.gl/Hea1YzZbXngRmfRPA).
+
+## 1. Rat or mouse? Quick ID
+
+Start with droppings, but do not handle them with bare hands. Mouse droppings are small, about 1/8 to 1/4 inch long, with pointed ends, and often look like dark grains of rice scattered along walls, in cabinets, or near stored food. Rat droppings are larger, commonly about 1/2 to 3/4 inch long, with blunt or rounded ends. Roof rat droppings tend to be curved and tapered, while Norway rat droppings are more blunt and capsule-shaped. Fresh droppings are usually darker and softer than old, dry ones.
+
+Gnaw marks add a second clue. Mice leave small paired grooves on wood, plastic, food packaging, and wiring. Rats leave wider, deeper marks and can chew through softer building materials. New gnawing often looks lighter than the surrounding surface. Noise is the third clue. Mice usually make light scratching and scurrying sounds in walls or ceilings. Rats are heavier, so running, thumping, and gnawing in an attic at night often sound more solid. Roof rats are more likely to be heard overhead, while Norway rats are more often linked with burrows, garages, crawl spaces, and ground-level entry points. Compare droppings, gnawing, location, and noise together before choosing traps or repairs, since no single sign proves the species.
+
+## 2. The exclusion-first order
+
+For most homes, the practical order is inspect, seal, trap, and clean. Skipping the sealing step leaves the entry route open for the next animal.
+
+1. **Inspect.** Check the roofline, eaves, soffits, vents, chimney flashing, plumbing and utility penetrations, garage-door corners, crawl-space vents, and foundation. Look for gaps, droppings, rub marks, gnawed edges, and branches touching the roof.
+2. **Seal.** Use materials rodents cannot easily chew through. Use 1/4-inch hardware cloth over vents and larger openings, copper mesh packed into irregular gaps around pipes and wires, and sheet metal patches or flashing where wood or foam has already been gnawed. Add door sweeps under gapped doors, and trim branches reaching the roof.
+3. **Trap.** Plan trapping with the sealing work so rodents already inside are not shut in without a removal plan. Place traps along walls and known runways, check them often, and keep them away from children and pets.
+4. **Clean.** Remove droppings and nesting material, fix leaks, store pet food and bird seed in closed containers, and clear clutter that gives rodents cover near walls. Cleaning after removal makes new droppings easier to spot.
+
+Never use loose poison indoors. Poison does not close a hole, and a rodent that dies in a wall, ceiling, or attic can create odor and a difficult cleanup. Loose bait can also be reached by children or pets. Ask a professional before considering any poison outdoors.
+
+## 3. Seasonal checklist for Waco
+
+- **Fall:** During mast and pecan season, pick up fallen pecans and acorns, trim branches over the roof, and seal roofline gaps before colder weather.
+- **Winter:** Watch for attic moves as rodents seek shelter from cold. Listen for night noise, check vents and insulation trails, and seal openings around the eaves.
+- **Spring:** Storms and flooding can push Norway rats out of burrows toward garages, crawl spaces, and higher ground. After heavy rain, check foundations, drainage, and debris piles.
+- **Summer:** Heat increases water seeking. Fix plumbing and air-conditioning leaks, empty standing water where practical, and seal gaps around pipes and utility lines.
+
+## 4. Guides
+
+These published guides go deeper on specific signs and checks:
+
+- [Attic Rat Exclusion Checklist](https://rodentcontrolwacotexas.neocities.org/attic-rat-exclusion-checklist)
+- [Crawl Space Rodent Signs](https://rodentcontrolwacotexas.neocities.org/crawl-space-rodent-signs)
+- [Pecan Season Roof Rats in Waco: What to Check Before Winter](https://telegra.ph/Pecan-Season-Roof-Rats-in-Waco-What-to-Check-Before-Winter-12-03)
+- [Waco Rodent Control Resources](https://rodentcontrolwacotexas.com/waco-rodent-control-resources/)
+- [Scratching in the Ceiling at Night in Waco](https://rodentcontrolwacotexas.com/scratching-in-ceiling-at-night-waco/)
+
+## Getting help in the Waco area
+
+Our referral service covers Waco, Woodway, Hewitt, Robinson, Bellmead, and China Spring, along with nearby parts of McLennan County. Before any work begins, ask the professional for a written price and a clear scope: what will be sealed, what trapping is included, and what follow-up is planned. This guide is general information for homeowners and is not a substitute for an inspection of your home.
