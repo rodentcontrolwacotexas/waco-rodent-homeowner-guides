@@ -83,6 +83,8 @@ These published guides go deeper on specific signs and checks:
 - [How to Check Whether a Rodent Provider Serves Your Waco Neighborhood](https://telegra.ph/How-to-Check-Whether-a-Rodent-Provider-Serves-Your-Waco-Neighborhood-12-03)
 - [Reading a Rodent Inspection Report: What the Notes Mean](https://telegra.ph/Reading-a-Rodent-Inspection-Report-What-the-Notes-Mean-12-03)
 - [Vegetable Gardens and Fruit Trees: Keeping Rodents Out of the Harvest](https://rodentcontrolwacotexas.neocities.org/gardens-fruit-trees)
+- [A Seasonal Rodent Calendar: Month-by-Month Checks for Waco Homes](https://telegra.ph/A-Seasonal-Rodent-Calendar-Month-by-Month-Checks-for-Waco-Homes-12-03)
+- [Bird Feeders and Outdoor Pet Food: Feeding Pets and Birds Without Feeding Rodents](https://rodentcontrolwacotexas.neocities.org/bird-feeders-pet-food)
 
 ## Getting help in the Waco area
 
