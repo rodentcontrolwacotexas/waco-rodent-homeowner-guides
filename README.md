@@ -127,6 +127,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Mobile Homes: Skirting and Under-Home Rodent Checks](https://telegra.ph/Waco-Mobile-Homes-Skirting-and-Under-Home-Rodent-Checks-12-03)
 - [Waco HOAs and Neighborhoods: Shared-Fence, Greenbelt and Dumpster Rodent Checks](https://rodentcontrolwacotexas.neocities.org/waco-hoa-neighborhood-rodent-checks.html)
 - [Lake Waco Second Homes: Vacant-Home Rodent Checks Between Visits](https://rodentcontrolwacotexas.neocities.org/lake-waco-second-homes-rodent-checks.html)
+- [Waco Short-Term Rentals: Between-Guest Rodent Checks for Hosts](https://rodentcontrolwacotexas.neocities.org/waco-short-term-rentals-rodent-checks.html)
+- [Waco Home Buyers: Rodent Signs to Ask About Before Closing](https://rodentcontrolwacotexas.neocities.org/waco-home-buyers-rodent-signs.html)
 
 ## Getting help in the Waco area
 
