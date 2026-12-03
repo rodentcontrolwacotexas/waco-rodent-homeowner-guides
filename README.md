@@ -121,6 +121,10 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Food Pantries: Donation Storage Checks That Protect Every Box](https://telegra.ph/Rodents-in-Waco-Food-Pantries-Donation-Storage-Checks-That-Protect-Every-Box-12-03)
 - [RVs and Campers in Winter Storage: Rodent Checks Before You Park](https://rodentcontrolwacotexas.neocities.org/rvs-campers-rodent-checks.html)
 - [New Construction in Waco: Rodent-Proofing Checks Before Move-In](https://rodentcontrolwacotexas.neocities.org/new-construction-rodent-checks.html)
+- [Mice in the Pantry: A Room-by-Room Cleanup Order That Works](https://telegra.ph/Mice-in-the-Pantry-A-Room-by-Room-Cleanup-Order-That-Works-12-03)
+- [Waco Window and Door Screens: Rodent Checks for Torn Mesh and Frame Gaps](https://telegra.ph/Waco-Window-and-Door-Screens-Rodent-Checks-for-Torn-Mesh-and-Frame-Gaps-12-03)
+- [Waco Warehouses and Loading Docks: Rodent Checks Around Dock Doors and Pallets](https://telegra.ph/Waco-Warehouses-and-Loading-Docks-Rodent-Checks-Around-Dock-Doors-and-Pallets-12-03)
+- [Waco Mobile Homes: Skirting and Under-Home Rodent Checks](https://telegra.ph/Waco-Mobile-Homes-Skirting-and-Under-Home-Rodent-Checks-12-03)
 
 ## Getting help in the Waco area
 
