@@ -109,6 +109,11 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Apartments and Duplexes: Shared-Wall Signs and What to Do](https://rodentcontrolwacotexas.neocities.org/apartments-duplexes-rodent-signs)
 - [Older Waco Homes: Rodent Checks for Pier-and-Beam Houses and Settled Foundations](https://telegra.ph/Older-Waco-Homes-Rodent-Checks-for-Pier-and-Beam-Houses-and-Settled-Foundations-12-03)
 - [Waco Pet Doors and Rodents: Keeping Dog Doors From Becoming Rodent Doors](https://telegra.ph/Waco-Pet-Doors-and-Rodents-Keeping-Dog-Doors-From-Becoming-Rodent-Doors-12-03)
+- [Pet Doors and Rodents in Waco: Checks for Dog Doors, Flaps and Food Bowls](https://rodentcontrolwacotexas.neocities.org/pet-doors-rodent-checks)
+- [Waco Winter Firewood: Rodent Checks for Logs Stored Near the House](https://telegra.ph/Waco-Winter-Firewood-Rodent-Checks-for-Logs-Stored-Near-the-House-12-03)
+- [Waco Backyard Sheds and Workshops: Rodent Checks for Tools, Feed and Stored Gear](https://telegra.ph/Waco-Backyard-Sheds-and-Workshops-Rodent-Checks-for-Tools-Feed-and-Stored-Gear-12-03)
+- [Rodents in Waco Barns and Small Farms: Feed Storage Checks That Cut Losses](https://telegra.ph/Rodents-in-Waco-Barns-and-Small-Farms-Feed-Storage-Checks-That-Cut-Losses-12-03)
+- [Waco Porches and Decks: Under-Deck Rodent Checks Before Winter](https://telegra.ph/Waco-Porches-and-Decks-Under-Deck-Rodent-Checks-Before-Winter-12-03)
 
 ## Getting help in the Waco area
 
