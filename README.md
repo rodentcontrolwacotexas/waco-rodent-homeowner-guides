@@ -56,6 +56,9 @@ These published guides go deeper on specific signs and checks:
 - [Rodent Damage in Attic Insulation: What Waco Homeowners Should Know](https://telegra.ph/Rodent-Damage-in-Attic-Insulation-What-Waco-Homeowners-Should-Know-12-03)
 - [Pet Food and Birdseed: Storing Them So Waco Rodents Can't](https://telegra.ph/Pet-Food-and-Birdseed-Storing-Them-So-Waco-Rodents-Cant-12-03)
 - [Rodent-Proofing Your Waco Kitchen: The Weekend Pass](https://rodentcontrolwacotexas.neocities.org/kitchen-rodent-proofing)
+- [Tree Trimming for Roof Rats: Cutting the Bridges to Your Waco Roof](https://telegra.ph/Tree-Trimming-for-Roof-Rats-Cutting-the-Bridges-to-Your-Waco-Roof-12-03)
+- [Sealing Pipe Holes Room by Room: A Waco Homeowner's Guide](https://rodentcontrolwacotexas.neocities.org/sealing-pipe-holes)
+- [Fence Lines and Woodpiles: The Harborage Check Waco Yards Need](https://rodentcontrolwacotexas.neocities.org/fence-line-woodpile-check)
 
 ## Getting help in the Waco area
 
