@@ -85,6 +85,9 @@ These published guides go deeper on specific signs and checks:
 - [Vegetable Gardens and Fruit Trees: Keeping Rodents Out of the Harvest](https://rodentcontrolwacotexas.neocities.org/gardens-fruit-trees)
 - [A Seasonal Rodent Calendar: Month-by-Month Checks for Waco Homes](https://telegra.ph/A-Seasonal-Rodent-Calendar-Month-by-Month-Checks-for-Waco-Homes-12-03)
 - [Bird Feeders and Outdoor Pet Food: Feeding Pets and Birds Without Feeding Rodents](https://rodentcontrolwacotexas.neocities.org/bird-feeders-pet-food)
+- [Rodent-Proofing a Rental Home: What Tenants Can Do Without Renovating](https://telegra.ph/Rodent-Proofing-a-Rental-Home-What-Tenants-Can-Do-Without-Renovating-12-03)
+- [Roof Rats vs Norway Rats: Telling Them Apart in a Waco Home](https://telegra.ph/Roof-Rats-vs-Norway-Rats-Telling-Them-Apart-in-a-Waco-Home-12-03)
+- [Pools, Patios and Outdoor Kitchens: Keeping Rodents Away From Backyard Living](https://rodentcontrolwacotexas.neocities.org/pools-patios-outdoor-kitchens)
 
 ## Getting help in the Waco area
 
