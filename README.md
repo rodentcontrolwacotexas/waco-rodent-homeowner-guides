@@ -105,6 +105,7 @@ These published guides go deeper on specific signs and checks:
 - [Home Gyms and Garage Workouts: Rodent Checks for Waco Homes](https://telegra.ph/Home-Gyms-and-Garage-Workouts-Rodent-Checks-for-Waco-Homes-12-03)
 - [Mice in a Waco Laundry Room: Dryer Vents, Lint and Pipe Gaps](https://telegra.ph/Mice-in-a-Waco-Laundry-Room-Dryer-Vents-Lint-and-Pipe-Gaps-12-03)
 - [Rodents and Waco Storage Units: Checks Before You Rent or Load](https://rodentcontrolwacotexas.neocities.org/storage-units-rodent-checks)
+- [Rodents and Waco Holiday Travel: Checks Before You Leave Home Empty](https://telegra.ph/Rodents-and-Waco-Holiday-Travel-Checks-Before-You-Leave-Home-Empty-12-03)
 
 ## Getting help in the Waco area
 
