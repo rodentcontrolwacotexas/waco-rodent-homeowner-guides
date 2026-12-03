@@ -46,6 +46,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodent-Proofing a Rental Property in Waco: A Landlord's Between-Tenant Checklist](https://telegra.ph/Rodent-Proofing-a-Rental-Property-in-Waco-A-Landlords-Between-Tenant-Checklist-12-03)
 - [Found Rat Droppings? Your First 48 Hours in a Waco Home](https://telegra.ph/Found-Rat-Droppings-Your-First-48-Hours-in-a-Waco-Home-12-03)
 - [Mice in the Walls: Signs Waco Homeowners Miss](https://rodentcontrolwacotexas.neocities.org/mice-in-the-walls)
+- [Roof Rat or Norway Rat? Which One Is in Your Waco Home](https://telegra.ph/Roof-Rat-or-Norway-Rat-Which-One-Is-in-Your-Waco-Home-12-03)
+- [Rat Traps vs Mouse Traps: Choosing the Right Size in Waco](https://rodentcontrolwacotexas.neocities.org/rat-traps-vs-mouse-traps)
 
 ## Getting help in the Waco area
 
