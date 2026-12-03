@@ -52,6 +52,8 @@ These published guides go deeper on specific signs and checks:
 - [What Attracts Rats to a Waco Yard (and How to Remove the Invitation)](https://telegra.ph/What-Attracts-Rats-to-a-Waco-Yard-and-How-to-Remove-the-Invitation-12-03)
 - [Crawl Space Vents: Keeping Rodents Out Without Blocking Airflow](https://rodentcontrolwacotexas.neocities.org/crawl-space-vents)
 - [Rodent Exclusion Materials That Actually Hold: A Waco Homeowner's Guide](https://telegra.ph/Rodent-Exclusion-Materials-That-Actually-Hold-A-Waco-Homeowners-Guide-12-03)
+- [Waco's Rodent Calendar: What to Check in Each Season](https://telegra.ph/Wacos-Rodent-Calendar-What-to-Check-in-Each-Season-12-03)
+- [Rodent Damage in Attic Insulation: What Waco Homeowners Should Know](https://telegra.ph/Rodent-Damage-in-Attic-Insulation-What-Waco-Homeowners-Should-Know-12-03)
 
 ## Getting help in the Waco area
 
