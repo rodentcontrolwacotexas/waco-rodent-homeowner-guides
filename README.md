@@ -213,6 +213,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Insurance Offices: Rodent Checks Around Supply Rooms and Quiet Corners](https://telegra.ph/Waco-Insurance-Offices-Rodent-Checks-Around-Supply-Rooms-and-Quiet-Corners-12-04)
 - [Rodents in Waco Dental Offices: Rodent Checks Around Break Rooms and Supply Storage](https://telegra.ph/Rodents-in-Waco-Dental-Offices-Rodent-Checks-Around-Break-Rooms-and-Supply-Storage-12-04)
 - [Waco Veterinary Clinics: Rodent Checks Around Food Storage and Kennel Areas](https://telegra.ph/Waco-Veterinary-Clinics-Rodent-Checks-Around-Food-Storage-and-Kennel-Areas-12-04)
+- [Waco Feed and Farm Supply Stores: Rodent Checks Around Grain Storage and Loading Docks](https://rodentcontrolwacotexas.neocities.org/waco-feed-stores-rodent-checks.html)
+- [Rodents in Waco Grocery Stores: Rodent Checks Around Stockrooms and Receiving Doors](https://rodentcontrolwacotexas.neocities.org/waco-grocery-stores-rodent-checks.html)
 
 ## Getting help in the Waco area
 
