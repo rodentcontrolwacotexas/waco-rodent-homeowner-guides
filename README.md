@@ -157,6 +157,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Vehicle Storage Yards: Rodent Checks Around Parked Cars and Trucks](https://rodentcontrolwacotexas.neocities.org/waco-vehicle-storage-yards-rodent-checks.html)
 - [Rodents in Waco Dance Studios: Costume Storage and Break-Room Checks](https://rodentcontrolwacotexas.neocities.org/waco-dance-studios-rodent-checks.html)
 - [Waco Martial Arts Gyms: Rodent Checks Around Mats and Gear Storage](https://rodentcontrolwacotexas.neocities.org/waco-martial-arts-gyms-rodent-checks.html)
+- [Waco Daycare and Childcare Centers: Rodent Checks Around Snack Storage and Nap Rooms](https://rodentcontrolwacotexas.neocities.org/waco-daycare-centers-rodent-checks.html)
+- [Rodents in Waco Thrift Stores and Donation Centers: Sorting-Room and Storage Checks](https://rodentcontrolwacotexas.neocities.org/waco-thrift-stores-rodent-checks.html)
 
 ## Getting help in the Waco area
 
