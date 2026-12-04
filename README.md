@@ -143,6 +143,10 @@ These published guides go deeper on specific signs and checks:
 - [Waco Self-Storage Units: Rodent Checks Before You Rent or Store](https://rodentcontrolwacotexas.neocities.org/waco-self-storage-units-rodent-checks.html)
 - [Rodents in Waco Medical and Dental Offices: Storage-Room and Break-Room Checks](https://rodentcontrolwacotexas.neocities.org/waco-medical-dental-offices-rodent-checks.html)
 - [Waco Libraries and Community Centers: Rodent Checks for Quiet Rooms and Storage](https://rodentcontrolwacotexas.neocities.org/waco-libraries-community-centers-rodent-checks.html)
+- [Waco Food Trucks and Commissaries: Rodent Checks Around Storage and Service Windows](https://telegra.ph/Waco-Food-Trucks-and-Commissaries-Rodent-Checks-Around-Storage-and-Service-Windows-12-04)
+- [Rodents in Waco Churches and Fellowship Halls: Kitchen and Storage Checks](https://telegra.ph/Rodents-in-Waco-Churches-and-Fellowship-Halls-Kitchen-and-Storage-Checks-12-04)
+- [Rodents in Waco Bakeries: Flour Storage and Delivery-Door Checks](https://telegra.ph/Rodents-in-Waco-Bakeries-Flour-Storage-and-Delivery-Door-Checks-12-04)
+- [Waco Hotels and Motels: Rodent Checks for Housekeeping and Storage Areas](https://telegra.ph/Waco-Hotels-and-Motels-Rodent-Checks-for-Housekeeping-and-Storage-Areas-12-04)
 
 ## Getting help in the Waco area
 
