@@ -149,6 +149,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Hotels and Motels: Rodent Checks for Housekeeping and Storage Areas](https://telegra.ph/Waco-Hotels-and-Motels-Rodent-Checks-for-Housekeeping-and-Storage-Areas-12-04)
 - [Waco Wedding Venues and Event Barns: Rodent Checks Before Events](https://rodentcontrolwacotexas.neocities.org/waco-wedding-venues-event-barns-rodent-checks.html)
 - [Rodents in Waco Car Washes and Detailing Shops: Storage and Vacuum-Area Checks](https://rodentcontrolwacotexas.neocities.org/waco-car-washes-detailing-rodent-checks.html)
+- [Rodents in Waco Laundromats: Lint, Storage and Back-Room Checks](https://rodentcontrolwacotexas.neocities.org/waco-laundromats-rodent-checks.html)
+- [Waco Florists and Garden Centers: Rodent Checks Around Soil and Seed Storage](https://rodentcontrolwacotexas.neocities.org/waco-florists-garden-centers-rodent-checks.html)
 
 ## Getting help in the Waco area
 
