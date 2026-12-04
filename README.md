@@ -225,6 +225,14 @@ These published guides go deeper on specific signs and checks:
 - [Waco Schools: Rodent Checks Around Cafeterias, Classrooms and Custodial Closets](https://telegra.ph/Waco-Schools-Rodent-Checks-Around-Cafeterias-Classrooms-and-Custodial-Closets-12-04)
 - [Waco Bowling Alleys Rodent Checks — Snack Bars and Pinsetter Areas](https://rodentcontrolwacotexas.neocities.org/waco-bowling-alleys-rodent-checks.html)
 - [Waco Fitness Gyms Rodent Checks — Locker Rooms and Supplement Storage](https://rodentcontrolwacotexas.neocities.org/waco-fitness-gyms-rodent-checks.html)
+- [Waco Hotels and Motels Rodent Checks — Laundry Rooms and Breakfast Areas](https://rodentcontrolwacotexas.neocities.org/waco-hotels-rodent-checks.html)
+- [Waco Gas Stations and Convenience Stores Rodent Checks — Stockrooms and Cooler Areas](https://rodentcontrolwacotexas.neocities.org/waco-convenience-stores-rodent-checks.html)
+- [Waco Pharmacies and Drugstores Rodent Checks — Stockrooms, Vitamin Aisles and Delivery Doors](https://rodentcontrolwacotexas.neocities.org/waco-pharmacies-rodent-checks.html)
+- [Waco Banks and Credit Unions Rodent Checks — Break Rooms, Storage Closets and Drive-Through Areas](https://rodentcontrolwacotexas.neocities.org/waco-banks-rodent-checks.html)
+- [Waco Funeral Homes Rodent Checks — Preparation Rooms, Flower Storage, Arrangement Offices and Chapels (Telegraph)](https://telegra.ph/Waco-Funeral-Homes-Rodent-Checks-Around-Preparation-Rooms-Flower-Storage-Arrangement-Offices-and-Chapels-12-04)
+- [Waco Movie Theaters Rodent Checks — Concession Storage, Projection Rooms and Auditorium Seating (Telegraph)](https://telegra.ph/Waco-Movie-Theaters-Rodent-Checks-Around-Concession-Storage-Projection-Rooms-and-Auditorium-Seating-12-04)
+- [Waco Bowling Alleys Rodent Checks — Snack Bars, Pinsetter Areas and Shoe Storage (Telegraph)](https://telegra.ph/Waco-Bowling-Alleys-Rodent-Checks-Around-Snack-Bars-Pinsetter-Areas-and-Shoe-Storage-12-04)
+- [Waco Fitness Gyms Rodent Checks — Locker Rooms, Supplement Storage and Laundry Areas (Telegraph)](https://telegra.ph/Waco-Fitness-Gyms-Rodent-Checks-Around-Locker-Rooms-Supplement-Storage-and-Laundry-Areas-12-04)
 
 ## Getting help in the Waco area
 
