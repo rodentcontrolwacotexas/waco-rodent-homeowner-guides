@@ -201,6 +201,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Pet Boarding and Doggy Daycare: Rodent Checks Around Food Storage and Kennels](https://rodentcontrolwacotexas.neocities.org/waco-pet-boarding-rodent-checks.html)
 - [Rodents in Waco Outdoor and Sporting Goods Stores: Rodent Checks Around Feed, Gear and Storage Rooms](https://rodentcontrolwacotexas.neocities.org/waco-outdoor-stores-rodent-checks.html)
 - [Waco Party Rental and Event Supply Companies: Rodent Checks Around Linen, Tableware and Warehouse Storage](https://rodentcontrolwacotexas.neocities.org/waco-party-rental-rodent-checks.html)
+- [Rodents in Waco Banks and Credit Unions: Rodent Checks Around Break Rooms and Storage Vaults](https://telegra.ph/Rodents-in-Waco-Banks-and-Credit-Unions-Rodent-Checks-Around-Break-Rooms-and-Storage-Vaults-12-04)
+- [Waco Post Offices and Shipping Stores: Rodent Checks Around Parcel Storage and Back Rooms](https://telegra.ph/Waco-Post-Offices-and-Shipping-Stores-Rodent-Checks-Around-Parcel-Storage-and-Back-Rooms-12-04)
 
 ## Getting help in the Waco area
 
