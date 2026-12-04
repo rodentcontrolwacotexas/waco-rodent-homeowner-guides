@@ -167,6 +167,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Music Schools and Studios: Rodent Checks Around Instrument Storage](https://telegra.ph/Waco-Music-Schools-and-Studios-Rodent-Checks-Around-Instrument-Storage-12-04)
 - [Waco Ice Cream and Frozen Dessert Shops: Rodent Checks Around Dry Storage and Mix Rooms](https://rodentcontrolwacotexas.neocities.org/waco-ice-cream-shops-rodent-checks.html)
 - [Rodents in Waco Craft and Hobby Stores: Paper, Fabric and Seed Stock Checks](https://rodentcontrolwacotexas.neocities.org/waco-craft-stores-rodent-checks.html)
+- [Waco Bakeries and Donut Shops: Rodent Checks Around Flour Storage and Proofing Areas](https://rodentcontrolwacotexas.neocities.org/waco-bakeries-rodent-checks.html)
+- [Rodents in Waco Pet Stores: Feed, Bedding and Small-Animal Stock Checks](https://rodentcontrolwacotexas.neocities.org/waco-pet-stores-rodent-checks.html)
 
 ## Getting help in the Waco area
 
