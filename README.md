@@ -193,6 +193,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Music Stores: Rodent Checks Around Instrument Cases and Lesson Rooms](https://rodentcontrolwacotexas.neocities.org/waco-music-stores-rodent-checks.html)
 - [Rodents in Waco Daycare and Preschool Centers: Snack-Storage and Nap-Room Checks](https://telegra.ph/Rodents-in-Waco-Daycare-and-Preschool-Centers-Snack-Storage-and-Nap-Room-Checks-12-04)
 - [Waco Senior Living Communities: Rodent Checks Around Kitchens and Storage Rooms](https://telegra.ph/Waco-Senior-Living-Communities-Rodent-Checks-Around-Kitchens-and-Storage-Rooms-12-04)
+- [Rodents in Waco Electronics Stores: Rodent Checks Around Boxed Stock and Repair Benches](https://rodentcontrolwacotexas.neocities.org/waco-electronics-stores-rodent-checks.html)
+- [Waco Craft Breweries and Taprooms: Rodent Checks Around Grain Storage and Bar Areas](https://rodentcontrolwacotexas.neocities.org/waco-breweries-taprooms-rodent-checks.html)
 
 ## Getting help in the Waco area
 
