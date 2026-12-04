@@ -181,6 +181,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Dry Cleaners and Laundries: Rodent Checks Around Garment Storage](https://rodentcontrolwacotexas.neocities.org/waco-dry-cleaners-rodent-checks.html)
 - [Rodents in Waco Pharmacies: Stockroom and Delivery-Door Checks](https://telegra.ph/Rodents-in-Waco-Pharmacies-Stockroom-and-Delivery-Door-Checks-12-04)
 - [Waco Veterinary Clinics and Animal Hospitals: Rodent Checks Around Feed and Laundry Storage](https://telegra.ph/Waco-Veterinary-Clinics-and-Animal-Hospitals-Rodent-Checks-Around-Feed-and-Laundry-Storage-12-04)
+- [Rodents in Waco Nail Salons: Supply Storage and Break-Area Checks](https://telegra.ph/Rodents-in-Waco-Nail-Salons-Supply-Storage-and-Break-Area-Checks-12-04)
+- [Waco Wholesale and Distribution Warehouses: Rodent Checks Around Pallet Storage](https://telegra.ph/Waco-Wholesale-and-Distribution-Warehouses-Rodent-Checks-Around-Pallet-Storage-12-04)
 
 ## Getting help in the Waco area
 
