@@ -137,6 +137,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Auto Shops and Tire Stores: Rodent Checks Around Stored Vehicles and Parts](https://telegra.ph/Waco-Auto-Shops-and-Tire-Stores-Rodent-Checks-Around-Stored-Vehicles-and-Parts-12-03)
 - [Rodents in Waco Boat Storage and Marinas: Checks Around Stored Boats and Trailers](https://rodentcontrolwacotexas.neocities.org/waco-boat-storage-marinas-rodent-checks.html)
 - [Waco Tiny Homes and ADUs: Rodent Checks for Small Footprints and Skirting](https://rodentcontrolwacotexas.neocities.org/waco-tiny-homes-adus-rodent-checks.html)
+- [Rodents in Waco Salons and Barbershops: Storage, Laundry and Break-Room Checks](https://telegra.ph/Rodents-in-Waco-Salons-and-Barbershops-Storage-Laundry-and-Break-Room-Checks-12-04)
+- [Waco Veterinary Clinics: Rodent Checks Around Pet-Food Storage and Kennels](https://telegra.ph/Waco-Veterinary-Clinics-Rodent-Checks-Around-Pet-Food-Storage-and-Kennels-12-04)
 
 ## Getting help in the Waco area
 
