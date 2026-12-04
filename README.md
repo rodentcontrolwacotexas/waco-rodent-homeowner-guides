@@ -133,6 +133,8 @@ These published guides go deeper on specific signs and checks:
 - [Selling a Waco Home: Rodent Signs to Fix Before Listing](https://telegra.ph/Selling-a-Waco-Home-Rodent-Signs-to-Fix-Before-Listing-12-03)
 - [Waco Well Houses and Rural Properties: Rodent Checks Around Tanks, Pumps and Pipe Runs](https://rodentcontrolwacotexas.neocities.org/waco-well-houses-rural-properties-rodent-checks.html)
 - [Rodents in Waco Greenhouses and Nurseries: Plant-Storage Checks](https://rodentcontrolwacotexas.neocities.org/waco-greenhouses-nurseries-rodent-checks.html)
+- [Rodents in Waco Gyms and Fitness Studios: Locker-Room and Storage Checks](https://telegra.ph/Rodents-in-Waco-Gyms-and-Fitness-Studios-Locker-Room-and-Storage-Checks-12-03)
+- [Waco Auto Shops and Tire Stores: Rodent Checks Around Stored Vehicles and Parts](https://telegra.ph/Waco-Auto-Shops-and-Tire-Stores-Rodent-Checks-Around-Stored-Vehicles-and-Parts-12-03)
 
 ## Getting help in the Waco area
 
