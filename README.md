@@ -179,6 +179,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Auto Parts Stores: Rodent Checks Around Boxed Stock and Battery Areas](https://rodentcontrolwacotexas.neocities.org/waco-auto-parts-stores-rodent-checks.html)
 - [Rodents in Waco Pawn Shops: Stored-Goods and Back-Room Checks](https://rodentcontrolwacotexas.neocities.org/waco-pawn-shops-rodent-checks.html)
 - [Waco Dry Cleaners and Laundries: Rodent Checks Around Garment Storage](https://rodentcontrolwacotexas.neocities.org/waco-dry-cleaners-rodent-checks.html)
+- [Rodents in Waco Pharmacies: Stockroom and Delivery-Door Checks](https://telegra.ph/Rodents-in-Waco-Pharmacies-Stockroom-and-Delivery-Door-Checks-12-04)
+- [Waco Veterinary Clinics and Animal Hospitals: Rodent Checks Around Feed and Laundry Storage](https://telegra.ph/Waco-Veterinary-Clinics-and-Animal-Hospitals-Rodent-Checks-Around-Feed-and-Laundry-Storage-12-04)
 
 ## Getting help in the Waco area
 
