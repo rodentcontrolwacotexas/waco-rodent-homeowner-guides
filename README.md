@@ -233,6 +233,12 @@ These published guides go deeper on specific signs and checks:
 - [Waco Movie Theaters Rodent Checks — Concession Storage, Projection Rooms and Auditorium Seating (Telegraph)](https://telegra.ph/Waco-Movie-Theaters-Rodent-Checks-Around-Concession-Storage-Projection-Rooms-and-Auditorium-Seating-12-04)
 - [Waco Bowling Alleys Rodent Checks — Snack Bars, Pinsetter Areas and Shoe Storage (Telegraph)](https://telegra.ph/Waco-Bowling-Alleys-Rodent-Checks-Around-Snack-Bars-Pinsetter-Areas-and-Shoe-Storage-12-04)
 - [Waco Fitness Gyms Rodent Checks — Locker Rooms, Supplement Storage and Laundry Areas (Telegraph)](https://telegra.ph/Waco-Fitness-Gyms-Rodent-Checks-Around-Locker-Rooms-Supplement-Storage-and-Laundry-Areas-12-04)
+- [Waco Hotels and Motels: Rodent Checks Around Laundry Rooms, Housekeeping Storage and Breakfast Areas (Telegraph)](https://telegra.ph/Waco-Hotels-and-Motels-Rodent-Checks-Around-Laundry-Rooms-Housekeeping-Storage-and-Breakfast-Areas-12-04)
+- [Waco Gas Stations and Convenience Stores: Rodent Checks Around Stockrooms, Cooler Areas and Dumpster Pads (Telegraph)](https://telegra.ph/Waco-Gas-Stations-and-Convenience-Stores-Rodent-Checks-Around-Stockrooms-Cooler-Areas-and-Dumpster-Pads-12-04)
+- [Waco Pharmacies and Drugstores: Rodent Checks Around Stockrooms, Vitamin Aisles and Delivery Doors (Telegraph)](https://telegra.ph/Waco-Pharmacies-and-Drugstores-Rodent-Checks-Around-Stockrooms-Vitamin-Aisles-and-Delivery-Doors-12-04)
+- [Waco Banks and Credit Unions: Rodent Checks Around Break Rooms, Storage Closets and Drive-Through Areas (Telegraph)](https://telegra.ph/Waco-Banks-and-Credit-Unions-Rodent-Checks-Around-Break-Rooms-Storage-Closets-and-Drive-Through-Areas-12-04)
+- [Rodents in Waco Spas and Wellness Centers](https://rodentcontrolwacotexas.neocities.org/waco-spas-rodent-checks.html)
+- [Rodents in Waco Coworking Spaces and Shared Offices](https://rodentcontrolwacotexas.neocities.org/waco-coworking-offices-rodent-checks.html)
 
 ## Getting help in the Waco area
 
