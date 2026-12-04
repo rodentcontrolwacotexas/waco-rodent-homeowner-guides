@@ -217,6 +217,12 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Grocery Stores: Rodent Checks Around Stockrooms and Receiving Doors](https://rodentcontrolwacotexas.neocities.org/waco-grocery-stores-rodent-checks.html)
 - [Waco Law Offices: Rodent Checks Around File Rooms, Break Rooms and Quiet Halls](https://telegra.ph/Waco-Law-Offices-Rodent-Checks-Around-File-Rooms-Break-Rooms-and-Quiet-Halls-12-04)
 - [Waco Accounting Offices: Rodent Checks Around Record Storage and Supply Closets](https://telegra.ph/Waco-Accounting-Offices-Rodent-Checks-Around-Record-Storage-and-Supply-Closets-12-04)
+- [Rodents in Waco Churches: Rodent Checks Around Fellowship Hall Kitchens and Food Pantries](https://rodentcontrolwacotexas.neocities.org/waco-churches-rodent-checks.html)
+- [Rodents in Waco Schools: Rodent Checks Around Cafeteria Dry Storage and Classrooms](https://rodentcontrolwacotexas.neocities.org/waco-schools-rodent-checks.html)
+- [Rodents in Waco Funeral Homes: Rodent Checks Around Preparation Rooms and Flower Storage](https://rodentcontrolwacotexas.neocities.org/waco-funeral-homes-rodent-checks.html)
+- [Rodents in Waco Movie Theaters: Rodent Checks Around Concession Storage and Projection Rooms](https://rodentcontrolwacotexas.neocities.org/waco-movie-theaters-rodent-checks.html)
+- [Waco Churches: Rodent Checks Around Fellowship Halls, Kitchens and Quiet Classrooms](https://telegra.ph/Waco-Churches-Rodent-Checks-Around-Fellowship-Halls-Kitchens-and-Quiet-Classrooms-12-04)
+- [Waco Schools: Rodent Checks Around Cafeterias, Classrooms and Custodial Closets](https://telegra.ph/Waco-Schools-Rodent-Checks-Around-Cafeterias-Classrooms-and-Custodial-Closets-12-04)
 
 ## Getting help in the Waco area
 
