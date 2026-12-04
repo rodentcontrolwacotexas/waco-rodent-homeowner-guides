@@ -170,7 +170,7 @@ These published guides go deeper on specific signs and checks:
 - [Waco Bakeries and Donut Shops: Rodent Checks Around Flour Storage and Proofing Areas](https://rodentcontrolwacotexas.neocities.org/waco-bakeries-rodent-checks.html)
 - [Rodents in Waco Pet Stores: Feed, Bedding and Small-Animal Stock Checks](https://rodentcontrolwacotexas.neocities.org/waco-pet-stores-rodent-checks.html)
 - [Waco Tattoo and Piercing Studios: Rodent Checks Around Sterile Storage and Break Areas](https://telegra.ph/Waco-Tattoo-and-Piercing-Studios-Rodent-Checks-Around-Sterile-Storage-and-Break-Areas-12-04)
-  - [Rodents in Waco Bowling Alleys and Arcades: Snack-Bar and Storage Checks](https://telegra.ph/Rodents-in-Waco-Bowling-Alleys-and-Arcades-Snack-Bar-and-Storage-Checks-12-04) 
+- [Rodents in Waco Bowling Alleys and Arcades: Snack-Bar and Storage Checks](https://telegra.ph/Rodents-in-Waco-Bowling-Alleys-and-Arcades-Snack-Bar-and-Storage-Checks-12-04) 
 
 ## Getting help in the Waco area
 
