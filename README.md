@@ -223,6 +223,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Movie Theaters: Rodent Checks Around Concession Storage and Projection Rooms](https://rodentcontrolwacotexas.neocities.org/waco-movie-theaters-rodent-checks.html)
 - [Waco Churches: Rodent Checks Around Fellowship Halls, Kitchens and Quiet Classrooms](https://telegra.ph/Waco-Churches-Rodent-Checks-Around-Fellowship-Halls-Kitchens-and-Quiet-Classrooms-12-04)
 - [Waco Schools: Rodent Checks Around Cafeterias, Classrooms and Custodial Closets](https://telegra.ph/Waco-Schools-Rodent-Checks-Around-Cafeterias-Classrooms-and-Custodial-Closets-12-04)
+- [Waco Bowling Alleys Rodent Checks — Snack Bars and Pinsetter Areas](https://rodentcontrolwacotexas.neocities.org/waco-bowling-alleys-rodent-checks.html)
+- [Waco Fitness Gyms Rodent Checks — Locker Rooms and Supplement Storage](https://rodentcontrolwacotexas.neocities.org/waco-fitness-gyms-rodent-checks.html)
 
 ## Getting help in the Waco area
 
