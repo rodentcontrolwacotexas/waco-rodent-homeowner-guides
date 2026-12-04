@@ -146,7 +146,7 @@ These published guides go deeper on specific signs and checks:
 - [Waco Food Trucks and Commissaries: Rodent Checks Around Storage and Service Windows](https://telegra.ph/Waco-Food-Trucks-and-Commissaries-Rodent-Checks-Around-Storage-and-Service-Windows-12-04)
 - [Rodents in Waco Churches and Fellowship Halls: Kitchen and Storage Checks](https://telegra.ph/Rodents-in-Waco-Churches-and-Fellowship-Halls-Kitchen-and-Storage-Checks-12-04)
 - [Rodents in Waco Bakeries: Flour Storage and Delivery-Door Checks](https://telegra.ph/Rodents-in-Waco-Bakeries-Flour-Storage-and-Delivery-Door-Checks-12-04)
-- [Waco Hotels and Motels: Rodent Checks for Housekeeping and Storage Areas](https://telegra.ph/Waco-Hotels-and-Motels-Rodent-Checks-for-Housekeeping-and-Storage-Areas-12-04)
+- [Waco Hotels and Motels: Rodent Checks for Housekeeping and Storage Areas](https://telegra.ph/Wc-otels-and-Motels-Rodent-Checks-for-Housekeeping-and-Storage-Areas-12-04)
 - [Waco Wedding Venues and Event Barns: Rodent Checks Before Events](https://rodentcontrolwacotexas.neocities.org/waco-wedding-venues-event-barns-rodent-checks.html)
 - [Rodents in Waco Car Washes and Detailing Shops: Storage and Vacuum-Area Checks](https://rodentcontrolwacotexas.neocities.org/waco-car-washes-detailing-rodent-checks.html)
 - [Rodents in Waco Laundromats: Lint, Storage and Back-Room Checks](https://rodentcontrolwacotexas.neocities.org/waco-laundromats-rodent-checks.html)
@@ -165,6 +165,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Funeral Homes: Rodent Checks Around Storage, Kitchens and Quiet Rooms](https://telegra.ph/Waco-Funeral-Homes-Rodent-Checks-Around-Storage-Kitchens-and-Quiet-Rooms-12-04)
 - [Rodents in Waco Hardware Stores: Seed, Feed and Storage-Aisle Checks](https://telegra.ph/Rodents-in-Waco-Hardware-Stores-Seed-Feed-and-Storage-Aisle-Checks-12-04)
 - [Waco Music Schools and Studios: Rodent Checks Around Instrument Storage](https://telegra.ph/Waco-Music-Schools-and-Studios-Rodent-Checks-Around-Instrument-Storage-12-04)
+- [Waco Ice Cream and Frozen Dessert Shops: Rodent Checks Around Dry Storage and Mix Rooms](https://rodentcontrolwacotexas.neocities.org/waco-ice-cream-shops-rodent-checks.html)
+- [Rodents in Waco Craft and Hobby Stores: Paper, Fabric and Seed Stock Checks](https://rodentcontrolwacotexas.neocities.org/waco-craft-stores-rodent-checks.html)
 
 ## Getting help in the Waco area
 
