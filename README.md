@@ -147,6 +147,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Churches and Fellowship Halls: Kitchen and Storage Checks](https://telegra.ph/Rodents-in-Waco-Churches-and-Fellowship-Halls-Kitchen-and-Storage-Checks-12-04)
 - [Rodents in Waco Bakeries: Flour Storage and Delivery-Door Checks](https://telegra.ph/Rodents-in-Waco-Bakeries-Flour-Storage-and-Delivery-Door-Checks-12-04)
 - [Waco Hotels and Motels: Rodent Checks for Housekeeping and Storage Areas](https://telegra.ph/Waco-Hotels-and-Motels-Rodent-Checks-for-Housekeeping-and-Storage-Areas-12-04)
+- [Waco Wedding Venues and Event Barns: Rodent Checks Before Events](https://rodentcontrolwacotexas.neocities.org/waco-wedding-venues-event-barns-rodent-checks.html)
+- [Rodents in Waco Car Washes and Detailing Shops: Storage and Vacuum-Area Checks](https://rodentcontrolwacotexas.neocities.org/waco-car-washes-detailing-rodent-checks.html)
 
 ## Getting help in the Waco area
 
