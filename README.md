@@ -159,6 +159,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Martial Arts Gyms: Rodent Checks Around Mats and Gear Storage](https://rodentcontrolwacotexas.neocities.org/waco-martial-arts-gyms-rodent-checks.html)
 - [Waco Daycare and Childcare Centers: Rodent Checks Around Snack Storage and Nap Rooms](https://rodentcontrolwacotexas.neocities.org/waco-daycare-centers-rodent-checks.html)
 - [Rodents in Waco Thrift Stores and Donation Centers: Sorting-Room and Storage Checks](https://rodentcontrolwacotexas.neocities.org/waco-thrift-stores-rodent-checks.html)
+- [Waco Furniture Stores and Mattress Warehouses: Rodent Checks Around Stored Sofas and Bedding](https://rodentcontrolwacotexas.neocities.org/waco-furniture-stores-rodent-checks.html)
+- [Rodents in Waco Print Shops and Sign Companies: Paper, Vinyl and Storage Checks](https://rodentcontrolwacotexas.neocities.org/waco-print-shops-rodent-checks.html)
 
 ## Getting help in the Waco area
 
