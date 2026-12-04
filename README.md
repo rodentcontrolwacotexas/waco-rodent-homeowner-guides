@@ -189,6 +189,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Moving and Storage Companies: Rodent Checks Around Warehouse Bays](https://telegra.ph/Waco-Moving-and-Storage-Companies-Rodent-Checks-Around-Warehouse-Bays-12-04)
 - [Rodents in Waco Bookstores: Shelf, Stockroom and Cafe-Corner Checks](https://rodentcontrolwacotexas.neocities.org/waco-bookstores-rodent-checks.html)
 - [Waco Toy Stores: Rodent Checks Around Boxed Stock and Seasonal Displays](https://rodentcontrolwacotexas.neocities.org/waco-toy-stores-rodent-checks.html)
+- [Rodents in Waco Hardware Stores: Rodent Checks Around Feed, Seed and Storage Aisles](https://rodentcontrolwacotexas.neocities.org/waco-hardware-stores-rodent-checks.html)
+- [Waco Music Stores: Rodent Checks Around Instrument Cases and Lesson Rooms](https://rodentcontrolwacotexas.neocities.org/waco-music-stores-rodent-checks.html)
 
 ## Getting help in the Waco area
 
