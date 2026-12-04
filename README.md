@@ -173,6 +173,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Bowling Alleys and Arcades: Snack-Bar and Storage Checks](https://telegra.ph/Rodents-in-Waco-Bowling-Alleys-and-Arcades-Snack-Bar-and-Storage-Checks-12-04)
 - [Waco Coffee Shops and Cafes: Rodent Checks Around Bean Storage and Pastry Cases](https://rodentcontrolwacotexas.neocities.org/waco-coffee-shops-rodent-checks.html)
 - [Rodents in Waco Gyms and Fitness Centers: Locker-Room and Storage Checks](https://rodentcontrolwacotexas.neocities.org/waco-gyms-rodent-checks.html)
+- [Rodents in Waco Antique Shops and Flea Markets: Stored-Furniture and Box Checks](https://telegra.ph/Rodents-in-Waco-Antique-Shops-and-Flea-Markets-Stored-Furniture-and-Box-Checks-12-04)
+- [Waco Food Pantries and Donation Kitchens: Rodent Checks Around Dry Storage](https://telegra.ph/Waco-Food-Pantries-and-Donation-Kitchens-Rodent-Checks-Around-Dry-Storage-12-04)
 
 ## Getting help in the Waco area
 
