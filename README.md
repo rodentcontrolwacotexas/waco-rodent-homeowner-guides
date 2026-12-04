@@ -185,6 +185,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Wholesale and Distribution Warehouses: Rodent Checks Around Pallet Storage](https://telegra.ph/Waco-Wholesale-and-Distribution-Warehouses-Rodent-Checks-Around-Pallet-Storage-12-04)
 - [Rodents in Waco Jewelry Stores: Vault-Area and Packaging Checks](https://rodentcontrolwacotexas.neocities.org/waco-jewelry-stores-rodent-checks.html)
 - [Waco Shoe Stores: Rodent Checks Around Boxed Stock and Stockrooms](https://rodentcontrolwacotexas.neocities.org/waco-shoe-stores-rodent-checks.html)
+- [Rodents in Waco Printing and Sign Shops: Paper-Stock and Vinyl Storage Checks](https://telegra.ph/Rodents-in-Waco-Printing-and-Sign-Shops-Paper-Stock-and-Vinyl-Storage-Checks-12-04)
+- [Waco Moving and Storage Companies: Rodent Checks Around Warehouse Bays](https://telegra.ph/Waco-Moving-and-Storage-Companies-Rodent-Checks-Around-Warehouse-Bays-12-04)
 
 ## Getting help in the Waco area
 
