@@ -209,6 +209,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Trucking and Logistics Offices: Rodent Checks Around Dispatch Rooms and Warehouse Storage](https://telegra.ph/Waco-Trucking-and-Logistics-Offices-Rodent-Checks-Around-Dispatch-Rooms-and-Warehouse-Storage-12-04)
 - [Rodents in Waco Auto Dealerships: Rodent Checks Around Service Bays and Parts Storage](https://rodentcontrolwacotexas.neocities.org/waco-auto-dealerships-rodent-checks.html)
 - [Waco Boat and RV Dealerships: Rodent Checks Around Stored Units and Service Areas](https://rodentcontrolwacotexas.neocities.org/waco-boat-rv-dealerships-rodent-checks.html)
+- [Rodents in Waco Real Estate Offices: Rodent Checks Around Break Rooms and File Storage](https://telegra.ph/Rodents-in-Waco-Real-Estate-Offices-Rodent-Checks-Around-Break-Rooms-and-File-Storage-12-04)
+- [Waco Insurance Offices: Rodent Checks Around Supply Rooms and Quiet Corners](https://telegra.ph/Waco-Insurance-Offices-Rodent-Checks-Around-Supply-Rooms-and-Quiet-Corners-12-04)
 
 ## Getting help in the Waco area
 
