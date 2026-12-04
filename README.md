@@ -177,6 +177,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Food Pantries and Donation Kitchens: Rodent Checks Around Dry Storage](https://telegra.ph/Waco-Food-Pantries-and-Donation-Kitchens-Rodent-Checks-Around-Dry-Storage-12-04)
 - [Rodents in Waco Barbershops and Salons: Towel, Product and Break-Area Checks](https://rodentcontrolwacotexas.neocities.org/waco-barbershops-salons-rodent-checks.html)
 - [Waco Auto Parts Stores: Rodent Checks Around Boxed Stock and Battery Areas](https://rodentcontrolwacotexas.neocities.org/waco-auto-parts-stores-rodent-checks.html)
+- [Rodents in Waco Pawn Shops: Stored-Goods and Back-Room Checks](https://rodentcontrolwacotexas.neocities.org/waco-pawn-shops-rodent-checks.html)
+- [Waco Dry Cleaners and Laundries: Rodent Checks Around Garment Storage](https://rodentcontrolwacotexas.neocities.org/waco-dry-cleaners-rodent-checks.html)
 
 ## Getting help in the Waco area
 
