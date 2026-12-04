@@ -151,6 +151,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Car Washes and Detailing Shops: Storage and Vacuum-Area Checks](https://rodentcontrolwacotexas.neocities.org/waco-car-washes-detailing-rodent-checks.html)
 - [Rodents in Waco Laundromats: Lint, Storage and Back-Room Checks](https://rodentcontrolwacotexas.neocities.org/waco-laundromats-rodent-checks.html)
 - [Waco Florists and Garden Centers: Rodent Checks Around Soil and Seed Storage](https://rodentcontrolwacotexas.neocities.org/waco-florists-garden-centers-rodent-checks.html)
+- [Rodents in Waco Coffee Shops: Bean Storage and Pastry-Case Checks](https://telegra.ph/Rodents-in-Waco-Coffee-Shops-Bean-Storage-and-Pastry-Case-Checks-12-04)
+- [Waco Pet Stores and Groomers: Rodent Checks Around Pet-Food Storage](https://telegra.ph/Waco-Pet-Stores-and-Groomers-Rodent-Checks-Around-Pet-Food-Storage-12-04)
 
 ## Getting help in the Waco area
 
