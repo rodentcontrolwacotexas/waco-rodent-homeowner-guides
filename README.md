@@ -139,6 +139,8 @@ These published guides go deeper on specific signs and checks:
 - [Waco Tiny Homes and ADUs: Rodent Checks for Small Footprints and Skirting](https://rodentcontrolwacotexas.neocities.org/waco-tiny-homes-adus-rodent-checks.html)
 - [Rodents in Waco Salons and Barbershops: Storage, Laundry and Break-Room Checks](https://telegra.ph/Rodents-in-Waco-Salons-and-Barbershops-Storage-Laundry-and-Break-Room-Checks-12-04)
 - [Waco Veterinary Clinics: Rodent Checks Around Pet-Food Storage and Kennels](https://telegra.ph/Waco-Veterinary-Clinics-Rodent-Checks-Around-Pet-Food-Storage-and-Kennels-12-04)
+- [Waco Mobile Home Parks: Rodent Checks for Skirting and Utility Hookups](https://rodentcontrolwacotexas.neocities.org/waco-mobile-home-parks-rodent-checks.html)
+- [Waco Self-Storage Units: Rodent Checks Before You Rent or Store](https://rodentcontrolwacotexas.neocities.org/waco-self-storage-units-rodent-checks.html)
 
 ## Getting help in the Waco area
 
