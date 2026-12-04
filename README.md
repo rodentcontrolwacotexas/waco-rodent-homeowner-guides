@@ -161,6 +161,10 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Thrift Stores and Donation Centers: Sorting-Room and Storage Checks](https://rodentcontrolwacotexas.neocities.org/waco-thrift-stores-rodent-checks.html)
 - [Waco Furniture Stores and Mattress Warehouses: Rodent Checks Around Stored Sofas and Bedding](https://rodentcontrolwacotexas.neocities.org/waco-furniture-stores-rodent-checks.html)
 - [Rodents in Waco Print Shops and Sign Companies: Paper, Vinyl and Storage Checks](https://rodentcontrolwacotexas.neocities.org/waco-print-shops-rodent-checks.html)
+- [Rodents in Waco Auto Repair Waiting Rooms: Parts Storage and Break-Area Checks](https://telegra.ph/Rodents-in-Waco-Auto-Repair-Waiting-Rooms-Parts-Storage-and-Break-Area-Checks-12-04)
+- [Waco Funeral Homes: Rodent Checks Around Storage, Kitchens and Quiet Rooms](https://telegra.ph/Waco-Funeral-Homes-Rodent-Checks-Around-Storage-Kitchens-and-Quiet-Rooms-12-04)
+- [Rodents in Waco Hardware Stores: Seed, Feed and Storage-Aisle Checks](https://telegra.ph/Rodents-in-Waco-Hardware-Stores-Seed-Feed-and-Storage-Aisle-Checks-12-04)
+- [Waco Music Schools and Studios: Rodent Checks Around Instrument Storage](https://telegra.ph/Waco-Music-Schools-and-Studios-Rodent-Checks-Around-Instrument-Storage-12-04)
 
 ## Getting help in the Waco area
 
