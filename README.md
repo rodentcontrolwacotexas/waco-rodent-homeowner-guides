@@ -252,7 +252,10 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Landscaping Companies: Rodent Checks Around Mulch and Material Storage, Equipment Sheds and Break Areas](https://rodentcontrolwacotexas.neocities.org/waco-landscaping-companies-rodent-checks.html)
 - [Rodents in Waco Auto Repair Shops: Rodent Checks Around Parts Storage, Tire Racks and Break Rooms (Telegraph)](https://telegra.ph/Rodents-in-Waco-Auto-Repair-Shops-Rodent-Checks-Around-Parts-Storage-Tire-Racks-and-Break-Rooms-12-05)
 - [Rodents in Waco Plumbing and HVAC Shops: Rodent Checks Around Parts Storage, Duct Materials and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Plumbing-and-HVAC-Shops-Rodent-Checks-Around-Parts-Storage-Duct-Materials-and-Break-Areas-12-05)
-
+- [Rodents in Waco Concrete and Masonry Companies: Rodent Checks Around Material Storage, Equipment Yards and Break Areas](https://rodentcontrolwacotexas.neocities.org/waco-concrete-masonry-companies-rodent-checks.html)
+- [Rodents in Waco Painting Companies: Rodent Checks Around Paint Storage, Equipment Rooms and Break Areas](https://rodentcontrolwacotexas.neocities.org/waco-painting-companies-rodent-checks.html)
+- [Rodents in Waco Arcades and Skating Rinks: Rodent Checks Around Snack Counters, Prize Storage and Rental-Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Arcades-and-Skating-Rinks-Rodent-Checks-Around-Snack-Counters-Prize-Storage-and-Rental-Counter-Areas-12-05)
+ 
 ## Getting help in the Waco area
 
 Our referral service covers Waco, Woodway, Hewitt, Robinson, Bellmead, and China Spring, along with nearby parts of McLennan County. Before any work begins, ask the professional for a written price and a clear scope: what will be sealed, what trapping is included, and what follow-up is planned. This guide is general information for homeowners and is not a substitute for an inspection of your home.
