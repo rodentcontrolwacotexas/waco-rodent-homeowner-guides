@@ -255,6 +255,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Concrete and Masonry Companies: Rodent Checks Around Material Storage, Equipment Yards and Break Areas](https://rodentcontrolwacotexas.neocities.org/waco-concrete-masonry-companies-rodent-checks.html)
 - [Rodents in Waco Painting Companies: Rodent Checks Around Paint Storage, Equipment Rooms and Break Areas](https://rodentcontrolwacotexas.neocities.org/waco-painting-companies-rodent-checks.html)
 - [Rodents in Waco Arcades and Skating Rinks: Rodent Checks Around Snack Counters, Prize Storage and Rental-Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Arcades-and-Skating-Rinks-Rodent-Checks-Around-Snack-Counters-Prize-Storage-and-Rental-Counter-Areas-12-05)
+- [Rodents in Waco Fencing Companies: Rodent Checks Around Material Yards, Post Storage and Break Areas](https://rodentcontrolwacotexas.neocities.org/waco-fencing-companies-rodent-checks.html)
+- [Rodents in Waco Flooring Companies: Rodent Checks Around Flooring Storage, Sample Rooms and Break Areas](https://rodentcontrolwacotexas.neocities.org/waco-flooring-companies-rodent-checks.html)
  
 ## Getting help in the Waco area
 
