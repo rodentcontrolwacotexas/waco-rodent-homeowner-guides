@@ -311,6 +311,10 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Welding and Fabrication Shops: Rodent Checks Around Steel Storage, Scrap Bins and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Welding-and-Fabrication-Shops-Rodent-Checks-Around-Steel-Storage-Scrap-Bins-and-Break-Areas-12-05)
 - [Rodents in Waco Scaffolding Companies: Rodent Checks Around Frame Storage, Plank Stacks and Crew Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Scaffolding-Companies-Rodent-Checks-Around-Frame-Storage-Plank-Stacks-and-Crew-Break-Areas-12-05)
 - [Rodents in Waco Crane Rental Companies: Rodent Checks Around Crane Yards, Rigging Storage and Operator Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Crane-Rental-Companies-Rodent-Checks-Around-Crane-Yards-Rigging-Storage-and-Operator-Break-Areas-12-05)
+- [Rodents in Waco Dumpster Rental Companies: Rodent Checks Around Dumpster Yards, Haul Routes and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Dumpster-Rental-Companies-Rodent-Checks-Around-Dumpster-Yards-Haul-Routes-and-Break-Areas-12-05)
+- [Rodents in Waco Equipment Rental Companies: Rodent Checks Around Rental Yards, Wash Bays and Parts Storage (Telegraph)](https://telegra.ph/Rodents-in-Waco-Equipment-Rental-Companies-Rodent-Checks-Around-Rental-Yards-Wash-Bays-and-Parts-Storage-12-05)
+- [Rodents in Waco Portable Restroom Rental Companies: Rodent Checks Around Service Yards, Wash Areas and Storage Rows (Telegraph)](https://telegra.ph/Rodents-in-Waco-Portable-Restroom-Rental-Companies-Rodent-Checks-Around-Service-Yards-Wash-Areas-and-Storage-Rows-12-05)
+- [Rodents in Waco Concrete Cutting Companies: Rodent Checks Around Blade Storage, Slurry Areas and Equipment Bays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Concrete-Cutting-Companies-Rodent-Checks-Around-Blade-Storage-Slurry-Areas-and-Equipment-Bays-12-05)
  
 ## Getting help in the Waco area
 
