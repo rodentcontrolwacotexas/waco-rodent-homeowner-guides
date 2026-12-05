@@ -266,6 +266,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Pool Service Companies: Rodent Checks Around Chemical Storage, Equipment Shelves and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-pool-service-companies-rodent-checks.html)
 - [Rodents in Waco Appliance Repair Shops: Rodent Checks Around Parts Storage, Test Benches and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-appliance-repair-shops-rodent-checks.html)
 - [Rodents in Waco Carpet Cleaning Companies: Rodent Checks Around Equipment Storage, Chemical Shelves and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-carpet-cleaning-companies-rodent-checks.html)
+- [Rodents in Waco Tree Service Companies: Rodent Checks Around Equipment Yards, Chip Storage and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-tree-service-companies-rodent-checks.html)
+- [Rodents in Waco Moving Companies: Rodent Checks Around Truck Bays, Blanket Storage and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-moving-companies-rodent-checks.html)
  
 ## Getting help in the Waco area
 
