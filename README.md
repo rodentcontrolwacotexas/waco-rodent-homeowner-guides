@@ -271,6 +271,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Electrician Shops: Rodent Checks Around Wire Storage, Parts Shelves and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Electrician-Shops-Rodent-Checks-Around-Wire-Storage-Parts-Shelves-and-Break-Areas-12-05)
 - [Rodents in Waco Fencing Companies: Rodent Checks Around Material Yards, Post Storage and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Fencing-Companies-Rodent-Checks-Around-Material-Yards-Post-Storage-and-Break-Areas-12-05-2)
 - [Rodents in Waco Flooring Companies: Rodent Checks Around Flooring Storage, Sample Rooms and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Flooring-Companies-Rodent-Checks-Around-Flooring-Storage-Sample-Rooms-and-Break-Areas-12-05)
+- [Rodents in Waco Gutter Companies: Rodent Checks Around Material Storage, Ladder Racks and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-gutter-companies-rodent-checks.html)
+- [Rodents in Waco Insulation Companies: Rodent Checks Around Batt Storage, Blower Equipment and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-insulation-companies-rodent-checks.html)
  
 ## Getting help in the Waco area
 
