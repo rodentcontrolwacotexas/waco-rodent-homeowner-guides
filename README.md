@@ -362,7 +362,7 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Carpet Companies: Rodent Checks Around Carpet Roll Storage, Cutting Areas and Pad and Material Storage (Telegraph)](https://telegra.ph/Rodents-in-Waco-Carpet-Companies-Rodent-Checks-Around-Carpet-Roll-Storage-Cutting-Areas-and-Pad-and-Material-Storage-12-05)
 - [Rodents in Waco Garage Door Companies: Rodent Checks Around Door Panel Storage, Spring and Hardware Storage and Installation Bays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Garage-Door-Companies-Rodent-Checks-Around-Door-Panel-Storage-Spring-and-Hardware-Storage-and-Installation-Bays-12-05)
 - [Rodents in Waco Sign Companies: Rodent Checks Around Vinyl and Substrate Storage, Print and Cutting Bays and Install Staging (Telegraph)](https://telegra.ph/Rodents-in-Waco-Sign-Companies-Rodent-Checks-Around-Vinyl-and-Substrate-Storage-Print-and-Cutting-Bays-and-Install-Staging-12-05)
-
+ 
 ## Getting help in the Waco area
 
 Our referral service covers Waco, Woodway, Hewitt, Robinson, Bellmead, and China Spring, along with nearby parts of McLennan County. Before any work begins, ask the professional for a written price and a clear scope: what will be sealed, what trapping is included, and what follow-up is planned. This guide is general information for homeowners and is not a substitute for an inspection of your home.
