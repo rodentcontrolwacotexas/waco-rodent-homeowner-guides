@@ -299,6 +299,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Demolition Companies: Rodent Checks Around Debris Piles, Equipment Yards and Salvage Storage (Telegraph)](https://telegra.ph/Rodents-in-Waco-Demolition-Companies-Rodent-Checks-Around-Debris-Piles-Equipment-Yards-and-Salvage-Storage-12-05)
 - [Rodents in Waco Paving Companies: Rodent Checks Around Asphalt Plants, Equipment Yards and Material Stockpiles (Telegraph)](https://telegra.ph/Rodents-in-Waco-Paving-Companies-Rodent-Checks-Around-Asphalt-Plants-Equipment-Yards-and-Material-Stockpiles-12-05)
 - [Rodents in Waco Welding and Fabrication Shops: Rodent Checks Around Steel Storage, Scrap Bins and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Welding-and-Fabrication-Shops-Rodent-Checks-Around-Steel-Storage-Scrap-Bins-and-Break-Areas-12-05)
+- [Rodents in Waco Scaffolding Companies: Rodent Checks Around Frame Storage, Plank Stacks and Crew Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Scaffolding-Companies-Rodent-Checks-Around-Frame-Storage-Plank-Stacks-and-Crew-Break-Areas-12-05)
+- [Rodents in Waco Crane Rental Companies: Rodent Checks Around Crane Yards, Rigging Storage and Operator Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Crane-Rental-Companies-Rodent-Checks-Around-Crane-Yards-Rigging-Storage-and-Operator-Break-Areas-12-05)
  
 ## Getting help in the Waco area
 
