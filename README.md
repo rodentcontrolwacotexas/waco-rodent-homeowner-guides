@@ -334,6 +334,7 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Parking Lot Striping Companies: Rodent Checks Around Paint Storage, Stencil Racks and Equipment Bays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Parking-Lot-Striping-Companies-Rodent-Checks-Around-Paint-Storage-Stencil-Racks-and-Equipment-Bays-12-05)
 - [Rodents in Waco Dump Truck Hauling Companies: Rodent Checks Around Truck Beds, Material Stockpiles and Yard Parking (Telegraph)](https://telegra.ph/Rodents-in-Waco-Dump-Truck-Hauling-Companies-Rodent-Checks-Around-Truck-Beds-Material-Stockpiles-and-Yard-Parking-12-05)
 - [Rodents in Waco Portable Storage Container Companies: Rodent Checks Around Container Rows, Loading Areas and Yard Fences (Telegraph)](https://telegra.ph/Rodents-in-Waco-Portable-Storage-Container-Companies-Rodent-Checks-Around-Container-Rows-Loading-Areas-and-Yard-Fences-12-05)
+- [Rodents in Waco Plumbing Companies: Rodent Checks Around Pipe and Fitting Storage, Fixture Racks and Service-Van Bays (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-plumbing-companies-rodent-checks)
  
 ## Getting help in the Waco area
 
