@@ -299,6 +299,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Sandblasting Companies: Rodent Checks Around Blast Pots, Media Storage and Work Bays (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-sandblasting-companies-rodent-checks.html)
 - [Rodents in Waco Locksmith Shops: Rodent Checks Around Key Stock, Workbenches and Service Vans (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-locksmith-shops-rodent-checks.html)
 - [Rodents in Waco Window Tinting Companies: Rodent Checks Around Film Storage, Install Bays and Workbenches (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-window-tinting-companies-rodent-checks.html)
+- [Rodents in Waco Stump Grinding Companies: Rodent Checks Around Grinders, Chip Piles and Yard Storage (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-stump-grinding-companies-rodent-checks.html)
+- [Rodents in Waco Awning Companies: Rodent Checks Around Fabric Storage, Frame Racks and Install Bays (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-awning-companies-rodent-checks.html)
 - [Rodents in Waco Tree Service Companies: Rodent Checks Around Canopies, Branches, and Roofs (Telegraph)](https://telegra.ph/Rodents-in-Waco-Tree-Service-Companies-Rodent-Checks-Around-Canopies-Branches-and-Roofs-12-05)
 - [Rodents in Waco Moving Companies: Rodent Checks Around Boxes, Garages, and Storage Rooms (Telegraph)](https://telegra.ph/Rodents-in-Waco-Moving-Companies-Rodent-Checks-Around-Boxes-Garages-and-Storage-Rooms-12-05)
 - [Rodents in Waco Gutter Companies: Rodent Checks Around Gutters, Eaves, and Downspouts (Telegraph)](https://telegra.ph/Rodents-in-Waco-Gutter-Companies-Rodent-Checks-Around-Gutters-Eaves-and-Downspouts-12-05-2)
