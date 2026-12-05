@@ -268,6 +268,9 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Carpet Cleaning Companies: Rodent Checks Around Equipment Storage, Chemical Shelves and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-carpet-cleaning-companies-rodent-checks.html)
 - [Rodents in Waco Tree Service Companies: Rodent Checks Around Equipment Yards, Chip Storage and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-tree-service-companies-rodent-checks.html)
 - [Rodents in Waco Moving Companies: Rodent Checks Around Truck Bays, Blanket Storage and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-moving-companies-rodent-checks.html)
+- [Rodents in Waco Electrician Shops: Rodent Checks Around Wire Storage, Parts Shelves and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Electrician-Shops-Rodent-Checks-Around-Wire-Storage-Parts-Shelves-and-Break-Areas-12-05)
+- [Rodents in Waco Fencing Companies: Rodent Checks Around Material Yards, Post Storage and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Fencing-Companies-Rodent-Checks-Around-Material-Yards-Post-Storage-and-Break-Areas-12-05-2)
+- [Rodents in Waco Flooring Companies: Rodent Checks Around Flooring Storage, Sample Rooms and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Flooring-Companies-Rodent-Checks-Around-Flooring-Storage-Sample-Rooms-and-Break-Areas-12-05)
  
 ## Getting help in the Waco area
 
