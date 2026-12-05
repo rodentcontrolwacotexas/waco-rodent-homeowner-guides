@@ -257,6 +257,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Arcades and Skating Rinks: Rodent Checks Around Snack Counters, Prize Storage and Rental-Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Arcades-and-Skating-Rinks-Rodent-Checks-Around-Snack-Counters-Prize-Storage-and-Rental-Counter-Areas-12-05)
 - [Rodents in Waco Fencing Companies: Rodent Checks Around Material Yards, Post Storage and Break Areas](https://rodentcontrolwacotexas.neocities.org/waco-fencing-companies-rodent-checks.html)
 - [Rodents in Waco Flooring Companies: Rodent Checks Around Flooring Storage, Sample Rooms and Break Areas](https://rodentcontrolwacotexas.neocities.org/waco-flooring-companies-rodent-checks.html)
+- [Rodents in Waco Roofing Companies: Rodent Checks Around Shingle Storage, Warehouse Bays and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Roofing-Companies-Rodent-Checks-Around-Shingle-Storage-Warehouse-Bays-and-Break-Areas-12-05)
+- [Rodents in Waco Landscaping Companies: Rodent Checks Around Mulch and Material Storage, Equipment Sheds and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Landscaping-Companies-Rodent-Checks-Around-Mulch-and-Material-Storage-Equipment-Sheds-and-Break-Areas-12-05) 
  
 ## Getting help in the Waco area
 
