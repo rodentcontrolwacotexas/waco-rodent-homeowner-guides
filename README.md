@@ -262,6 +262,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Food Trucks and Mobile Food Vendors: Rodent Checks Around Dry Storage, Commissary Parking and Service Windows (Telegraph)](https://telegra.ph/Rodents-in-Waco-Food-Trucks-and-Mobile-Food-Vendors-Rodent-Checks-Around-Dry-Storage-Commissary-Parking-and-Service-Windows-12-05)
 - [Rodents in Waco Garage Door Companies: Rodent Checks Around Door Storage, Parts Shelves and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-garage-door-companies-rodent-checks.html)
 - [Rodents in Waco Drywall Companies: Rodent Checks Around Sheet Storage, Supply Rooms and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-drywall-companies-rodent-checks.html)
+- [Rodents in Waco Window and Glass Companies: Rodent Checks Around Glass Racks, Frame Storage and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-window-glass-companies-rodent-checks.html)
+- [Rodents in Waco Pool Service Companies: Rodent Checks Around Chemical Storage, Equipment Shelves and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-pool-service-companies-rodent-checks.html)
  
 ## Getting help in the Waco area
 
