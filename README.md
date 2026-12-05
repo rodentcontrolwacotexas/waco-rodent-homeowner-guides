@@ -239,6 +239,15 @@ These published guides go deeper on specific signs and checks:
 - [Waco Banks and Credit Unions: Rodent Checks Around Break Rooms, Storage Closets and Drive-Through Areas (Telegraph)](https://telegra.ph/Waco-Banks-and-Credit-Unions-Rodent-Checks-Around-Break-Rooms-Storage-Closets-and-Drive-Through-Areas-12-04)
 - [Rodents in Waco Spas and Wellness Centers](https://rodentcontrolwacotexas.neocities.org/waco-spas-rodent-checks.html)
 - [Rodents in Waco Coworking Spaces and Shared Offices](https://rodentcontrolwacotexas.neocities.org/waco-coworking-offices-rodent-checks.html)
+- [Rodents in Waco Auto Repair Shops: Rodent Checks Around Parts Storage, Tire Racks and Break Rooms](https://rodentcontrolwacotexas.neocities.org/waco-auto-repair-shops-rodent-checks.html)
+- [Rodents in Waco Plumbing and HVAC Shops: Rodent Checks Around Parts Storage, Duct Materials and Break Areas](https://rodentcontrolwacotexas.neocities.org/waco-plumbing-hvac-shops-rodent-checks.html)
+- [Rodents in Waco Food Trucks and Mobile Food Vendors: Rodent Checks Around Dry Storage, Commissary Parking and Service Windows](https://rodentcontrolwacotexas.neocities.org/waco-food-trucks-rodent-checks.html)
+- [Rodents in Waco Electrician Shops: Rodent Checks Around Wire Storage, Parts Shelves and Break Areas](https://rodentcontrolwacotexas.neocities.org/waco-electrician-shops-rodent-checks.html)
+- [Rodents in Waco Warehouses and Distribution Centers: Rodent Checks Around Loading Docks, Pallet Storage and Break Rooms (Telegraph)](https://telegra.ph/Rodents-in-Waco-Warehouses-and-Distribution-Centers-Rodent-Checks-Around-Loading-Docks-Pallet-Storage-and-Break-Rooms-12-04)
+- [Rodents in Waco Tattoo and Piercing Studios: Rodent Checks Around Supply Storage, Break Areas and Laundry (Telegraph)](https://telegra.ph/Rodents-in-Waco-Tattoo-and-Piercing-Studios-Rodent-Checks-Around-Supply-Storage-Break-Areas-and-Laundry-12-04)
+- [Rodents in Waco Escape Rooms: Rodent Checks Around Prop Storage, Game Rooms and Staff Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Escape-Rooms-Rodent-Checks-Around-Prop-Storage-Game-Rooms-and-Staff-Break-Areas-12-05)
+- [Rodents in Waco Veterinary Clinics: Rodent Checks Around Food Storage, Kennel Areas and Laundry (Telegraph)](https://telegra.ph/Rodents-in-Waco-Veterinary-Clinics-Rodent-Checks-Around-Food-Storage-Kennel-Areas-and-Laundry-12-04)
+- [Rodents in Waco Trampoline Parks: Rodent Checks Around Snack Bars, Party Rooms and Storage (Telegraph)](https://telegra.ph/Rodents-in-Waco-Trampoline-Parks-Rodent-Checks-Around-Snack-Bars-Party-Rooms-and-Storage-12-04)
 
 ## Getting help in the Waco area
 
