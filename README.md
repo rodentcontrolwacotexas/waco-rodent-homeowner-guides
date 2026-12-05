@@ -275,6 +275,10 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Insulation Companies: Rodent Checks Around Batt Storage, Blower Equipment and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-insulation-companies-rodent-checks.html)
 - [Rodents in Waco Siding Companies: Rodent Checks Around Panel Storage, Trim Racks and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-siding-companies-rodent-checks.html)
 - [Rodents in Waco Remodeling Companies: Rodent Checks Around Material Storage, Tool Cages and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-remodeling-companies-rodent-checks.html)
+- [Rodents in Waco Window and Glass Companies: Rodent Checks Around Glass Racks, Frame Storage and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Window-and-Glass-Companies-Rodent-Checks-Around-Glass-Racks-Frame-Storage-and-Break-Areas-12-05)
+  - [Rodents in Waco Pool Service Companies: Rodent Checks Around Chemical Storage, Equipment Shelves and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Pool-Service-Companies-Rodent-Checks-Around-Chemical-Storage-Equipment-Shelves-and-Break-Areas-12-05)
+  - [Rodents in Waco Septic and Drain Companies: Rodent Checks Around Pipe Storage, Equipment Yards and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-septic-drain-companies-rodent-checks.html)
+  - [Rodents in Waco Irrigation and Sprinkler Companies: Rodent Checks Around Pipe Storage, Controller Shelves and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-irrigation-sprinkler-companies-rodent-checks.html)
  
 ## Getting help in the Waco area
 
