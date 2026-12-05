@@ -281,6 +281,18 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Irrigation and Sprinkler Companies: Rodent Checks Around Pipe Storage, Controller Shelves and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-irrigation-sprinkler-companies-rodent-checks.html)
 - [Rodents in Waco Excavation Companies: Rodent Checks Around Equipment Yards, Pipe Storage and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-excavation-companies-rodent-checks.html)
 - [Rodents in Waco Demolition Companies: Rodent Checks Around Debris Piles, Equipment Yards and Salvage Storage (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-demolition-companies-rodent-checks.html)
+- [Rodents in Waco Paving Companies: Rodent Checks Around Asphalt Plants, Equipment Yards and Material Stockpiles (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-paving-companies-rodent-checks.html)
+- [Rodents in Waco Welding and Fabrication Shops: Rodent Checks Around Steel Storage, Scrap Bins and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-welding-fabrication-shops-rodent-checks.html)
+- [Rodents in Waco Scaffolding Companies: Rodent Checks Around Frame Storage, Plank Stacks and Crew Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-scaffolding-companies-rodent-checks.html)
+- [Rodents in Waco Crane Rental Companies: Rodent Checks Around Crane Yards, Rigging Storage and Operator Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-crane-rental-companies-rodent-checks.html)
+- [Rodents in Waco Tree Service Companies: Rodent Checks Around Canopies, Branches, and Roofs (Telegraph)](https://telegra.ph/Rodents-in-Waco-Tree-Service-Companies-Rodent-Checks-Around-Canopies-Branches-and-Roofs-12-05)
+- [Rodents in Waco Moving Companies: Rodent Checks Around Boxes, Garages, and Storage Rooms (Telegraph)](https://telegra.ph/Rodents-in-Waco-Moving-Companies-Rodent-Checks-Around-Boxes-Garages-and-Storage-Rooms-12-05)
+- [Rodents in Waco Gutter Companies: Rodent Checks Around Gutters, Eaves, and Downspouts (Telegraph)](https://telegra.ph/Rodents-in-Waco-Gutter-Companies-Rodent-Checks-Around-Gutters-Eaves-and-Downspouts-12-05-2)
+- [Rodents in Waco Insulation Companies: Rodent Checks Around Attics, Ducts, and Insulation (Telegraph)](https://telegra.ph/Rodents-in-Waco-Insulation-Companies-Rodent-Checks-Around-Attics-Ducts-and-Insulation-12-05)
+- [Rodents in Waco Excavation Companies: Rodent Checks Around Equipment Yards, Pipe Storage and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Excavation-Companies-Rodent-Checks-Around-Equipment-Yards-Pipe-Storage-and-Break-Areas-12-05)
+- [Rodents in Waco Demolition Companies: Rodent Checks Around Debris Piles, Equipment Yards and Salvage Storage (Telegraph)](https://telegra.ph/Rodents-in-Waco-Demolition-Companies-Rodent-Checks-Around-Debris-Piles-Equipment-Yards-and-Salvage-Storage-12-05)
+- [Rodents in Waco Paving Companies: Rodent Checks Around Asphalt Plants, Equipment Yards and Material Stockpiles (Telegraph)](https://telegra.ph/Rodents-in-Waco-Paving-Companies-Rodent-Checks-Around-Asphalt-Plants-Equipment-Yards-and-Material-Stockpiles-12-05)
+- [Rodents in Waco Welding and Fabrication Shops: Rodent Checks Around Steel Storage, Scrap Bins and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Welding-and-Fabrication-Shops-Rodent-Checks-Around-Steel-Storage-Scrap-Bins-and-Break-Areas-12-05)
  
 ## Getting help in the Waco area
 
