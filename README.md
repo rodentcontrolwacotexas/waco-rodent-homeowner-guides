@@ -495,6 +495,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Filter Supply Companies: Rodent Checks Around Filter and Media Storage, Cartridge and Housing Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Filter-Supply-Companies-Rodent-Checks-Around-Filter-and-Media-Storage-Cartridge-and-Housing-Aisles-and-Repair-Be-12-06)
 - [Rodents in Waco Motor Supply Companies: Rodent Checks Around Motor and Drive Storage, Starter and Control Aisles, and Repair Bench and Counter Areas](https://telegra.ph/Rodents-in-Waco-Motor-Supply-Companies-Rodent-Checks-Around-Motor-and-Drive-Storage-Starter-and-Control-Aisles-and-Repair-Bench--12-06)
 - [Rodents in Waco Coupling Supply Companies: Rodent Checks Around Coupling and Shaft Storage, Hub and Insert Aisles, and Repair Bench and Counter Areas](https://telegra.ph/Rodents-in-Waco-Coupling-Supply-Companies-Rodent-Checks-Around-Coupling-and-Shaft-Storage-Hub-and-Insert-Aisles-and-Repair-Bench-12-06)
+- [Rodents in Waco Chain Supply Companies: Rodent Checks Around Chain and Sprocket Storage, Roller Chain Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Chain-Supply-Companies-Rodent-Checks-Around-Chain-and-Sprocket-Storage-Roller-Chain-Aisles-and-Repair-Bench-and--12-06)
+- [Rodents in Waco Spring Supply Companies: Rodent Checks Around Spring and Wire Storage, Compression and Extension Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Spring-Supply-Companies-Rodent-Checks-Around-Spring-and-Wire-Storage-Compression-and-Extension-Aisles-and-Repair-12-06)
 
 ## Getting help in the Waco area
 
