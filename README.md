@@ -370,9 +370,7 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Irrigation Companies: Rodent Checks Around Pipe and Fitting Storage, Valve Boxes and Equipment Yards (Telegraph)](https://telegra.ph/Rodents-in-Waco-Irrigation-Companies-Rodent-Checks-Around-Pipe-and-Fitting-Storage-Valve-Boxes-and-Equipment-Yards-12-05)
 - [Rodents in Waco Tool and Equipment Rental Companies: Rodent Checks Around Rental Equipment Rows and Yard Storage, Repair and Wash Bays, and Counter and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-tool-and-equipment-rental-companies-rodent-checks)
 - [Rodents in Waco Welding Supply Companies: Rodent Checks Around Gas Cylinder Storage, Wire and Rod Aisles, and Counter and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-welding-supply-companies-rodent-checks)
-- [Rodents in Waco Industrial Supply Companies: Rodent Checks Around Warehouse Shelving and Parts Storage, Will-Call Counter and Order Staging, and Delivery Dock and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-industrial-supply-companies-rodent-checks)
--  [Rodents in Waco Safety Supply Companies: Rodent Checks Around PPE and Glove Storage, Respirator and Equipment Aisles, and Counter and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-safety-supply-companies-rodent-checks)
-
+ 
 ## Getting help in the Waco area
 
 Our referral service covers Waco, Woodway, Hewitt, Robinson, Bellmead, and China Spring, along with nearby parts of McLennan County. Before any work begins, ask the professional for a written price and a clear scope: what will be sealed, what trapping is included, and what follow-up is planned. This guide is general information for homeowners and is not a substitute for an inspection of your home.
