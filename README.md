@@ -432,4 +432,6 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Hydraulic Supply Companies: Rodent Checks Around Hydraulic Hose and Fitting Storage, Pump and Cylinder Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Hydraulic-Supply-Companies-Rodent-Checks-Around-Hydraulic-Hose-and-Fitting-Storage-Pump-and-Cylinder-Aisles-and--12-06)
 - [Rodents in Waco Gasket and Seal Supply Companies: Rodent Checks Around Gasket Sheet and Seal Storage, Die-Cutting and Kitting Areas, and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Gasket-and-Seal-Supply-Companies-Rodent-Checks-Around-Gasket-Sheet-and-Seal-Storage-Die-Cutting-and-Kitting-Area-12-06)
 
-## Getting help in the Waco areaclear scope: what will be sealed, what trapping is included, and what follow-up is planned. This guide is general information for homeowners and is not a substitute for an inspection of your home
+## Getting help in the Waco area
+
+Our referral service covers Waco, Woodway, Hewitt, Robinson, Bellmead, and China Spring, along with nearby parts of McLennan County. Before any work begins, ask the professional for a written price and a clear scope: what will be sealed, what trapping is included, and what follow-up is planned. This guide is general information for homeowners and is not a substitute for an inspection of your home
