@@ -459,7 +459,10 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Air Compressor Supply Companies: Rodent Checks Around Compressor and Dryer Storage, Parts and Filter Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Air-Compressor-Supply-Companies-Rodent-Checks-Around-Compressor-and-Dryer-Storage-Parts-and-Filter-Aisles-and-Re-12-06)
 - [Rodents in Waco Pump Supply Companies: Rodent Checks Around Pump and Motor Storage, Seal and Parts Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Pump-Supply-Companies-Rodent-Checks-Around-Pump-and-Motor-Storage-Seal-and-Parts-Aisles-and-Repair-Bench-and-Cou-12-06)
 - [Rodents in Waco Valve Supply Companies: Rodent Checks Around Valve and Actuator Storage, Flange and Fitting Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Valve-Supply-Companies-Rodent-Checks-Around-Valve-and-Actuator-Storage-Flange-and-Fitting-Aisles-and-Repair-Benc-12-06)
+- [Rodents in Waco Blower and Fan Supply Companies: Rodent Checks Around Blower and Fan Storage, Motor and Belt Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Blower-and-Fan-Supply-Companies-Rodent-Checks-Around-Blower-and-Fan-Storage-Motor-and-Belt-Aisles-and-Repair-Ben-12-06)
+- [Rodents in Waco Gearbox Supply Companies: Rodent Checks Around Gearbox and Reducer Storage, Seal and Bearing Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Gearbox-Supply-Companies-Rodent-Checks-Around-Gearbox-and-Reducer-Storage-Seal-and-Bearing-Aisles-and-Repair-Ben-12-06)
 
 ## Getting help in the Waco area
 
 Our referral service covers Waco, Woodway, Hewitt, Robinson, Bellmead, and China Spring, along with nearby parts of McLennan County. Before any work begins, ask the professional for a written price and a clear scope: what will be sealed, what trapping is included, and what follow-up is planned. This guide is general information for homeowners and is not a substitute for an inspection of your home.
+[Rodents 
