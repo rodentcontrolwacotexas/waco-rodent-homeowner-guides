@@ -485,6 +485,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Gearbox Supply Companies: Rodent Checks Around Gearbox and Reducer Storage, Seal and Bearing Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Gearbox-Supply-Companies-Rodent-Checks-Around-Gearbox-and-Reducer-Storage-Seal-and-Bearing-Aisles-and-Repair-Ben-12-06)
 - [Rodents in Waco Conveyor Supply Companies: Rodent Checks Around Conveyor and Belt Storage, Roller and Motor Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Conveyor-Supply-Companies-Rodent-Checks-Around-Conveyor-and-Belt-Storage-Roller-and-Motor-Aisles-and-Repair-Benc-12-06)
 - [Rodents in Waco Filter Supply Companies: Rodent Checks Around Filter and Media Storage, Cartridge and Housing Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Filter-Supply-Companies-Rodent-Checks-Around-Filter-and-Media-Storage-Cartridge-and-Housing-Aisles-and-Repair-Be-12-06)
+- [Rodents in Waco Motor Supply Companies: Rodent Checks Around Motor and Drive Storage, Starter and Control Aisles, and Repair Bench and Counter Areas](https://telegra.ph/Rodents-in-Waco-Motor-Supply-Companies-Rodent-Checks-Around-Motor-and-Drive-Storage-Starter-and-Control-Aisles-and-Repair-Bench--12-06)
+- [Rodents in Waco Coupling Supply Companies: Rodent Checks Around Coupling and Shaft Storage, Hub and Insert Aisles, and Repair Bench and Counter Areas](https://telegra.ph/Rodents-in-Waco-Coupling-Supply-Companies-Rodent-Checks-Around-Coupling-and-Shaft-Storage-Hub-and-Insert-Aisles-and-Repair-Bench-12-06)
 
 ## Getting help in the Waco area
 
