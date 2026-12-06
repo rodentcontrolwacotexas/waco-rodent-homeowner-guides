@@ -409,6 +409,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Plumbing Supply Companies: Rodent Checks Around Pipe and Fitting Storage, Fixture Displays, Delivery Staging and Counter and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Plumbing-Supply-Companies-Rodent-Checks-Around-Pipe-and-Fitting-Storage-Fixture-Displays-Delivery-Staging-and-Co-12-06)
 - [Rodents in Waco Tool and Equipment Rental Companies: Rodent Checks Around Rental Equipment Rows and Yard Storage, Repair and Wash Bays, and Counter and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Tool-and-Equipment-Rental-Companies-Rodent-Checks-Around-Rental-Equipment-Rows-and-Yard-Storage-Repair-and-Wash--12-06)
 - [Rodents in Waco Welding Supply Companies: Rodent Checks Around Gas Cylinder Storage, Wire and Rod Aisles, and Counter and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Welding-Supply-Companies-Rodent-Checks-Around-Gas-Cylinder-Storage-Wire-and-Rod-Aisles-and-Counter-and-Break-Are-12-06)
+- [Rodents in Waco Industrial Supply Companies: Rodent Checks Around Warehouse Shelving and Parts Storage, Will-Call Counter and Order Staging, and Delivery Dock and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Industrial-Supply-Companies-Rodent-Checks-Around-Warehouse-Shelving-and-Parts-Storage-Will-Call-Counter-and-Orde-12-06)
+- [Rodents in Waco Safety Supply Companies: Rodent Checks Around PPE and Glove Storage, Respirator and Equipment Aisles, and Counter and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Safety-Supply-Companies-Rodent-Checks-Around-PPE-and-Glove-Storage-Respirator-and-Equipment-Aisles-and-Counter-a-12-06)
 
 ## Getting help in the Waco area
 
