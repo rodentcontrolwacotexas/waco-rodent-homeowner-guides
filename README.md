@@ -449,6 +449,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Fastener Supply Companies: Rodent Checks Around Fastener Bin and Shelf Storage, Bolt and Anchor Aisles, and Counting Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Fastener-Supply-Companies-Rodent-Checks-Around-Fastener-Bin-and-Shelf-Storage-Bolt-and-Anchor-Aisles-and-Countin-12-06)
 - [Rodents in Waco Hydraulic Supply Companies: Rodent Checks Around Hydraulic Hose and Fitting Storage, Pump and Cylinder Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Hydraulic-Supply-Companies-Rodent-Checks-Around-Hydraulic-Hose-and-Fitting-Storage-Pump-and-Cylinder-Aisles-and--12-06)
 - [Rodents in Waco Gasket and Seal Supply Companies: Rodent Checks Around Gasket Sheet and Seal Storage, Die-Cutting and Kitting Areas, and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Gasket-and-Seal-Supply-Companies-Rodent-Checks-Around-Gasket-Sheet-and-Seal-Storage-Die-Cutting-and-Kitting-Area-12-06)
+- [Rodents in Waco Pneumatic Supply Companies: Rodent Checks Around Air Fitting and Tubing Storage, Valve and Cylinder Aisles, and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Pneumatic-Supply-Companies-Rodent-Checks-Around-Air-Fitting-and-Tubing-Storage-Valve-and-Cylinder-Aisles-and-Cou-12-06)
+- [Rodents in Waco Air Compressor Supply Companies: Rodent Checks Around Compressor and Dryer Storage, Parts and Filter Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Air-Compressor-Supply-Companies-Rodent-Checks-Around-Compressor-and-Dryer-Storage-Parts-and-Filter-Aisles-and-Re-12-06)
 
 ## Getting help in the Waco area
 
