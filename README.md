@@ -368,6 +368,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Drywall Finishing Companies: Rodent Checks Around Board Storage, Finishing Material Storage and Work Bays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Drywall-Finishing-Companies-Rodent-Checks-Around-Board-Storage-Finishing-Material-Storage-and-Work-Bays-12-05)
 - [Rodents in Waco Painting Companies: Rodent Checks Around Paint Storage, Spray Equipment and Ladder and Scaffold Storage (Telegraph)](https://telegra.ph/Rodents-in-Waco-Painting-Companies-Rodent-Checks-Around-Paint-Storage-Spray-Equipment-and-Ladder-and-Scaffold-Storage-12-05)
 - [Rodents in Waco Irrigation Companies: Rodent Checks Around Pipe and Fitting Storage, Valve Boxes and Equipment Yards (Telegraph)](https://telegra.ph/Rodents-in-Waco-Irrigation-Companies-Rodent-Checks-Around-Pipe-and-Fitting-Storage-Valve-Boxes-and-Equipment-Yards-12-05)
+- [Rodents in Waco Tool and Equipment Rental Companies: Rodent Checks Around Rental Equipment Rows and Yard Storage, Repair and Wash Bays, and Counter and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-tool-and-equipment-rental-companies-rodent-checks)
+- [Rodents in Waco Welding Supply Companies: Rodent Checks Around Gas Cylinder Storage, Wire and Rod Aisles, and Counter and Break Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-welding-supply-companies-rodent-checks)
  
 ## Getting help in the Waco area
 
