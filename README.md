@@ -379,7 +379,9 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Hydraulic Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-hydraulic-supply-companies-rodent-checks)
 - [Rodents in Waco Gasket and Seal Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-gasket-seal-supply-companies-rodent-checks)
  - [Rodents in Waco Pneumatic Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-pneumatic-supply-companies-rodent-checks)
- 
+ - [Rodents in Waco Air Compressor Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-air-compressor-supply-companies-rodent-checks)
+ - [Rodents in Waco Pump Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-pump-supply-companies-rodent-checks)
+
 ## Getting help in the Waco area
 
 Our referral service covers Waco, Woodway, Hewitt, Robinson, Bellmead, and China Spring, along with nearby parts of McLennan County. Before any work begins, ask the professional for a written price and a clear scope: what will be sealed, what trapping is included, and what follow-up is planned. This guide is general information for homeowners and is not a substitute for an inspection of your home.
