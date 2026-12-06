@@ -515,6 +515,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Spring Supply Companies: Rodent Checks Around Spring and Wire Storage, Compression and Extension Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Spring-Supply-Companies-Rodent-Checks-Around-Spring-and-Wire-Storage-Compression-and-Extension-Aisles-and-Repair-12-06)
 - [Rodents in Waco Belt Supply Companies: Rodent Checks Around Belt and Pulley Storage, V-Belt and Timing Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Belt-Supply-Companies-Rodent-Checks-Around-Belt-and-Pulley-Storage-V-Belt-and-Timing-Aisles-and-Repair-Bench-and-12-06)
 - [Rodents in Waco Bearing Supply Companies: Rodent Checks Around Bearing and Seal Storage, Ball and Roller Bearing Aisles, and Counter and Inspection Bench Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Bearing-Supply-Companies-Rodent-Checks-Around-Bearing-and-Seal-Storage-Ball-and-Roller-Bearing-Aisles-and-Counte-12-06)
+- [Rodents in Waco Gear Supply Companies: Rodent Checks Around Gear and Gearbox Storage, Spur and Helical Gear Aisles, and Counter and Repair Bench Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Gear-Supply-Companies-Rodent-Checks-Around-Gear-and-Gearbox-Storage-Spur-and-Helical-Gear-Aisles-and-Counter-and-12-06)
+- [Rodents in Waco Pulley Supply Companies: Rodent Checks Around Pulley and Sheave Storage, V-Belt and Timing Pulley Aisles, and Counter and Repair Bench Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Pulley-Supply-Companies-Rodent-Checks-Around-Pulley-and-Sheave-Storage-V-Belt-and-Timing-Pulley-Aisles-and-Count-12-06)
 
 ## Getting help in the Waco area
 
