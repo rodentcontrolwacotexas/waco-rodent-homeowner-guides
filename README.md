@@ -389,6 +389,8 @@ These published guides go deeper on specific signs and checks:
  - [Rodents in Waco Blower and Fan Supply Companies: Rodent Checks Around Blower and Fan Storage, Motor and Belt Aisles, and Repair Bench and Counter Areas](https://rodentcontrolwacotexas.neocities.org/waco-blower-fan-supply-companies-rodent-checks)
  - [Rodents in Waco Gearbox Supply Companies: Rodent Checks Around Gearbox and Reducer Storage, Seal and Bearing Aisles, and Repair Bench and Counter Areas](https://rodentcontrolwacotexas.neocities.org/waco-gearbox-supply-companies-rodent-checks)
  - [Rodents in Waco Conveyor Supply Companies: Rodent Checks Around Conveyor and Belt Storage, Roller and Motor Aisles, and Repair Bench and Counter Areas](https://rodentcontrolwacotexas.neocities.org/waco-conveyor-supply-companies-rodent-checks)
+ - [Rodents in Waco Filter Supply Companies: Rodent Checks Around Filter and Media Storage, Cartridge and Housing Aisles, and Repair Bench and Counter Areas](https://rodentcontrolwacotexas.neocities.org/waco-filter-supply-companies-rodent-checks)
+ - [Rodents in Waco Motor Supply Companies: Rodent Checks Around Motor and Drive Storage, Starter and Control Aisles, and Repair Bench and Counter Areas](https://rodentcontrolwacotexas.neocities.org/waco-motor-supply-companies-rodent-checks
 
 ## Getting help in the Waco area
 
