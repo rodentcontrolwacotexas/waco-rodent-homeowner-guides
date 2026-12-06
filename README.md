@@ -385,6 +385,8 @@ These published guides go deeper on specific signs and checks:
  - [Rodents in Waco Pneumatic Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-pneumatic-supply-companies-rodent-checks)
  - [Rodents in Waco Air Compressor Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-air-compressor-supply-companies-rodent-checks)
  - [Rodents in Waco Pump Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-pump-supply-companies-rodent-checks)
+ - [Rodents in Waco Valve Supply Companies: Rodent Checks Around Valve and Actuator Storage, Flange and Fitting Aisles, and Repair Bench and Counter Areas](https://rodentcontrolwacotexas.neocities.org/waco-valve-supply-companies-rodent-checks)
+ - [Rodents in Waco Blower and Fan Supply Companies: Rodent Checks Around Blower and Fan Storage, Motor and Belt Aisles, and Repair Bench and Counter Areas](https://rodentcontrolwacotexas.neocities.org/waco-blower-fan-supply-companies-rodent-checks)
 
 ## Getting help in the Waco area
 
