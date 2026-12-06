@@ -531,6 +531,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Bearing Supply Companies: Rodent Checks Around Bearing and Seal Storage, Ball and Roller Bearing Aisles, and Counter and Inspection Bench Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Bearing-Supply-Companies-Rodent-Checks-Around-Bearing-and-Seal-Storage-Ball-and-Roller-Bearing-Aisles-and-Counte-12-06)
 - [Rodents in Waco Gear Supply Companies: Rodent Checks Around Gear and Gearbox Storage, Spur and Helical Gear Aisles, and Counter and Repair Bench Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Gear-Supply-Companies-Rodent-Checks-Around-Gear-and-Gearbox-Storage-Spur-and-Helical-Gear-Aisles-and-Counter-and-12-06)
 - [Rodents in Waco Pulley Supply Companies: Rodent Checks Around Pulley and Sheave Storage, V-Belt and Timing Pulley Aisles, and Counter and Repair Bench Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Pulley-Supply-Companies-Rodent-Checks-Around-Pulley-and-Sheave-Storage-V-Belt-and-Timing-Pulley-Aisles-and-Count-12-06)
+- [Rodents in Waco Shaft Supply Companies: Rodent Checks Around Shaft and Round Bar Storage, Keyway Stock and Saw Areas, and Will-Call Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Shaft-Supply-Companies-Rodent-Checks-Around-Shaft-and-Round-Bar-Storage-Keyway-Stock-and-Saw-Areas-and-Will-Call-12-06)
+- [Rodents in Waco Sprocket Supply Companies: Rodent Checks Around Sprocket Bin and Shelf Storage, Chain and Sprocket Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Sprocket-Supply-Companies-Rodent-Checks-Around-Sprocket-Bin-and-Shelf-Storage-Chain-and-Sprocket-Aisles-and-Repa-12-06)
 
 ## Getting help in the Waco area
 
