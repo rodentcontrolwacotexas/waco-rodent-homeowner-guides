@@ -375,6 +375,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Appliance Repair Companies: Rodent Checks Around Parts Storage, Repair Bays and Returned-Appliance Storage (Telegraph)](https://telegra.ph/Rodents-in-Waco-Appliance-Repair-Companies-Rodent-Checks-Around-Parts-Storage-Repair-Bays-and-Returned-Appliance-Storage-12-06)
 - [Rodents in Waco Bearing and Power Transmission Companies: Rodent Checks Around Bearing Bin and Shelf Storage, Chain and Belt Aisles, and Counter and Delivery Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-bearing-power-transmission-companies-rodent-checks)
 - [Rodents in Waco Hose and Fitting Companies: Rodent Checks Around Hose Reel and Bulk-Hose Storage, Fitting Bin Aisles, and Crimping Bench and Counter Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-hose-fitting-companies-rodent-checks)
+- [Rodents in Waco Fastener Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-fastener-supply-companies-rodent-checks)
+- [Rodents in Waco Hydraulic Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-hydraulic-supply-companies-rodent-checks)
  
 ## Getting help in the Waco area
 
