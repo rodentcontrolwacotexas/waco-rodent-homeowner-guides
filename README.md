@@ -453,6 +453,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Gasket and Seal Supply Companies: Rodent Checks Around Gasket Sheet and Seal Storage, Die-Cutting and Kitting Areas, and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Gasket-and-Seal-Supply-Companies-Rodent-Checks-Around-Gasket-Sheet-and-Seal-Storage-Die-Cutting-and-Kitting-Area-12-06)
 - [Rodents in Waco Pneumatic Supply Companies: Rodent Checks Around Air Fitting and Tubing Storage, Valve and Cylinder Aisles, and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Pneumatic-Supply-Companies-Rodent-Checks-Around-Air-Fitting-and-Tubing-Storage-Valve-and-Cylinder-Aisles-and-Cou-12-06)
 - [Rodents in Waco Air Compressor Supply Companies: Rodent Checks Around Compressor and Dryer Storage, Parts and Filter Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Air-Compressor-Supply-Companies-Rodent-Checks-Around-Compressor-and-Dryer-Storage-Parts-and-Filter-Aisles-and-Re-12-06)
+- [Rodents in Waco Pump Supply Companies: Rodent Checks Around Pump and Motor Storage, Seal and Parts Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Pump-Supply-Companies-Rodent-Checks-Around-Pump-and-Motor-Storage-Seal-and-Parts-Aisles-and-Repair-Bench-and-Cou-12-06)
+- [Rodents in Waco Valve Supply Companies: Rodent Checks Around Valve and Actuator Storage, Flange and Fitting Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Valve-Supply-Companies-Rodent-Checks-Around-Valve-and-Actuator-Storage-Flange-and-Fitting-Aisles-and-Repair-Benc-12-06)
 
 ## Getting help in the Waco area
 
