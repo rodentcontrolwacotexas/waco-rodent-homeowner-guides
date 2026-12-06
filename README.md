@@ -377,6 +377,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Hose and Fitting Companies: Rodent Checks Around Hose Reel and Bulk-Hose Storage, Fitting Bin Aisles, and Crimping Bench and Counter Areas (Neocities)](https://rodentcontrolwacotexas.neocities.org/waco-hose-fitting-companies-rodent-checks)
 - [Rodents in Waco Fastener Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-fastener-supply-companies-rodent-checks)
 - [Rodents in Waco Hydraulic Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-hydraulic-supply-companies-rodent-checks)
+- [Rodents in Waco Gasket and Seal Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-gasket-seal-supply-companies-rodent-checks)
+ - [Rodents in Waco Pneumatic Supply Companies](https://rodentcontrolwacotexas.neocities.org/waco-pneumatic-supply-companies-rodent-checks)
  
 ## Getting help in the Waco area
 
