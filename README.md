@@ -427,6 +427,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Safety Supply Companies: Rodent Checks Around PPE and Glove Storage, Respirator and Equipment Aisles, and Counter and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Safety-Supply-Companies-Rodent-Checks-Around-PPE-and-Glove-Storage-Respirator-and-Equipment-Aisles-and-Counter-a-12-06)
 - [Rodents in Waco Hose and Fitting Companies: Rodent Checks Around Hose Reel and Bulk-Hose Storage, Fitting Bin Aisles, and Crimping Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Hose-and-Fitting-Companies-Rodent-Checks-Around-Hose-Reel-and-Bulk-Hose-Storage-Fitting-Bin-Aisles-and-Crimping--12-06)
 - [Rodents in Waco Fastener Supply Companies: Rodent Checks Around Fastener Bin and Shelf Storage, Bolt and Anchor Aisles, and Counting Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Fastener-Supply-Companies-Rodent-Checks-Around-Fastener-Bin-and-Shelf-Storage-Bolt-and-Anchor-Aisles-and-Countin-12-06)
+- [Rodents in Waco Hydraulic Supply Companies: Rodent Checks Around Hydraulic Hose and Fitting Storage, Pump and Cylinder Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Hydraulic-Supply-Companies-Rodent-Checks-Around-Hydraulic-Hose-and-Fitting-Storage-Pump-and-Cylinder-Aisles-and--12-06)
+- [Rodents in Waco Gasket and Seal Supply Companies: Rodent Checks Around Gasket Sheet and Seal Storage, Die-Cutting and Kitting Areas, and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Gasket-and-Seal-Supply-Companies-Rodent-Checks-Around-Gasket-Sheet-and-Seal-Storage-Die-Cutting-and-Kitting-Area-12-06)
 
 ## Getting help in the Waco area
 
