@@ -419,6 +419,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Welding Supply Companies: Rodent Checks Around Gas Cylinder Storage, Wire and Rod Aisles, and Counter and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Welding-Supply-Companies-Rodent-Checks-Around-Gas-Cylinder-Storage-Wire-and-Rod-Aisles-and-Counter-and-Break-Are-12-06)
 - [Rodents in Waco Industrial Supply Companies: Rodent Checks Around Warehouse Shelving and Parts Storage, Will-Call Counter and Order Staging, and Delivery Dock and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Industrial-Supply-Companies-Rodent-Checks-Around-Warehouse-Shelving-and-Parts-Storage-Will-Call-Counter-and-Orde-12-06)
 - [Rodents in Waco Safety Supply Companies: Rodent Checks Around PPE and Glove Storage, Respirator and Equipment Aisles, and Counter and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Safety-Supply-Companies-Rodent-Checks-Around-PPE-and-Glove-Storage-Respirator-and-Equipment-Aisles-and-Counter-a-12-06)
+- [Rodents in Waco Hose and Fitting Companies: Rodent Checks Around Hose Reel and Bulk-Hose Storage, Fitting Bin Aisles, and Crimping Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Hose-and-Fitting-Companies-Rodent-Checks-Around-Hose-Reel-and-Bulk-Hose-Storage-Fitting-Bin-Aisles-and-Crimping--12-06)
+- [Rodents in Waco Fastener Supply Companies: Rodent Checks Around Fastener Bin and Shelf Storage, Bolt and Anchor Aisles, and Counting Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Fastener-Supply-Companies-Rodent-Checks-Around-Fastener-Bin-and-Shelf-Storage-Bolt-and-Anchor-Aisles-and-Countin-12-06)
 
 ## Getting help in the Waco area
 
