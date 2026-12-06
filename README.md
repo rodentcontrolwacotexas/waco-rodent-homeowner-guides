@@ -391,6 +391,8 @@ These published guides go deeper on specific signs and checks:
  - [Rodents in Waco Conveyor Supply Companies: Rodent Checks Around Conveyor and Belt Storage, Roller and Motor Aisles, and Repair Bench and Counter Areas](https://rodentcontrolwacotexas.neocities.org/waco-conveyor-supply-companies-rodent-checks)
  - [Rodents in Waco Filter Supply Companies: Rodent Checks Around Filter and Media Storage, Cartridge and Housing Aisles, and Repair Bench and Counter Areas](https://rodentcontrolwacotexas.neocities.org/waco-filter-supply-companies-rodent-checks)
  - [Rodents in Waco Motor Supply Companies: Rodent Checks Around Motor and Drive Storage, Starter and Control Aisles, and Repair Bench and Counter Areas](https://rodentcontrolwacotexas.neocities.org/waco-motor-supply-companies-rodent-checks)
+ - [Rodents in Waco Coupling Supply Companies: Rodent Checks Around Coupling and Shaft Storage, Hub and Insert Aisles, and Repair Bench and Counter Areas](https://rodentcontrolwacotexas.neocities.org/waco-coupling-supply-companies-rodent-checks)
+ - [Rodents in Waco Chain Supply Companies: Rodent Checks Around Chain and Sprocket Storage, Roller Chain Aisles, and Repair Bench and Counter Areas](https://rodentcontrolwacotexas.neocities.org/waco-chain-supply-companies-rodent-checks)
 
 ## Getting help in the Waco area
 
