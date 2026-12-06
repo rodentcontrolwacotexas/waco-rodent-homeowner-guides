@@ -471,6 +471,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Valve Supply Companies: Rodent Checks Around Valve and Actuator Storage, Flange and Fitting Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Valve-Supply-Companies-Rodent-Checks-Around-Valve-and-Actuator-Storage-Flange-and-Fitting-Aisles-and-Repair-Benc-12-06)
 - [Rodents in Waco Blower and Fan Supply Companies: Rodent Checks Around Blower and Fan Storage, Motor and Belt Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Blower-and-Fan-Supply-Companies-Rodent-Checks-Around-Blower-and-Fan-Storage-Motor-and-Belt-Aisles-and-Repair-Ben-12-06)
 - [Rodents in Waco Gearbox Supply Companies: Rodent Checks Around Gearbox and Reducer Storage, Seal and Bearing Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Gearbox-Supply-Companies-Rodent-Checks-Around-Gearbox-and-Reducer-Storage-Seal-and-Bearing-Aisles-and-Repair-Ben-12-06)
+- [Rodents in Waco Conveyor Supply Companies: Rodent Checks Around Conveyor and Belt Storage, Roller and Motor Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Conveyor-Supply-Companies-Rodent-Checks-Around-Conveyor-and-Belt-Storage-Roller-and-Motor-Aisles-and-Repair-Benc-12-06)
+- [Rodents in Waco Filter Supply Companies: Rodent Checks Around Filter and Media Storage, Cartridge and Housing Aisles, and Repair Bench and Counter Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Filter-Supply-Companies-Rodent-Checks-Around-Filter-and-Media-Storage-Cartridge-and-Housing-Aisles-and-Repair-Be-12-06)
 
 ## Getting help in the Waco area
 
