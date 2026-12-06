@@ -399,6 +399,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Adhesive Supply Companies: Rodent Checks Around Adhesive and Sealant Storage, Tube and Cartridge Aisles, and Repair Bench and Counter Areas](https://rodentcontrolwacotexas.neocities.org/waco-adhesive-supply-companies-rodent-checks)
 - [Rodents in Waco Electrical Supply Companies: Rodent Checks Around Wire and Conduit Storage, Lighting and Fixture Aisles, Will-Call Counter and Warehouse and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Electrical-Supply-Companies-Rodent-Checks-Around-Wire-and-Conduit-Storage-Lighting-and-Fixture-Aisles-Will-Call--12-06)
 - [Rodents in Waco Plumbing Supply Companies: Rodent Checks Around Pipe and Fitting Storage, Fixture Displays, Delivery Staging and Counter and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Plumbing-Supply-Companies-Rodent-Checks-Around-Pipe-and-Fitting-Storage-Fixture-Displays-Delivery-Staging-and-Co-12-06)
+- [Rodents in Waco Tool and Equipment Rental Companies: Rodent Checks Around Rental Equipment Rows and Yard Storage, Repair and Wash Bays, and Counter and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Tool-and-Equipment-Rental-Companies-Rodent-Checks-Around-Rental-Equipment-Rows-and-Yard-Storage-Repair-and-Wash--12-06)
+- [Rodents in Waco Welding Supply Companies: Rodent Checks Around Gas Cylinder Storage, Wire and Rod Aisles, and Counter and Break Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Welding-Supply-Companies-Rodent-Checks-Around-Gas-Cylinder-Storage-Wire-and-Rod-Aisles-and-Counter-and-Break-Are-12-06)
 
 ## Getting help in the Waco area
 
