@@ -615,6 +615,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Spring Supply Companies: Rodent Checks Around Valve Spring Racks, Coil Spring Bins, and the Packing Bench (Telegraph)](https://telegra.ph/Rodents-in-Waco-Spring-Supply-Companies-Rodent-Checks-Around-Valve-Spring-Racks-Coil-Spring-Bins-and-the-Packing-Bench-12-07)
 - [Rodents in Waco Bolt Supply Companies: Rodent Checks Around Hex-Bolt Racks, Anchor-Bolt Shelves, and the Parts Counter (Telegraph)](https://telegra.ph/Rodents-in-Waco-Bolt-Supply-Companies-Rodent-Checks-Around-Hex-Bolt-Racks-Anchor-Bolt-Shelves-and-the-Parts-Counter-12-07)
 - [Rodents in Waco Blade Supply Companies: Rodent Checks Around Saw-Blade Racks, Blade-Guard Bins, and the Packing Bench (Telegraph)](https://telegra.ph/Rodents-in-Waco-Blade-Supply-Companies-Rodent-Checks-Around-Saw-Blade-Racks-Blade-Guard-Bins-and-the-Packing-Bench-12-07)
+- [Rodents in Waco Nut Supply Companies: Rodent Checks Around Hex-Nut Racks, Lock-Nut Bins, and Wing-Nut Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Nut-Supply-Companies-Rodent-Checks-Around-Hex-Nut-Racks-Lock-Nut-Bins-and-Wing-Nut-Trays-12-07)
+- [Rodents in Waco Screw Supply Companies: Rodent Checks Around Wood-Screw Racks, Drywall-Screw Bins, and Machine-Screw Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Screw-Supply-Companies-Rodent-Checks-Around-Wood-Screw-Racks-Drywall-Screw-Bins-and-Machine-Screw-Trays-12-07)
 
 ## Getting help in the Waco area
 
