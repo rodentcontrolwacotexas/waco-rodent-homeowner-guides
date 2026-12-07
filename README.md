@@ -659,6 +659,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Pin Supply Companies: Rodent Checks Around Cotter-Pin Bins, Roll-Pin Racks, and Dowel-Pin Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Pin-Supply-Companies-Rodent-Checks-Around-Cotter-Pin-Bins-Roll-Pin-Racks-and-Dowel-Pin-Trays-12-07)
 - [Rodents in Waco Anchor Supply Companies: Rodent Checks Around Wedge-Anchor Bins, Sleeve-Anchor Racks, and Drop-In Anchor Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Anchor-Supply-Companies-Rodent-Checks-Around-Wedge-Anchor-Bins-Sleeve-Anchor-Racks-and-Drop-In-Anchor-Trays-12-07)
 - [Rodents in Waco Clamp Supply Companies: Rodent Checks Around Hose-Clamp Bins, C-Clamp Racks, and Spring-Clamp Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Clamp-Supply-Companies-Rodent-Checks-Around-Hose-Clamp-Bins-C-Clamp-Racks-and-Spring-Clamp-Trays-12-07)
+- [Rodents in Waco Bracket Supply Companies: Rodent Checks Around Angle-Bracket Bins, Shelf-Bracket Racks, and L-Bracket Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Bracket-Supply-Companies-Rodent-Checks-Around-Angle-Bracket-Bins-Shelf-Bracket-Racks-and-L-Bracket-Trays-12-07)
+- [Rodents in Waco Hinge Supply Companies: Rodent Checks Around Door-Hinge Bins, Cabinet-Hinge Racks, and Piano-Hinge Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Hinge-Supply-Companies-Rodent-Checks-Around-Door-Hinge-Bins-Cabinet-Hinge-Racks-and-Piano-Hinge-Trays-12-07)
 
 ## Getting help in the Waco area
 
