@@ -603,6 +603,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Gasket Supply Companies: Rodent Checks Around Sheet Gasket Racks, Seal Bins, and the Packing Bench (Telegraph)](https://telegra.ph/Rodents-in-Waco-Gasket-Supply-Companies-Rodent-Checks-Around-Sheet-Gasket-Racks-Seal-Bins-and-the-Packing-Bench-12-07)
 - [Rodents in Waco Ring Supply Companies: Rodent Checks Around Piston Ring Racks, Ring Compressor Shelves, and the Parts Counter (Telegraph)](https://telegra.ph/Rodents-in-Waco-Ring-Supply-Companies-Rodent-Checks-Around-Piston-Ring-Racks-Ring-Compressor-Shelves-and-the-Parts-Counter-12-07)
 - [Rodents in Waco Spring Supply Companies: Rodent Checks Around Valve Spring Racks, Coil Spring Bins, and the Packing Bench (Telegraph)](https://telegra.ph/Rodents-in-Waco-Spring-Supply-Companies-Rodent-Checks-Around-Valve-Spring-Racks-Coil-Spring-Bins-and-the-Packing-Bench-12-07)
+- [Rodents in Waco Bolt Supply Companies: Rodent Checks Around Hex-Bolt Racks, Anchor-Bolt Shelves, and the Parts Counter (Telegraph)](https://telegra.ph/Rodents-in-Waco-Bolt-Supply-Companies-Rodent-Checks-Around-Hex-Bolt-Racks-Anchor-Bolt-Shelves-and-the-Parts-Counter-12-07)
+- [Rodents in Waco Blade Supply Companies: Rodent Checks Around Saw-Blade Racks, Blade-Guard Bins, and the Packing Bench (Telegraph)](https://telegra.ph/Rodents-in-Waco-Blade-Supply-Companies-Rodent-Checks-Around-Saw-Blade-Racks-Blade-Guard-Bins-and-the-Packing-Bench-12-07)
 
 ## Getting help in the Waco area
 
