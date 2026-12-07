@@ -736,7 +736,10 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Stud Supply Companies: Rodent Checks Around Threaded-Stud Bins, Wheel-Stud Racks, and Anchor-Stud Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Stud-Supply-Companies-Rodent-Checks-Around-Threaded-Stud-Bins-Wheel-Stud-Racks-and-Anchor-Stud-Trays-12-07)
 - [Rodents in Waco Spacer Supply Companies: Rodent Checks Around Round-Spacer Bins, Hex-Spacer Racks and Standoff-Spacer Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Spacer-Supply-Companies-Rodent-Checks-Around-Round-Spacer-Bins-Hex-Spacer-Racks-and-Standoff-Spacer-Trays-12-07)
 - [Rodents in Waco Shim Supply Companies: Rodent Checks Around Slotted-Shim Bins, Horseshoe-Shim Racks and Round-Shim Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Shim-Supply-Companies-Rodent-Checks-Around-Slotted-Shim-Bins-Horseshoe-Shim-Racks-and-Round-Shim-Trays-12-07)
+- [Rodents in Waco Collar Supply Companies: Rodent Checks Around Shaft-Collar Bins, Set-Screw-Collar Racks and Clamp-Collar Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Collar-Supply-Companies-Rodent-Checks-Around-Shaft-Collar-Bins-Set-Screw-Collar-Racks-and-Clamp-Collar-Trays-12-07)
+- [Rodents in Waco Sleeve Supply Companies: Rodent Checks Around Bearing-Sleeve Bins, Bushing-Sleeve Racks and Repair-Sleeve Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Sleeve-Supply-Companies-Rodent-Checks-Around-Bearing-Sleeve-Bins-Bushing-Sleeve-Racks-and-Repair-Sleeve-Trays-12-07)
 
 ## Getting help in the Waco area
 
 Our referral service covers Waco, Woodway, Hewitt, Robinson, Bellmead, and China Spring, along with nearby parts of McLennan County. Before any work begins, ask the professional for a written price and a clear scope: what will be sealed, what trapping is included, and what follow-up is planned. This guide is general information for homeowners and is not a substitute for an inspection of your home.
+ 
