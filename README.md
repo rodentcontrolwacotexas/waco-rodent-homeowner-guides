@@ -555,6 +555,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Bushing Supply Companies: Rodent Checks Around Bushing Bin and Drawer Storage, Sleeve and Flange Bushing Aisles, and Counter and Inspection Bench Areas (Telegraph)](https://telegra.ph/Rodents-in-Waco-Bushing-Supply-Companies-Rodent-Checks-Around-Bushing-Bin-and-Drawer-Storage-Sleeve-and-Flange-Bushing-Aisles-an-12-06)
 - [Rodents in Waco Coupling Supply Companies: Rodent Checks Around Jaw Coupling Bins, Disc Pack Shelves, and the Parts Counter (Telegraph)](https://telegra.ph/Rodents-in-Waco-Coupling-Supply-Companies-Rodent-Checks-Around-Jaw-Coupling-Bins-Disc-Pack-Shelves-and-the-Parts-Counter-12-06)
 - [Rodents in Waco Clutch Supply Companies: Rodent Checks Around Clutch Disc Racks, Pressure Plate Shelves, and the Service Counter (Telegraph)](https://telegra.ph/Rodents-in-Waco-Clutch-Supply-Companies-Rodent-Checks-Around-Clutch-Disc-Racks-Pressure-Plate-Shelves-and-the-Service-Counter-12-06)
+- [Rodents in Waco Cam Supply Companies: Rodent Checks Around Camshaft Bins, Lifter Shelves, and the Parts Counter (Telegraph)](https://telegra.ph/Rodents-in-Waco-Cam-Supply-Companies-Rodent-Checks-Around-Camshaft-Bins-Lifter-Shelves-and-the-Parts-Counter-12-06)
+- [Rodents in Waco Crank Supply Companies: Rodent Checks Around Crankshaft Racks, Journal Bearing Shelves, and the Service Counter (Telegraph)](https://telegra.ph/Rodents-in-Waco-Crank-Supply-Companies-Rodent-Checks-Around-Crankshaft-Racks-Journal-Bearing-Shelves-and-the-Service-Counter-12-07)
 
 ## Getting help in the Waco area
 
