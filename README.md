@@ -619,6 +619,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Blade Supply Companies: Rodent Checks Around Saw-Blade Racks, Blade-Guard Bins, and the Packing Bench (Telegraph)](https://telegra.ph/Rodents-in-Waco-Blade-Supply-Companies-Rodent-Checks-Around-Saw-Blade-Racks-Blade-Guard-Bins-and-the-Packing-Bench-12-07)
 - [Rodents in Waco Nut Supply Companies: Rodent Checks Around Hex-Nut Racks, Lock-Nut Bins, and Wing-Nut Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Nut-Supply-Companies-Rodent-Checks-Around-Hex-Nut-Racks-Lock-Nut-Bins-and-Wing-Nut-Trays-12-07)
 - [Rodents in Waco Screw Supply Companies: Rodent Checks Around Wood-Screw Racks, Drywall-Screw Bins, and Machine-Screw Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Screw-Supply-Companies-Rodent-Checks-Around-Wood-Screw-Racks-Drywall-Screw-Bins-and-Machine-Screw-Trays-12-07)
+- [Rodents in Waco Washer Supply Companies: Rodent Checks Around Flat-Washer Bins, Fender-Washer Racks, and Lock-Washer Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Washer-Supply-Companies-Rodent-Checks-Around-Flat-Washer-Bins-Fender-Washer-Racks-and-Lock-Washer-Trays-12-07)
+- [Rodents in Waco Flange Supply Companies: Rodent Checks Around Pipe-Flange Racks, Blind-Flange Bins, and Slip-On Flange Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Flange-Supply-Companies-Rodent-Checks-Around-Pipe-Flange-Racks-Blind-Flange-Bins-and-Slip-On-Flange-Trays-12-07)
 
 ## Getting help in the Waco area
 
