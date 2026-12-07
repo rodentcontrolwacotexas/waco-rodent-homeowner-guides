@@ -725,6 +725,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Rivet Supply Companies: Rodent Checks Around Blind-Rivet Bins, Solid-Rivet Racks, and Drive-Rivet Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Rivet-Supply-Companies-Rodent-Checks-Around-Blind-Rivet-Bins-Solid-Rivet-Racks-and-Drive-Rivet-Trays-12-07)
 - [Rodents in Waco Nut Supply Companies: Rodent Checks Around Hex-Nut Bins, Lock-Nut Racks, and Wing-Nut Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Nut-Supply-Companies-Rodent-Checks-Around-Hex-Nut-Bins-Lock-Nut-Racks-and-Wing-Nut-Trays-12-07)
 - [Rodents in Waco Stud Supply Companies: Rodent Checks Around Threaded-Stud Bins, Wheel-Stud Racks, and Anchor-Stud Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Stud-Supply-Companies-Rodent-Checks-Around-Threaded-Stud-Bins-Wheel-Stud-Racks-and-Anchor-Stud-Trays-12-07)
+- [Rodents in Waco Spacer Supply Companies: Rodent Checks Around Round-Spacer Bins, Hex-Spacer Racks and Standoff-Spacer Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Spacer-Supply-Companies-Rodent-Checks-Around-Round-Spacer-Bins-Hex-Spacer-Racks-and-Standoff-Spacer-Trays-12-07)
+- [Rodents in Waco Shim Supply Companies: Rodent Checks Around Slotted-Shim Bins, Horseshoe-Shim Racks and Round-Shim Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Shim-Supply-Companies-Rodent-Checks-Around-Slotted-Shim-Bins-Horseshoe-Shim-Racks-and-Round-Shim-Trays-12-07)
 
 ## Getting help in the Waco area
 
