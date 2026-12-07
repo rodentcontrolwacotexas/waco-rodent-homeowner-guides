@@ -715,6 +715,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Nail Supply Companies: Rodent Checks Around Common-Nail Bins, Finish-Nail Racks, and Roofing-Nail Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Nail-Supply-Companies-Rodent-Checks-Around-Common-Nail-Bins-Finish-Nail-Racks-and-Roofing-Nail-Trays-12-07)
 - [Rodents in Waco Washer Supply Companies: Rodent Checks Around Flat-Washer Bins, Lock-Washer Racks, and Fender-Washer Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Washer-Supply-Companies-Rodent-Checks-Around-Flat-Washer-Bins-Lock-Washer-Racks-and-Fender-Washer-Trays-12-07)
 - [Rodents in Waco Rivet Supply Companies: Rodent Checks Around Blind-Rivet Bins, Solid-Rivet Racks, and Drive-Rivet Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Rivet-Supply-Companies-Rodent-Checks-Around-Blind-Rivet-Bins-Solid-Rivet-Racks-and-Drive-Rivet-Trays-12-07)
+- [Rodents in Waco Nut Supply Companies: Rodent Checks Around Hex-Nut Bins, Lock-Nut Racks, and Wing-Nut Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Nut-Supply-Companies-Rodent-Checks-Around-Hex-Nut-Bins-Lock-Nut-Racks-and-Wing-Nut-Trays-12-07)
+- [Rodents in Waco Stud Supply Companies: Rodent Checks Around Threaded-Stud Bins, Wheel-Stud Racks, and Anchor-Stud Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Stud-Supply-Companies-Rodent-Checks-Around-Threaded-Stud-Bins-Wheel-Stud-Racks-and-Anchor-Stud-Trays-12-07)
 
 ## Getting help in the Waco area
 
