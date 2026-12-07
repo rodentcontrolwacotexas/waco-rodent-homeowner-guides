@@ -641,6 +641,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Screw Supply Companies: Rodent Checks Around Wood-Screw Racks, Drywall-Screw Bins, and Machine-Screw Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Screw-Supply-Companies-Rodent-Checks-Around-Wood-Screw-Racks-Drywall-Screw-Bins-and-Machine-Screw-Trays-12-07)
 - [Rodents in Waco Washer Supply Companies: Rodent Checks Around Flat-Washer Bins, Fender-Washer Racks, and Lock-Washer Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Washer-Supply-Companies-Rodent-Checks-Around-Flat-Washer-Bins-Fender-Washer-Racks-and-Lock-Washer-Trays-12-07)
 - [Rodents in Waco Flange Supply Companies: Rodent Checks Around Pipe-Flange Racks, Blind-Flange Bins, and Slip-On Flange Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Flange-Supply-Companies-Rodent-Checks-Around-Pipe-Flange-Racks-Blind-Flange-Bins-and-Slip-On-Flange-Trays-12-07)
+- [Rodents in Waco Rivet Supply Companies: Rodent Checks Around Pop-Rivet Bins, Blind-Rivet Racks, and Rivet-Gun Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Rivet-Supply-Companies-Rodent-Checks-Around-Pop-Rivet-Bins-Blind-Rivet-Racks-and-Rivet-Gun-Trays-12-07)
+- [Rodents in Waco Pin Supply Companies: Rodent Checks Around Cotter-Pin Bins, Roll-Pin Racks, and Dowel-Pin Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Pin-Supply-Companies-Rodent-Checks-Around-Cotter-Pin-Bins-Roll-Pin-Racks-and-Dowel-Pin-Trays-12-07)
 
 ## Getting help in the Waco area
 
