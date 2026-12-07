@@ -701,6 +701,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Lock Supply Companies: Rodent Checks Around Padlock Bins, Deadbolt Racks, and Cam-Lock Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Lock-Supply-Companies-Rodent-Checks-Around-Padlock-Bins-Deadbolt-Racks-and-Cam-Lock-Trays-12-07)
 - [Rodents in Waco Screw Supply Companies: Rodent Checks Around Wood-Screw Bins, Machine-Screw Racks, and Sheet-Metal-Screw Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Screw-Supply-Companies-Rodent-Checks-Around-Wood-Screw-Bins-Machine-Screw-Racks-and-Sheet-Metal-Screw-Trays-12-07)
 - [Rodents in Waco Nail Supply Companies: Rodent Checks Around Common-Nail Bins, Finish-Nail Racks, and Roofing-Nail Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Nail-Supply-Companies-Rodent-Checks-Around-Common-Nail-Bins-Finish-Nail-Racks-and-Roofing-Nail-Trays-12-07)
+- [Rodents in Waco Washer Supply Companies: Rodent Checks Around Flat-Washer Bins, Lock-Washer Racks, and Fender-Washer Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Washer-Supply-Companies-Rodent-Checks-Around-Flat-Washer-Bins-Lock-Washer-Racks-and-Fender-Washer-Trays-12-07)
+- [Rodents in Waco Rivet Supply Companies: Rodent Checks Around Blind-Rivet Bins, Solid-Rivet Racks, and Drive-Rivet Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Rivet-Supply-Companies-Rodent-Checks-Around-Blind-Rivet-Bins-Solid-Rivet-Racks-and-Drive-Rivet-Trays-12-07)
 
 ## Getting help in the Waco area
 
