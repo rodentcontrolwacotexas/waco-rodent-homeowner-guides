@@ -784,6 +784,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Clevis Supply Companies: Rodent Checks Around Pin Drawers, Hanging Racks, and Shipping Crates (Telegraph)](https://telegra.ph/Rodents-in-Waco-Clevis-Supply-Companies-Rodent-Checks-Around-Pin-Drawers-Hanging-Racks-and-Shipping-Crates-12-08)
 - [Rodents in Waco Yoke Supply Companies: Rodent Checks Around Fork Bins, Coupling Racks, and Assembly Benches (Telegraph)](https://telegra.ph/Rodents-in-Waco-Yoke-Supply-Companies-Rodent-Checks-Around-Fork-Bins-Coupling-Racks-and-Assembly-Benches-12-08)
 - [Rodents in Waco Trunnion Supply Companies: Rodent Checks Around Trunnion Bins, Shaft Racks, and Packing Benches (Telegraph)](https://telegra.ph/Rodents-in-Waco-Trunnion-Supply-Companies-Rodent-Checks-Around-Trunnion-Bins-Shaft-Racks-and-Packing-Benches-12-08)
+- [Rodents in Waco Grommet Supply Companies: Rodent Checks Around Grommet Bins, Eyelet Racks, and Canvas Benches](https://telegra.ph/Rodents-in-Waco-Grommet-Supply-Companies-Rodent-Checks-Around-Grommet-Bins-Eyelet-Racks-and-Canvas-Benches-12-08)
+- [Rodents in Waco Bushing Supply Companies: Rodent Checks Around Bushing Bins, Bearing Racks, and Assembly Benches](https://telegra.ph/Rodents-in-Waco-Bushing-Supply-Companies-Rodent-Checks-Around-Bushing-Bins-Bearing-Racks-and-Assembly-Benches-12-08)
 
 ## Getting help in the Waco area
 
