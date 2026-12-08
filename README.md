@@ -908,6 +908,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Game Design Artist Accessory Supply Companies: Rodent Checks Around Game Design Artist Prototype Preview Monitors, Game Design Artist Systems Layout Proof Boards, and Game Design Artist Game Design Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-game-design-artist-accessory-supply-companies-rodent-checks.html)
 - [Rodents in Waco Shader Artist Accessory Supply Companies: Rodent Checks Around Shader Artist Graph Preview Monitors, Shader Artist Node Layout Proof Boards, and Shader Artist Shader Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-shader-artist-accessory-supply-companies-rodent-checks.html)
 - [Rodents in Waco Skybox Artist Accessory Supply Companies: Rodent Checks Around Skybox Artist Horizon Preview Monitors, Skybox Artist Panorama Layout Proof Boards, and Skybox Artist Skybox Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-skybox-artist-accessory-supply-companies-rodent-checks.html)
+- [Rodents in Waco Terrain Artist Accessory Supply Companies: Rodent Checks Around Terrain Artist Heightmap Preview Monitors, Terrain Artist Sculpt Layout Proof Boards, and Terrain Artist Terrain Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-terrain-artist-accessory-supply-companies-rodent-checks.html)
+- [Rodents in Waco Weapon Artist Accessory Supply Companies: Rodent Checks Around Weapon Artist Silhouette Preview Monitors, Weapon Artist Hard Surface Layout Proof Boards, and Weapon Artist Weapon Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-weapon-artist-accessory-supply-companies-rodent-checks.html)
 
 ## Getting help in the Waco area
 
