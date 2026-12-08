@@ -848,6 +848,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Lower Third Artist Accessory Supply Companies: Rodent Checks Around Lower Third Artist Name Strap Template Screens, Lower Third Artist Safe-Area Guide Boards, and Lower Third Artist Style Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-lower-third-artist-accessory-supply-companies-rodent-checks)
 - [Rodents in Waco Watermark Artist Accessory Supply Companies: Rodent Checks Around Watermark Artist Overlay Preview Monitors, Watermark Artist Opacity Test Proof Boards, and Watermark Artist Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-watermark-artist-accessory-supply-companies-rodent-checks)
 - [Rodents in Waco Logo Artist Accessory Supply Companies: Rodent Checks Around Logo Artist Sketch Concept Boards, Logo Artist Vector Preview Monitors, and Logo Artist Brand Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-logo-artist-accessory-supply-companies-rodent-checks)
+- [Rodents in Waco Trailer Artist Accessory Supply Companies: Rodent Checks Around Trailer Artist Edit Preview Monitors, Trailer Artist Beat Sheet Proof Boards, and Trailer Artist Footage Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-trailer-artist-accessory-supply-companies-rodent-checks)
+- [Rodents in Waco Thumbnail Artist Accessory Supply Companies: Rodent Checks Around Thumbnail Artist Title Preview Monitors, Thumbnail Artist Face Expression Proof Boards, and Thumbnail Artist Thumbnail Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-thumbnail-artist-accessory-supply-companies-rodent-checks)
 
 ## Getting help in the Waco area
 
