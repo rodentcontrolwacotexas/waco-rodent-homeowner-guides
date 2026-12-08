@@ -850,6 +850,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Logo Artist Accessory Supply Companies: Rodent Checks Around Logo Artist Sketch Concept Boards, Logo Artist Vector Preview Monitors, and Logo Artist Brand Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-logo-artist-accessory-supply-companies-rodent-checks)
 - [Rodents in Waco Trailer Artist Accessory Supply Companies: Rodent Checks Around Trailer Artist Edit Preview Monitors, Trailer Artist Beat Sheet Proof Boards, and Trailer Artist Footage Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-trailer-artist-accessory-supply-companies-rodent-checks)
 - [Rodents in Waco Thumbnail Artist Accessory Supply Companies: Rodent Checks Around Thumbnail Artist Title Preview Monitors, Thumbnail Artist Face Expression Proof Boards, and Thumbnail Artist Thumbnail Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-thumbnail-artist-accessory-supply-companies-rodent-checks)
+- [Rodents in Waco Infographic Artist Accessory Supply Companies: Rodent Checks Around Infographic Artist Data Chart Preview Monitors, Infographic Artist Icon Layout Proof Boards, and Infographic Artist Chart Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-infographic-artist-accessory-supply-companies-rodent-checks)
+- [Rodents in Waco Social Media Artist Accessory Supply Companies: Rodent Checks Around Social Media Artist Feed Preview Monitors, Social Media Artist Caption Layout Proof Boards, and Social Media Artist Post Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-social-media-artist-accessory-supply-companies-rodent-checks)
 
 ## Getting help in the Waco area
 
