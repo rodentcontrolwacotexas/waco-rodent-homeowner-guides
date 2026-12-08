@@ -900,6 +900,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Parallax Artist Accessory Supply Companies: Rodent Checks Around Parallax Artist Layer Preview Monitors, Parallax Artist Scroll Layout Proof Boards, and Parallax Artist Parallax Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-parallax-artist-accessory-supply-companies-rodent-checks.html)
 - [Rodents in Waco Isometric Artist Accessory Supply Companies: Rodent Checks Around Isometric Artist Grid Preview Monitors, Isometric Artist Angle Layout Proof Boards, and Isometric Artist Isometric Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-isometric-artist-accessory-supply-companies-rodent-checks.html)
 - [Rodents in Waco Voxel Artist Accessory Supply Companies: Rodent Checks Around Voxel Artist Cube Preview Monitors, Voxel Artist Block Layout Proof Boards, and Voxel Artist Voxel Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-voxel-artist-accessory-supply-companies-rodent-checks.html)
+- [Rodents in Waco Low Poly Artist Accessory Supply Companies: Rodent Checks Around Low Poly Artist Facet Preview Monitors, Low Poly Artist Mesh Layout Proof Boards, and Low Poly Artist Low Poly Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-low-poly-artist-accessory-supply-companies-rodent-checks.html)
+- [Rodents in Waco Game Art Artist Accessory Supply Companies: Rodent Checks Around Game Art Artist Concept Preview Monitors, Game Art Artist Asset Layout Proof Boards, and Game Art Artist Game Art Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-game-art-artist-accessory-supply-companies-rodent-checks.html)
 
 ## Getting help in the Waco area
 
