@@ -864,6 +864,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Emoji Artist Accessory Supply Companies: Rodent Checks Around Emoji Artist Expression Preview Monitors, Emoji Artist Grid Layout Proof Boards, and Emoji Artist Emoji Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-emoji-artist-accessory-supply-companies-rodent-checks)
 - [Rodents in Waco Meme Artist Accessory Supply Companies: Rodent Checks Around Meme Artist Caption Preview Monitors, Meme Artist Panel Layout Proof Boards, and Meme Artist Meme Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-meme-artist-accessory-supply-companies-rodent-checks)
 - [Rodents in Waco Avatar Artist Accessory Supply Companies: Rodent Checks Around Avatar Artist Character Preview Monitors, Avatar Artist Pose Layout Proof Boards, and Avatar Artist Avatar Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-avatar-artist-accessory-supply-companies-rodent-checks)
+- [Rodents in Waco Wallpaper Artist Accessory Supply Companies: Rodent Checks Around Wallpaper Artist Pattern Preview Monitors, Wallpaper Artist Repeat Layout Proof Boards, and Wallpaper Artist Wallpaper Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-wallpaper-artist-accessory-supply-companies-rodent-checks)
+- [Rodents in Waco Font Artist Accessory Supply Companies: Rodent Checks Around Font Artist Glyph Preview Monitors, Font Artist Kerning Layout Proof Boards, and Font Artist Font Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-font-artist-accessory-supply-companies-rodent-checks)
 
 ## Getting help in the Waco area
 
