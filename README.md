@@ -880,6 +880,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Preset Artist Accessory Supply Companies: Rodent Checks Around Preset Artist Filter Preview Monitors, Preset Artist Adjustment Layout Proof Boards, and Preset Artist Preset Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-preset-artist-accessory-supply-companies-rodent-checks.html)
 - [Rodents in Waco Brush Artist Accessory Supply Companies: Rodent Checks Around Brush Artist Stroke Preview Monitors, Brush Artist Texture Layout Proof Boards, and Brush Artist Brush Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-brush-artist-accessory-supply-companies-rodent-checks.html)
 - [Rodents in Waco SVG Artist Accessory Supply Companies: Rodent Checks Around SVG Artist Vector Path Preview Monitors, SVG Artist Node Layout Proof Boards, and SVG Artist SVG Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-svg-artist-accessory-supply-companies-rodent-checks.html)
+- [Rodents in Waco Textile Artist Accessory Supply Companies: Rodent Checks Around Textile Artist Fabric Preview Monitors, Textile Artist Weave Layout Proof Boards, and Textile Artist Textile Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-textile-artist-accessory-supply-companies-rodent-checks.html)
+- [Rodents in Waco Branding Artist Accessory Supply Companies: Rodent Checks Around Branding Artist Logo Preview Monitors, Branding Artist Identity Layout Proof Boards, and Branding Artist Branding Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-branding-artist-accessory-supply-companies-rodent-checks.html)
 
 ## Getting help in the Waco area
 
