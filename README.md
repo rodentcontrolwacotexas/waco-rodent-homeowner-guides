@@ -772,6 +772,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Eyelet Supply Companies: Rodent Checks Around Pegboard Hooks, Canvas Bins, and the Cutting Counter](https://telegra.ph/Rodents-in-Waco-Eyelet-Supply-Companies-Rodent-Checks-Around-Pegboard-Hooks-Canvas-Bins-and-the-Cutting-Counter-12-07) (Telegraph)
 - [Rodents in Waco Ferrule Supply Companies: Rodent Checks Around Cable Spools, Crimping Stations, and Bulk Parts Bins (Telegraph)](https://telegra.ph/Rodents-in-Waco-Ferrule-Supply-Companies-Rodent-Checks-Around-Cable-Spools-Crimping-Stations-and-Bulk-Parts-Bins-12-08)
 - [Rodents in Waco Clevis Supply Companies: Rodent Checks Around Pin Drawers, Hanging Racks, and Shipping Crates (Telegraph)](https://telegra.ph/Rodents-in-Waco-Clevis-Supply-Companies-Rodent-Checks-Around-Pin-Drawers-Hanging-Racks-and-Shipping-Crates-12-08)
+- [Rodents in Waco Yoke Supply Companies: Rodent Checks Around Fork Bins, Coupling Racks, and Assembly Benches (Telegraph)](https://telegra.ph/Rodents-in-Waco-Yoke-Supply-Companies-Rodent-Checks-Around-Fork-Bins-Coupling-Racks-and-Assembly-Benches-12-08)
+- [Rodents in Waco Trunnion Supply Companies: Rodent Checks Around Trunnion Bins, Shaft Racks, and Packing Benches (Telegraph)](https://telegra.ph/Rodents-in-Waco-Trunnion-Supply-Companies-Rodent-Checks-Around-Trunnion-Bins-Shaft-Racks-and-Packing-Benches-12-08)
 
 ## Getting help in the Waco area
 
