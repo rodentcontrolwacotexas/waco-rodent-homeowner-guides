@@ -896,6 +896,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Tilemap Artist Accessory Supply Companies: Rodent Checks Around Tilemap Artist Grid Preview Monitors, Tilemap Artist Layer Layout Proof Boards, and Tilemap Artist Tilemap Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-tilemap-artist-accessory-supply-companies-rodent-checks.html)
 - [Rodents in Waco Tileset Artist Accessory Supply Companies: Rodent Checks Around Tileset Artist Tile Preview Monitors, Tileset Artist Atlas Layout Proof Boards, and Tileset Artist Tileset Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-tileset-artist-accessory-supply-companies-rodent-checks.html)
 - [Rodents in Waco Parallax Artist Accessory Supply Companies: Rodent Checks Around Parallax Artist Layer Preview Monitors, Parallax Artist Scroll Layout Proof Boards, and Parallax Artist Parallax Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-parallax-artist-accessory-supply-companies-rodent-checks.html)
+- [Rodents in Waco Isometric Artist Accessory Supply Companies: Rodent Checks Around Isometric Artist Grid Preview Monitors, Isometric Artist Angle Layout Proof Boards, and Isometric Artist Isometric Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-isometric-artist-accessory-supply-companies-rodent-checks.html)
+- [Rodents in Waco Voxel Artist Accessory Supply Companies: Rodent Checks Around Voxel Artist Cube Preview Monitors, Voxel Artist Block Layout Proof Boards, and Voxel Artist Voxel Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-voxel-artist-accessory-supply-companies-rodent-checks.html)
 
 ## Getting help in the Waco area
 
