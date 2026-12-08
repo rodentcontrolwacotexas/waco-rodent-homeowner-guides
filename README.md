@@ -748,6 +748,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Shim Supply Companies: Rodent Checks Around Slotted-Shim Bins, Horseshoe-Shim Racks and Round-Shim Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Shim-Supply-Companies-Rodent-Checks-Around-Slotted-Shim-Bins-Horseshoe-Shim-Racks-and-Round-Shim-Trays-12-07)
 - [Rodents in Waco Collar Supply Companies: Rodent Checks Around Shaft-Collar Bins, Set-Screw-Collar Racks and Clamp-Collar Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Collar-Supply-Companies-Rodent-Checks-Around-Shaft-Collar-Bins-Set-Screw-Collar-Racks-and-Clamp-Collar-Trays-12-07)
 - [Rodents in Waco Sleeve Supply Companies: Rodent Checks Around Bearing-Sleeve Bins, Bushing-Sleeve Racks and Repair-Sleeve Trays (Telegraph)](https://telegra.ph/Rodents-in-Waco-Sleeve-Supply-Companies-Rodent-Checks-Around-Bearing-Sleeve-Bins-Bushing-Sleeve-Racks-and-Repair-Sleeve-Trays-12-07)
+- [Rodents in Waco Grommet Supply Companies: Rodent Checks Around Cable Bins, Tarpaulin Aisles, and the Fastener Counter](https://telegra.ph/Rodents-in-Waco-Grommet-Supply-Companies-Rodent-Checks-Around-Cable-Bins-Tarpaulin-Aisles-and-the-Fastener-Counter-12-07) (Telegraph)
+- [Rodents in Waco Eyelet Supply Companies: Rodent Checks Around Pegboard Hooks, Canvas Bins, and the Cutting Counter](https://telegra.ph/Rodents-in-Waco-Eyelet-Supply-Companies-Rodent-Checks-Around-Pegboard-Hooks-Canvas-Bins-and-the-Cutting-Counter-12-07) (Telegraph)
 
 ## Getting help in the Waco area
 
