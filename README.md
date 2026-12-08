@@ -834,6 +834,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Strap Supply Companies: Rodent Checks Around Strap Bins, Buckle Racks, and Assembly Benches](https://telegra.ph/Rodents-in-Waco-Strap-Supply-Companies-Rodent-Checks-Around-Strap-Bins-Buckle-Racks-and-Assembly-Benches-12-08)
 - [Rodents in Waco Toggle Supply Companies: Rodent Checks Around Toggle Bins, Cord Racks, and Assembly Benches](https://telegra.ph/Rodents-in-Waco-Toggle-Supply-Companies-Rodent-Checks-Around-Toggle-Bins-Cord-Racks-and-Assembly-Benches-12-08)
 - [Rodents in Waco Slider Supply Companies: Rodent Checks Around Slider Bins, Webbing Racks, and Assembly Benches](https://telegra.ph/Rodents-in-Waco-Slider-Supply-Companies-Rodent-Checks-Around-Slider-Bins-Webbing-Racks-and-Assembly-Benches-12-08)
+- [Rodents in Waco Intertitle Artist Accessory Supply Companies: Rodent Checks Around Intertitle Artist Title Card Desks, Intertitle Artist Lettering Light Boxes, and Intertitle Artist Film Frame Shelves](https://rodentcontrolwacotexas.neocities.org/waco-intertitle-artist-accessory-supply-companies-rodent-checks)
+- [Rodents in Waco Title Design Artist Accessory Supply Companies: Rodent Checks Around Title Design Artist Typography Workstations, Title Design Artist Font Proofing Benches, and Title Design Artist Title Sequence Preview Screens](https://rodentcontrolwacotexas.neocities.org/waco-title-design-artist-accessory-supply-companies-rodent-checks)
 
 ## Getting help in the Waco area
 
