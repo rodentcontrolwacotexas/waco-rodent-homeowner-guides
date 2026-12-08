@@ -844,6 +844,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Key Art Artist Accessory Supply Companies: Rodent Checks Around Key Art Artist Lightbox Proof Walls, Key Art Artist Foam Board Storage Racks, and Key Art Artist Approval Pin Boards](https://rodentcontrolwacotexas.neocities.org/waco-key-art-artist-accessory-supply-companies-rodent-checks)
 - [Rodents in Waco Billing Artist Accessory Supply Companies: Rodent Checks Around Billing Artist Name Order Wall Charts, Billing Artist Credit Proof Monitors, and Billing Artist Contract Note File Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-billing-artist-accessory-supply-companies-rodent-checks)
 - [Rodents in Waco Main Title Artist Accessory Supply Companies: Rodent Checks Around Main Title Artist Opening Sequence Storyboards, Main Title Artist Lettering Light Tables, and Main Title Artist Title Card Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-main-title-artist-accessory-supply-companies-rodent-checks)
+- [Rodents in Waco Motion Graphics Artist Accessory Supply Companies: Rodent Checks Around Motion Graphics Artist Animation Timeline Monitors, Motion Graphics Artist Render Queue Server Racks, and Motion Graphics Artist Motion Test Proof Boards](https://rodentcontrolwacotexas.neocities.org/waco-motion-graphics-artist-accessory-supply-companies-rodent-checks)
+- [Rodents in Waco Lower Third Artist Accessory Supply Companies: Rodent Checks Around Lower Third Artist Name Strap Template Screens, Lower Third Artist Safe-Area Guide Boards, and Lower Third Artist Style Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-lower-third-artist-accessory-supply-companies-rodent-checks)
 
 ## Getting help in the Waco area
 
