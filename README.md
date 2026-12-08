@@ -888,6 +888,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco UX Artist Accessory Supply Companies: Rodent Checks Around UX Artist Journey Preview Monitors, UX Artist Flow Layout Proof Boards, and UX Artist UX Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-ux-artist-accessory-supply-companies-rodent-checks.html)
 - [Rodents in Waco Web Artist Accessory Supply Companies: Rodent Checks Around Web Artist Page Preview Monitors, Web Artist Browser Layout Proof Boards, and Web Artist Web Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-web-artist-accessory-supply-companies-rodent-checks.html)
 - [Rodents in Waco Graphic Artist Accessory Supply Companies: Rodent Checks Around Graphic Artist Layout Preview Monitors, Graphic Artist Vector Layout Proof Boards, and Graphic Artist Graphic Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-graphic-artist-accessory-supply-companies-rodent-checks.html)
+- [Rodents in Waco Digital Artist Accessory Supply Companies: Rodent Checks Around Digital Artist Canvas Preview Monitors, Digital Artist Stylus Layout Proof Boards, and Digital Artist Digital Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-digital-artist-accessory-supply-companies-rodent-checks.html)
+- [Rodents in Waco Motion Artist Accessory Supply Companies: Rodent Checks Around Motion Artist Timeline Preview Monitors, Motion Artist Keyframe Layout Proof Boards, and Motion Artist Motion Sample Storage Cabinets](https://rodentcontrolwacotexas.neocities.org/waco-motion-artist-accessory-supply-companies-rodent-checks.html)
 
 ## Getting help in the Waco area
 
