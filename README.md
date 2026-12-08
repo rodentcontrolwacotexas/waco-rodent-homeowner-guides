@@ -838,6 +838,8 @@ These published guides go deeper on specific signs and checks:
 - [Rodents in Waco Title Design Artist Accessory Supply Companies: Rodent Checks Around Title Design Artist Typography Workstations, Title Design Artist Font Proofing Benches, and Title Design Artist Title Sequence Preview Screens](https://rodentcontrolwacotexas.neocities.org/waco-title-design-artist-accessory-supply-companies-rodent-checks)
 - [Rodents in Waco Credits Artist Accessory Supply Companies: Rodent Checks Around Credits Artist Credit Roll Workstations, Credits Artist Name Proofing Desks, and Credits Artist End Credit Preview Monitors](https://rodentcontrolwacotexas.neocities.org/waco-credits-artist-accessory-supply-companies-rodent-checks)
 - [Rodents in Waco Typography Artist Accessory Supply Companies: Rodent Checks Around Typography Artist Letterform Layout Desks, Typography Artist Type Specimen Shelves, and Typography Artist Kerning Preview Displays](https://rodentcontrolwacotexas.neocities.org/waco-typography-artist-accessory-supply-companies-rodent-checks)
+- [Rodents in Waco Calligraphy Artist Accessory Supply Companies: Rodent Checks Around Calligraphy Artist Ink Mixing Benches, Calligraphy Artist Nib Storage Cabinets, and Calligraphy Artist Practice Sheet Drying Racks](https://rodentcontrolwacotexas.neocities.org/waco-calligraphy-artist-accessory-supply-companies-rodent-checks)
+- [Rodents in Waco Poster Artist Accessory Supply Companies: Rodent Checks Around Poster Artist Proofing Tables, Poster Artist Print Storage Tubes, and Poster Artist Wall Display Frames](https://rodentcontrolwacotexas.neocities.org/waco-poster-artist-accessory-supply-companies-rodent-checks)
 
 ## Getting help in the Waco area
 
