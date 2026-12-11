@@ -1161,3 +1161,10 @@ These published guides go deeper on specific signs and checks:
 ## Getting help in the Waco area
 
 Our referral service covers Waco, Woodway, Hewitt, Robinson, Bellmead, and China Spring, along with nearby parts of McLennan County. Before any work begins, ask the professional for a written price and a clear scope: what will be sealed, what trapping is included, and what follow-up is planned. This guide is general information for homeowners and is not a substitute for an inspection of your home.
+
+
+## Local event listing
+
+Our free phone session for winter rodent prevention is listed on WacoTrib: [Free Phone Session: Winter Rodent Prevention for Waco Homes](https://wacotrib.com/events/?_evDiscoveryPath=%2Fevent%2F3963030-free-phone-session-winter-rodent-prevention-for-waco-homes). Recent guides: [Rodents in Waco Jersey Supply Companies](https://telegra.ph/Rodents-in-Waco-Jersey-Supply-Companies-Rodent-Checks-Around-Jersey-Bins-Roll-Racks-and-Cutting-Benches-12-11) and [Rodents in Waco Broadcloth Supply Companies](https://telegra.ph/Rodents-in-Waco-Broadcloth-Supply-Companies-Rodent-Checks-Around-Broadcloth-Bins-Roll-Racks-and-Cutting-Benches-12-11).
+
+Rodent Control Waco Texas | (855) 591-1339 | https://rodentcontrolwacotexas.com/ | Waco, TX service area (no street address) | Mon-Sat 7am-7pm, Sun closed | rankbyarslan@gmail.com
