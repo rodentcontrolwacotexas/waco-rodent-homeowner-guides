@@ -17,3 +17,7 @@ For houndstooth supply companies, this guide covers rodent checks around houndst
 ## About the publisher
 
 Rodent Control Waco Texas is a referral service connecting Waco-area homes and businesses with local rodent help; call (855) 591-1339, visit https://rodentcontrolwacotexas.com/ , or find us on Google Maps: https://maps.app.goo.gl/Hea1YzZbXngRmfRPA . Service area: Waco, TX. Hours: Mon-Sat 7am-7pm, Sun closed.
+
+## Directory listings
+
+Rodent Control Waco Texas — (855) 591-1339 — https://rodentcontrolwacotexas.com/ — Waco, TX service area. Hours: Mon-Sat 7am-7pm, Sun closed. Find our directory listings on BigTex Hub: https://bigtexhub.com/directory/rodent-control-waco-texas/ and on BizRatings: https://www.bizratings.com/rodent-control-waco-texas
