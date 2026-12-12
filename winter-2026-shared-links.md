@@ -34,6 +34,10 @@ Denim supply companies get a dedicated walkthrough here, checking heavy denim bi
 
 Oxford supply rooms are covered in this companion guide, with rodent checks around oxford bins, roll racks, and cutting benches where tall stacks of folded shirt-weight cloth can shelter nesting mice: https://telegra.ph/Rodents-in-Waco-Oxford-Supply-Companies--Rodent-Checks-Around-Oxford-Bins-Roll-Racks-and-Cutting-Benches-12-12
 
+Sateen supply rooms are covered in this guide, checking sateen bins, roll racks, and cutting benches where smooth folded lengths and lint can hide droppings along shadow lines: https://telegra.ph/Rodents-in-Waco-Sateen-Supply-Companies--Rodent-Checks-Around-Sateen-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
+Damask supply companies get their own walkthrough here, checking damask bins, roll racks, and cutting benches where patterned folded layers and offcuts can conceal nesting signs: https://telegra.ph/Rodents-in-Waco-Damask-Supply-Companies--Rodent-Checks-Around-Damask-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
 ## About the publisher
 
 Rodent Control Waco Texas is a referral service connecting Waco-area homes and businesses with local rodent help; call (855) 591-1339, visit https://rodentcontrolwacotexas.com/ , or find us on Google Maps: https://maps.app.goo.gl/Hea1YzZbXngRmfRPA . Service area: Waco, TX. Hours: Mon-Sat 7am-7pm, Sun closed.
