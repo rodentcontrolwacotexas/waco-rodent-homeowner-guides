@@ -38,6 +38,10 @@ Sateen supply rooms are covered in this guide, checking sateen bins, roll racks,
 
 Damask supply companies get their own walkthrough here, checking damask bins, roll racks, and cutting benches where patterned folded layers and offcuts can conceal nesting signs: https://telegra.ph/Rodents-in-Waco-Damask-Supply-Companies--Rodent-Checks-Around-Damask-Bins-Roll-Racks-and-Cutting-Benches-12-12
 
+Brocade supply companies get their own walkthrough here, checking brocade bins, roll racks, and cutting benches where raised-pattern bolts and trimmed edges can hide droppings along shelf lines: https://telegra.ph/Rodents-in-Waco-Brocade-Supply-Companies--Rodent-Checks-Around-Brocade-Bins-Roll-Racks-and-Cutting-Benches-12-12   
+
+Jacquard supply rooms are covered in this companion guide, with rodent checks around jacquard bins, roll racks, and cutting benches where woven-pattern rolls and remnant stacks can conceal gnaw marks: https://telegra.ph/Rodents-in-Waco-Jacquard-Supply-Companies--Rodent-Checks-Around-Jacquard-Bins-Roll-Racks-and-Cutting-Benches-12-12   
+
 ## About the publisher
 
 Rodent Control Waco Texas is a referral service connecting Waco-area homes and businesses with local rodent help; call (855) 591-1339, visit https://rodentcontrolwacotexas.com/ , or find us on Google Maps: https://maps.app.goo.gl/Hea1YzZbXngRmfRPA . Service area: Waco, TX. Hours: Mon-Sat 7am-7pm, Sun closed.
