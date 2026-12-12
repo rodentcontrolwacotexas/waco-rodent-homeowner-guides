@@ -18,6 +18,10 @@ Chiffon storage areas get their own walkthrough in this guide, covering chiffon 
 
 Gabardine supply rooms are covered in this companion guide, which looks at gabardine bins, roll racks, and cutting benches where heavier fabric stacks can hide droppings and gnaw marks: https://telegra.ph/Rodents-in-Waco-Gabardine-Supply-Companies--Rodent-Checks-Around-Gabardine-Bins-Roll-Racks-and-Cutting-Benches-12-12
 
+Poplin supply rooms get a separate check routine for poplin bins, roll racks, and cutting benches where folded lengths and offcuts can hide droppings: https://telegra.ph/Rodents-in-Waco-Poplin-Supply-Companies--Rodent-Checks-Around-Poplin-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
+Twill supply companies are covered in this companion guide, which looks at twill bins, roll racks, and cutting benches where bulky rolls can shelter mice along walls: https://telegra.ph/Rodents-in-Waco-Twill-Supply-Companies--Rodent-Checks-Around-Twill-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
 ## About the publisher
 
 Rodent Control Waco Texas is a referral service connecting Waco-area homes and businesses with local rodent help; call (855) 591-1339, visit https://rodentcontrolwacotexas.com/ , or find us on Google Maps: https://maps.app.goo.gl/Hea1YzZbXngRmfRPA . Service area: Waco, TX. Hours: Mon-Sat 7am-7pm, Sun closed.
