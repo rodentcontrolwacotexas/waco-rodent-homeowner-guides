@@ -1,26 +1,18 @@
 # Winter 2026 shared links for Waco homeowners
 
-
 Cold nights push rats and mice toward warm garages, attics, and wall voids across Waco, so we are sharing three current resources that help homeowners spot entry points early and close them before nesting starts.
-
 
 ## Local winter event
 
-
 The KXXV community calendar lists a free winter rodent-prevention session for Waco homeowners, with practical steps for sealing gaps around doors, vents, and utility lines. See the event details: https://tockify.com/25newskxxv/detail/1100/1797253200000
-
 
 ## Supply-room rodent checks
 
-
 Warehouses and supply rooms with stacked bins and strap racks can hide droppings and gnaw marks for weeks, and this guide walks through a steady check routine for those storage areas: https://telegra.ph/Rodents-in-Waco-Challis-Supply-Companies--Rodent-Checks-Around-Challis-Bins-Roll-Racks-and-Cutting-Benches-12-11
-
 
 A companion checklist focuses on roll racks and cutting benches, where cardboard and fabric scraps can give mice quick nesting material if floors stay cluttered: https://telegra.ph/Rodents-in-Waco-Gingham-Supply-Companies--Rodent-Checks-Around-Gingham-Bins-Roll-Racks-and-Cutting-Benches-12-11
 
-
 ## About the publisher
-
 
 Rodent Control Waco Texas is a referral service connecting Waco-area homes and businesses with local rodent help; call (855) 591-1339, visit https://rodentcontrolwacotexas.com/ , or find us on Google Maps: https://maps.app.goo.gl/Hea1YzZbXngRmfRPA . Service area: Waco, TX. Hours: Mon-Sat 7am-7pm, Sun closed.
 
