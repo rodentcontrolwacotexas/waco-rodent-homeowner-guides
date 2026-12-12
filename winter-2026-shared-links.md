@@ -14,6 +14,10 @@ A companion checklist focuses on roll racks and cutting benches, where cardboard
 
 For houndstooth supply companies, this guide covers rodent checks around houndstooth bins, roll racks, and cutting benches: https://telegra.ph/Rodents-in-Waco-Houndstooth-Supply-Companies--Rodent-Checks-Around-Houndstooth-Bins-Roll-Racks-and-Cutting-Benches-12-12
 
+Chiffon storage areas get their own walkthrough in this guide, covering chiffon bins, roll racks, and cutting benches where sheer fabric and packing scraps can shelter mice: https://telegra.ph/Rodents-in-Waco-Chiffon-Supply-Companies--Rodent-Checks-Around-Chiffon-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
+Gabardine supply rooms are covered in this companion guide, which looks at gabardine bins, roll racks, and cutting benches where heavier fabric stacks can hide droppings and gnaw marks: https://telegra.ph/Rodents-in-Waco-Gabardine-Supply-Companies--Rodent-Checks-Around-Gabardine-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
 ## About the publisher
 
 Rodent Control Waco Texas is a referral service connecting Waco-area homes and businesses with local rodent help; call (855) 591-1339, visit https://rodentcontrolwacotexas.com/ , or find us on Google Maps: https://maps.app.goo.gl/Hea1YzZbXngRmfRPA . Service area: Waco, TX. Hours: Mon-Sat 7am-7pm, Sun closed.
