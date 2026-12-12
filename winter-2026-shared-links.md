@@ -12,7 +12,8 @@ Warehouses and supply rooms with stacked bins and strap racks can hide droppings
 
 A companion checklist focuses on roll racks and cutting benches, where cardboard and fabric scraps can give mice quick nesting material if floors stay cluttered: https://telegra.ph/Rodents-in-Waco-Gingham-Supply-Companies--Rodent-Checks-Around-Gingham-Bins-Roll-Racks-and-Cutting-Benches-12-11
 
+For houndstooth supply companies, this guide covers rodent checks around houndstooth bins, roll racks, and cutting benches: https://telegra.ph/Rodents-in-Waco-Houndstooth-Supply-Companies--Rodent-Checks-Around-Houndstooth-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
 ## About the publisher
 
 Rodent Control Waco Texas is a referral service connecting Waco-area homes and businesses with local rodent help; call (855) 591-1339, visit https://rodentcontrolwacotexas.com/ , or find us on Google Maps: https://maps.app.goo.gl/Hea1YzZbXngRmfRPA . Service area: Waco, TX. Hours: Mon-Sat 7am-7pm, Sun closed.
-
