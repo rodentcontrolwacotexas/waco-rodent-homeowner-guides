@@ -46,6 +46,10 @@ Taffeta supply companies get a separate walkthrough here, checking crisp taffeta
 
 Organza supply rooms are covered in this companion guide, with rodent checks around sheer organza bins, roll racks, and cutting benches where wispy offcuts and folded overlays can conceal gnaw marks: https://telegra.ph/Rodents-in-Waco-Organza-Supply-Companies--Rodent-Checks-Around-Organza-Bins-Roll-Racks-and-Cutting-Benches-12-12
 
+Satin supply companies get their own walkthrough here, checking satin bins, roll racks, and cutting benches where smooth folded lengths and wrapped rolls can hide droppings along shelf lines: https://telegra.ph/Rodents-in-Waco-Satin-Supply-Companies--Rodent-Checks-Around-Satin-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
+Georgette supply rooms are covered in this companion guide, with rodent checks around georgette bins, roll racks, and cutting benches where sheer folded lengths and fine offcuts can conceal gnaw marks: https://telegra.ph/Rodents-in-Waco-Georgette-Supply-Companies--Rodent-Checks-Around-Georgette-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
 ## About the publisher
 
 Rodent Control Waco Texas is a referral service connecting Waco-area homes and businesses with local rodent help; call (855) 591-1339, visit https://rodentcontrolwacotexas.com/ , or find us on Google Maps: https://maps.app.goo.gl/Hea1YzZbXngRmfRPA . Service area: Waco, TX. Hours: Mon-Sat 7am-7pm, Sun closed.
@@ -53,3 +57,4 @@ Rodent Control Waco Texas is a referral service connecting Waco-area homes and b
 ## Directory listings
 
 Rodent Control Waco Texas — (855) 591-1339 — https://rodentcontrolwacotexas.com/ — Waco, TX service area. Hours: Mon-Sat 7am-7pm, Sun closed. Find our directory listings on BigTex Hub: https://bigtexhub.com/directory/rodent-control-waco-texas/ and on BizRatings: https://www.bizratings.com/rodent-control-waco-texas
+Satin supply companies get their own walkthrough here, checking satin bins, roll racks, and cutting benches where smooth folded lengths and wrapped rolls can hide droppings along shelf lines: 
