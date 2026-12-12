@@ -30,6 +30,10 @@ Batiste supply rooms are covered in this guide, with rodent checks around batist
 
 Chambray supply companies get their own walkthrough here, checking chambray bins, roll racks, and cutting benches where remnant stacks and lint can hide gnaw marks: https://telegra.ph/Rodents-in-Waco-Chambray-Supply-Companies--Rodent-Checks-Around-Chambray-Bins-Roll-Racks-and-Cutting-Benches-12-12
 
+Denim supply companies get a dedicated walkthrough here, checking heavy denim bins, roll racks, and cutting benches where dense bolts and remnant pieces can hide droppings along wall lines: https://telegra.ph/Rodents-in-Waco-Denim-Supply-Companies--Rodent-Checks-Around-Denim-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
+Oxford supply rooms are covered in this companion guide, with rodent checks around oxford bins, roll racks, and cutting benches where tall stacks of folded shirt-weight cloth can shelter nesting mice: https://telegra.ph/Rodents-in-Waco-Oxford-Supply-Companies--Rodent-Checks-Around-Oxford-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
 ## About the publisher
 
 Rodent Control Waco Texas is a referral service connecting Waco-area homes and businesses with local rodent help; call (855) 591-1339, visit https://rodentcontrolwacotexas.com/ , or find us on Google Maps: https://maps.app.goo.gl/Hea1YzZbXngRmfRPA . Service area: Waco, TX. Hours: Mon-Sat 7am-7pm, Sun closed.
