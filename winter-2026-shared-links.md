@@ -42,6 +42,10 @@ Brocade supply companies get their own walkthrough here, checking brocade bins, 
 
 Jacquard supply rooms are covered in this companion guide, with rodent checks around jacquard bins, roll racks, and cutting benches where woven-pattern rolls and remnant stacks can conceal gnaw marks: https://telegra.ph/Rodents-in-Waco-Jacquard-Supply-Companies--Rodent-Checks-Around-Jacquard-Bins-Roll-Racks-and-Cutting-Benches-12-12   
 
+Taffeta supply companies get a separate walkthrough here, checking crisp taffeta bins, roll racks, and cutting benches where remnant cuts and roll cores can hide droppings: https://telegra.ph/Rodents-in-Waco-Taffeta-Supply-Companies--Rodent-Checks-Around-Taffeta-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
+Organza supply rooms are covered in this companion guide, with rodent checks around sheer organza bins, roll racks, and cutting benches where wispy offcuts and folded overlays can conceal gnaw marks: https://telegra.ph/Rodents-in-Waco-Organza-Supply-Companies--Rodent-Checks-Around-Organza-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
 ## About the publisher
 
 Rodent Control Waco Texas is a referral service connecting Waco-area homes and businesses with local rodent help; call (855) 591-1339, visit https://rodentcontrolwacotexas.com/ , or find us on Google Maps: https://maps.app.goo.gl/Hea1YzZbXngRmfRPA . Service area: Waco, TX. Hours: Mon-Sat 7am-7pm, Sun closed.
