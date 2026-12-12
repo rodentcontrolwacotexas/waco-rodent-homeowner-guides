@@ -57,4 +57,3 @@ Rodent Control Waco Texas is a referral service connecting Waco-area homes and b
 ## Directory listings
 
 Rodent Control Waco Texas — (855) 591-1339 — https://rodentcontrolwacotexas.com/ — Waco, TX service area. Hours: Mon-Sat 7am-7pm, Sun closed. Find our directory listings on BigTex Hub: https://bigtexhub.com/directory/rodent-control-waco-texas/ and on BizRatings: https://www.bizratings.com/rodent-control-waco-texas
-Satin supply companies get their own walkthrough here, checking satin bins, roll racks, and cutting benches where smooth folded lengths and wrapped rolls can hide droppings along shelf lines: 
