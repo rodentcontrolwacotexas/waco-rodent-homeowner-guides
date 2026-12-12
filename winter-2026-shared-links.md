@@ -26,6 +26,10 @@ Muslin supply rooms get a closer look in this guide, checking stacked muslin bin
 
 Voile storage is covered separately here, with checks around voile bins, roll racks, and cutting benches where sheer rolls and offcuts can hide early signs: https://telegra.ph/Rodents-in-Waco-Voile-Supply-Companies--Rodent-Checks-Around-Voile-Bins-Roll-Racks-and-Cutting-Benches-12-12
 
+Batiste supply rooms are covered in this guide, with rodent checks around batiste bins, roll racks, and cutting benches where folded lightweight lengths can conceal droppings: https://telegra.ph/Rodents-in-Waco-Batiste-Supply-Companies--Rodent-Checks-Around-Batiste-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
+Chambray supply companies get their own walkthrough here, checking chambray bins, roll racks, and cutting benches where remnant stacks and lint can hide gnaw marks: https://telegra.ph/Rodents-in-Waco-Chambray-Supply-Companies--Rodent-Checks-Around-Chambray-Bins-Roll-Racks-and-Cutting-Benches-12-12
+
 ## About the publisher
 
 Rodent Control Waco Texas is a referral service connecting Waco-area homes and businesses with local rodent help; call (855) 591-1339, visit https://rodentcontrolwacotexas.com/ , or find us on Google Maps: https://maps.app.goo.gl/Hea1YzZbXngRmfRPA . Service area: Waco, TX. Hours: Mon-Sat 7am-7pm, Sun closed.
